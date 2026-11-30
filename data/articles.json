@@ -1,5 +1,235 @@
 [
   {
+    "title": "AWS Glue Data Catalog now supports built-in lineage for data and AI assets",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-lineage/",
+    "source": "AWS What's New",
+    "service": "AWS Glue",
+    "category": "Upgrade",
+    "summary": "AWS Glue Data Catalog (GDC) now captures lineage for your data and AI assets automatically, helping you to see how data moves through your pipelines and understand how datasets and models depend on each other. With this capability, you can evaluate data dependencies to make changes without disrupting production applications, troubleshoot pipeline issues, and trace models back to their training data. Lineage is now built into the catalog and on by default for Amazon SageMaker AI and supported versions of Amazon EMR and AWS Glue. When a job runs, GDC records what the job read and produced, down to the column, as OpenLineage events in the catalog. The catalog combines these records into a dependency graph for your account, which you can explore in the AWS Glue console or retrieve through the GDC APIs. This means you can check what a change affects before making it and trace any result back to its source. You can also enable read-only catalog system tables for lineage to analyze pipeline h",
+    "published": "2026-11-29T22:49:00Z",
+    "hash": "2a7c1cc355becd8e515c686636a77f406fb1ebce6aae3dd6652cfa3738efb407"
+  },
+  {
+    "title": "AWS Glue now offers AWS Graviton-based workers, delivering up to 34% lower costs",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-graviton-processors-lower-costs/",
+    "source": "AWS What's New",
+    "service": "AWS Glue",
+    "category": "Service Update",
+    "summary": "AWS Glue now offers worker types powered by AWS Graviton processors. Compared to x86-based workers, Graviton workers deliver up to 30% faster performance for Apache Spark data integration jobs with a 10% lower price, so you save on every run. These savings come on top of the lower pricing introduced with AWS Glue 6.0. Graviton is available for both general-purpose and memory-optimized workers in every size. You can use them for your full range of workloads, from production ETL pipelines and hourly scheduled jobs to terabyte-scale batch processing and memory-intensive joins and aggregations. AWS Glue notebooks also run faster and cost less, so you can iterate quickly at a lower cost per session. To move an existing job, change its worker type. Your job logic stays the same. Starting with AWS Glue 6.1, Graviton is the default worker type, so new jobs save from their first run. Graviton workers are available on AWS Glue 6.0 and later in all AWS Commercial Regions, AWS GovCloud (US) Region",
+    "published": "2026-11-29T21:00:00Z",
+    "hash": "1182230cd8357d191be5800bb51fc0af472a9baf15aee736b767480be7938c9e"
+  },
+  {
+    "title": "AWS Glue 6.1 delivers up to 40% lower costs with built-in lineage, system tables, and improved Iceberg materialized views",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-61-lower-costs-lineage-iceberg/",
+    "source": "AWS What's New",
+    "service": "AWS Glue",
+    "category": "General Announcement",
+    "summary": "AWS Glue 6.1 is now generally available. It runs your Spark pipelines faster and at lower cost, and adds built-in data lineage, usage tracking with system tables, and improves coverage of incremental refresh for Apache Iceberg materialized views. By default, jobs now run on Graviton-based workers with optimized auto-scaling. Compared with Glue 6.0 on its default x86 workers of the same size, existing pipelines finish up to 35% faster at up to 40% lower cost on Glue 6.1, with no changes to job logic. Glue 6.1 also upgrades the runtime to Apache Spark 4.1.3 and Python 3.14. Every Glue 6.1 job automatically sends OpenLineage-based lineage events to the AWS Glue Data Catalog for each table write. When a dashboard breaks, data engineers can trace the affected column back to its source, and they can see every downstream consumer before shipping a schema change. You can also publish lineage and job run metadata as read-only system tables in Apache Iceberg format on Amazon S3 Tables, and query",
+    "published": "2026-11-29T21:00:00Z",
+    "hash": "ef7c2410ad39ff9f644aea796d819956b4da79599a79111ec47ec0289a3f341f"
+  },
+  {
+    "title": "Amazon OpenSearch Service now supports trillion-scale vector search with fast, accurate results",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/opensearch-trillion-scale-vectors/",
+    "source": "AWS What's New",
+    "service": "Amazon OpenSearch Service",
+    "category": "Upgrade",
+    "summary": "Amazon OpenSearch Service now lets you store and search trillion-scale vectors in a single domain, with p90 latency for hot data under 25 ms and recall above 90% for OpenSearch 3.9 and above. With cost-optimized vector storage, Amazon OpenSearch Service lets you run trillion-scale vector workloads at more than 40x lower cost per vector than default settings. Agents run more queries and generate more data with every task they complete. Each conversation, tool result, and piece of retrieved content can become new vectors to store and search, so vector volume is growing from billions to hundreds of billions and beyond. Now with OpenSearch Service, you can search your entire corpus and still get fast, accurate results, without deleting data to control costs. Frequently searched data stays on the hot tier, and the rest stays searchable and writable on lower-cost storage. Cost-optimized vector storage combines several capabilities. With half_float, OpenSearch Service stores high-precision ve",
+    "published": "2026-11-29T20:18:00Z",
+    "hash": "a62df596aaf168e556a49720f6efe90c56d69dee30df8b4a145651872622aa64"
+  },
+  {
+    "title": "Amazon S3 Files now supports mounting from agents outside your VPC",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-files-mount-agents-outside-vpc/",
+    "source": "AWS What's New",
+    "service": "Amazon Simple Storage Service",
+    "category": "Upgrade",
+    "summary": "You can now mount your Amazon S3 Files file systems from your agents that run outside your virtual private cloud (VPC), so your agents can work directly with your data in Amazon S3 as files. Many agents run in containers on Amazon Bedrock AgentCore Runtime or AWS Lambda MicroVMs, which have no connection to your VPC by default. Previously, to mount your file systems from these agents, you configured AgentCore Runtime and Lambda MicroVM for VPC access. Now, your agents mount your file systems with no VPC configuration, making shared file storage for agents simpler than ever to set up, faster to start using, and easier to scale. Access to your file systems from outside your VPC is off by default and limited to the IAM roles and users you grant permission to. Your agents must be in the same AWS Region as your file system. You can also mount Amazon EFS file systems from agents outside your VPC, and both services support this capability at no additional charge in all AWS Regions where they ",
+    "published": "2026-11-29T20:05:00Z",
+    "hash": "6e6787eb5138263414f8b6e434cf2c09015230032649afd17be4eb2ea9012bb0"
+  },
+  {
+    "title": "AWS Glue Data Catalog now supports automatic metadata ingestion, annotation, and semantic search for your datasets",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-semantic-search/",
+    "source": "AWS What's New",
+    "service": "AWS Glue",
+    "category": "Upgrade",
+    "summary": "Today, AWS announces that AWS Glue Data Catalog (GDC) can now ingest metadata for the datasets in your AWS Account, and then annotate and search for those datasets based on business context that you define. This gives agents the context that they need to efficiently find the right data to answer questions, and to produce high-quality analysis. GDC ingests metadata for unstructured and tabular data in Amazon S3, operational databases, streaming data, models and feature groups, vector indexes, and more. Additionally, all metadata and annotations are stored in fully-managed Apache Iceberg tables, making them available to agents and analysts via simple SQL operations. With a single click in the AWS Management Console, GDC now ingests metadata from a range of AWS services. Once these assets are in the catalog, new context APIs let you add business context to them, including glossaries, custom metadata fields, reference links to resources such as agent skills and sample queries, and more. Ad",
+    "published": "2026-11-29T18:29:00Z",
+    "hash": "99bce1b09b4a99a1daf61f7b2466b983cf6190248284a33c4578a1fbd6d01b59"
+  },
+  {
+    "title": "AWS simplifies trusted identity propagation (TIP) and extends it to IAM federation across analytics and storage",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-simplifies-tip-iam-analytics-and-storage/",
+    "source": "AWS What's New",
+    "service": "AWS Identity and Access Management",
+    "category": "General Announcement",
+    "summary": "Amazon SageMaker, AWS Lake Formation, AWS Glue, Amazon EMR, Amazon Redshift, Amazon Managed Workflows for Apache Airflow Serverless (MWAA Serverless), and Amazon S3 Access Grants now support trusted identity propagation for IAM federation , in addition to AWS IAM Identity Center. AWS is also simplifying how you set up trusted identity propagation with IAM Identity Center . If your workforce signs in through an identity provider such as Okta, Microsoft Entra ID, or Ping Identity using IAM federation, you can now grant data access to individual users and audit every request against the actual person, even when many users share the same IAM role. When users sign in through your identity provider, AWS attaches their identity to the IAM role session, along with attributes you choose, such as department. That identity can't be changed during the session, and it carries through role and service hops within your AWS account or organization. Glue, EMR, SageMaker, and MWAA Serverless deliver the",
+    "published": "2026-11-29T18:00:00Z",
+    "hash": "6c97efad9a8ebf7b6f82c1ed507df3608c74c4b6e91972fa09113df4d6f92896"
+  },
+  {
+    "title": "Amazon S3 Tables now support writing rows directly into Apache Iceberg tables at up to 80% lower cost",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-tables-direct-streaming-ingestion/",
+    "source": "AWS What's New",
+    "service": "Amazon S3 Tables",
+    "category": "General Announcement",
+    "summary": "Amazon S3 Tables now support direct streaming ingestion, so you can write rows directly to Apache Iceberg tables with a single API call. With the new PutRows API, your applications, devices, and services can stream rows directly into Iceberg tables without running ingestion infrastructure. For workloads that require near real-time data freshness, PutRows can lower costs by up to 80% compared to building and managing your own streaming ingestion. Previously, streaming data into Iceberg required provisioning streaming compute for micro-batching, running compaction systems to rewrite small files, and building format conversion logic. Now, S3 Tables handle this for you. Rows become queryable in about a minute after PutRows accepts them, so you can analyze clickstream data, application logs, IoT events, and more in near real time. Using the PutRows API, you can send rows in JSON or Avro OCF format directly from your producers, and any number of producers can call PutRows on the same table a",
+    "published": "2026-11-29T17:00:00Z",
+    "hash": "6ffaa0fb16ea53a2160f28f84064fd980525fc826e3070a0d4d1d780e97e122a"
+  },
+  {
+    "title": "Amazon S3 Storage Lens now supports metrics for S3 Tables",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-storage-lens-supports-s3-tables-metrics/",
+    "source": "AWS What's New",
+    "service": "Amazon Simple Storage Service",
+    "category": "Upgrade",
+    "summary": "Amazon S3 Storage Lens now delivers metrics for S3 Tables, so you can optimize the performance and costs of your fully managed Apache Iceberg tables without building custom analytics tools. You can view metrics at any level, from individual tables up to your entire organization. Previously, to get the visibility into your table workloads, you had to build your own infrastructure and manage pipelines to scan table metadata and aggregate metrics across buckets and accounts. Now, with free metrics in the S3 Storage Lens dashboard for S3 Tables, you can track your table storage layout and growth and identify tables that need attention. With the optional advanced tier, you can gain deeper insights, such as identifying tables with metadata bloat, uneven partitions, or table maintenance disabled. S3 Tables metrics in S3 Storage Lens are available in all AWS Regions, except the AWS GovCloud (US) Regions and China Regions. To learn more, see the Amazon S3 Storage Lens overview page and document",
+    "published": "2026-11-29T17:00:00Z",
+    "hash": "d1c8f98aa165be81cdd08a1a3f5c0ad0049a0d7ef441d4e4ab6e79be2fa08f61"
+  },
+  {
+    "title": "Amazon S3 now supports setting S3 Intelligent-Tiering as the default storage class",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-intelligent-tiering-default-storage-class/",
+    "source": "AWS What's New",
+    "service": "Amazon Simple Storage Service",
+    "category": "Upgrade",
+    "summary": "Amazon S3 general purpose buckets can now be configured with S3 Intelligent-Tiering as the default storage class, so objects uploaded without a specified storage class are automatically stored in S3 Intelligent-Tiering instead of S3 Standard. S3 Intelligent-Tiering automatically moves objects between access tiers as access patterns change, delivering storage cost savings with no retrieval fees and no operational overhead. To date, AWS customers have saved more than $10 billion in storage costs by using S3 Intelligent-Tiering as compared to S3 Standard. You can set or update the default storage class for any bucket using the S3 console, AWS CLI, or AWS SDKs. Any PUT request without a storage class header stores the object in S3 Intelligent-Tiering, while requests that explicitly set a storage class continue to work as before. This gives you centralized control over how data lands in your buckets without requiring changes to upload code, client applications, or third-party integrations. ",
+    "published": "2026-11-29T17:00:00Z",
+    "hash": "dffc2197c122509dce435e8f92098026849a4b5437e9c529455302b92e2e340b"
+  },
+  {
+    "title": "Amazon S3 now supports reading parts of multipart uploads in progress",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/",
+    "source": "AWS What's New",
+    "service": "Amazon Simple Storage Service",
+    "category": "Upgrade",
+    "summary": "Amazon S3 now makes each part of a multipart upload readable as soon as it arrives, before the object upload completes. Your applications can begin downstream processing as each part lands, and run uploads and processing in parallel. This helps you accelerate processing pipelines such as media ingest, transcoding, analytics, and AI transcription. With the new GetPart API, you can read a full part or a byte range within a part, both during the object upload and after it completes. A new s3:MultipartUpload:PartUploaded event notification tells your applications when each part is ready to read, so they can start processing it while the rest of the object upload continues. The GetPart API works with your existing S3 multipart upload workflows, so you get faster access to your data without changing how you upload it. The GetPart API is available for general purpose buckets in all AWS Regions. To get started, upgrade to the latest version of the AWS CLI and AWS SDKs. To learn more, visit the",
+    "published": "2026-11-29T17:00:00Z",
+    "hash": "b18c71c396c1523a11985b1e03319b838b8a40efcdd66aa9d1edcc12a6876986"
+  },
+  {
+    "title": "Amazon S3 Metadata removes the monthly fee for live inventory tables",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-metadata-removes-monthly-fee-live-inventory-tables/",
+    "source": "AWS What's New",
+    "service": "Amazon Simple Storage Service",
+    "category": "Release",
+    "summary": "Amazon S3 Metadata now offers the same live inventory table pricing for buckets of every size. Before this launch, buckets with more than 1 billion objects paid a monthly fee to keep their live inventory tables up to date, and that fee is now removed. A live inventory table is a continuously updated, queryable list of every object in a bucket and its metadata, stored as an Apache Iceberg table. Applications and AI agents can query it with SQL to answer questions about what a bucket holds. For example, you can find training datasets or review storage classes and encryption settings across billions of objects. The new pricing takes effect on December 1, 2026, in all AWS Regions where S3 Metadata is available, and applies automatically to existing live inventory tables. To learn more, see the S3 Metadata overview page , the Amazon S3 pricing page , and Discovering your data with S3 Metadata tables in the Amazon S3 User Guide.",
+    "published": "2026-11-29T17:00:00Z",
+    "hash": "1cc869b51a7d0a734e2ac097689c9de99c4d224a2823e1420490f76844406e33"
+  },
+  {
+    "title": "AWS announces gated preview of Amazon EC2 at the edge",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/announces-amazon-ec2-at-the-edge-preview/",
+    "source": "AWS What's New",
+    "service": "Amazon EC2",
+    "category": "Release",
+    "summary": "Today, AWS announces gated preview of Amazon Elastic Compute Cloud (Amazon EC2) at the edge, which lets you run your own virtual edge network and M8iden-edge instances at locations at the edge of the AWS network, delivering routing control and packet performance for network-intensive workloads. Previously, customers running edge applications for content delivery, real-time communication, network security, and telco/5G virtual functions relied on self-managed colocation facilities, which require operational complexity and significant expense. Customers can now run their own virtual edge network with full control of routing and traffic engineering, and launch packets-per-second optimized Amazon EC2 instances that deliver millisecond latency to end users. Amazon EC2 at the edge enables enterprises to replace self-managed edge points of presence, peering routers, and security appliances with Amazon EC2 instances that launch with a few clicks. Customers gain the flexibility and global reach",
+    "published": "2026-11-29T16:00:00Z",
+    "hash": "c7b71e871c15cbfd8d527618ecd33835058251a3726971d02c0cd9007f2f3794"
+  },
+  {
+    "title": "Amazon Virtual Private Cloud (Amazon VPC) SSE connect helps secure network access",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-vpc-sse-connect-ga/",
+    "source": "AWS What's New",
+    "service": "Amazon VPC",
+    "category": "General Announcement",
+    "summary": "Today, AWS announces Amazon VPC SSE connect, a new capability that simplifies secure access to applications on your AWS network, starting with networks built on AWS Transit Gateway and AWS Cloud WAN. In a few clicks, SSE connect provides built-in network access and security with services from your preferred Security Service Edge (SSE) provider. Transit Gateway and Cloud WAN already help you create a network fabric that connects your sites, offices, AWS environments, on-premises data centers, and other clouds. With access management built into that fabric, you no longer need to redesign your network or manage additional infrastructure. SSE services give your workforce secure access to private, public, and SaaS applications. They inspect traffic for threats to protect users, devices, and your network, and scan outgoing traffic to prevent sensitive data loss. Until now, connecting SSE services to your AWS environment required redesigning your network and managing additional components, wh",
+    "published": "2026-11-29T16:00:00Z",
+    "hash": "760aa25b7004248c8d84088197f99ab6e7c79bbc7de6c590f989e524edbabfda"
+  },
+  {
+    "title": "Amazon EMR introduces system tables for observability, auditing, and usage analytics",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-emr-system-tables/",
+    "source": "AWS What's New",
+    "service": "Amazon EMR",
+    "category": "Release",
+    "summary": "Amazon EMR now offers system tables, which automatically capture usage data for your Apache Spark jobs and interactive sessions and make it available for observability, usage analysis, and audit use cases. When you enable system tables, usage data from Amazon EMR on EC2, Amazon EMR on EKS, and Amazon EMR Serverless is available within minutes and stored as service-managed, read-only Iceberg tables on Amazon S3 Tables . AWS manages the tables for you, including schema definition, partitioning, compaction, and snapshot maintenance, removing all operational burden. Amazon EMR provides usage data for each cluster, application, and virtual cluster through the EMR console, APIs, and logs. With this launch, usage data across all your EMR platforms is available in one place as Iceberg tables that you can search, filter, aggregate, and join directly without building or maintaining custom pipelines. Platform teams can query the job_runs and job_lifecycle tables to track job outcomes and state ch",
+    "published": "2026-11-29T16:00:00Z",
+    "hash": "0f2df107bb28351331fec5627b397acee7468c8f353fd92eb129785daf688dab"
+  },
+  {
+    "title": "Amazon WorkSpaces now lets people and AI agents collaborate side by side, securely, from first login (Preview)",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-agentic-preview/",
+    "source": "AWS What's New",
+    "service": "Amazon WorkSpaces",
+    "category": "Release",
+    "summary": "Today, AWS announces the preview of agentic capabilities in Amazon WorkSpaces, where people and AI agents can work together in the same secure and governed cloud work environment. Each user's WorkSpace now includes an AI agent that works alongside them, configured for their role and governed by organizational policies. There are no separate AI tools to install, configure, or secure, so users start working with their agent from their first login. Whether a developer needs code written and reviewed, an analyst needs a dataset explored, or a manager needs a first draft of a document, users and their agent get it done together through chat, a terminal, or the full desktop. The agent runs inside the user's WorkSpace, using only the files and approved tools each task needs, so work goes from idea to outcome without leaving the WorkSpace. Instead of fragmented, team-by-team AI adoption, WorkSpaces gives IT one governed rollout. Administrators can quickly assign role-based preconfigured WorkSp",
+    "published": "2026-11-29T10:00:00Z",
+    "hash": "a4baaa4babcb81ea8679b3a4e9983a2697ad979e3d3f5438004ab575ff65e41e"
+  },
+  {
+    "title": "Observations in Amazon CloudWatch for proactive incident detection (Preview)",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-observations-preview/",
+    "source": "AWS What's New",
+    "service": "Amazon CloudWatch",
+    "category": "Release",
+    "summary": "Amazon CloudWatch announces observations, a proactive intelligence capability that continuously analyzes your telemetry to detect issues in your services and AI agents. Alarms catch only the conditions you anticipate, so they can miss creeping latency, errors in unmonitored areas, and environment changes. CloudWatch learns what normal looks like for each service and agent, picks the signals to watch, and adapts as traffic changes, with no thresholds or detection rules to manage. Observations groups related anomalies using service dependencies, GitHub code context, and recent deployments and configuration changes. Each observation is ranked by how much of your system is at risk and explains what is likely happening, where it probably started, and what to check next. Engineers and AI agents start each investigation from these curated observations instead of raw telemetry, so they reach root cause faster and spend fewer tokens. Observations is available today in CloudWatch Omni, the new o",
+    "published": "2026-11-29T08:00:00Z",
+    "hash": "3aacaad364807a0a69a638761fd5489ffc3f16ceeb4d7abd1df620589c86da83"
+  },
+  {
+    "title": "AWS Systems Manager Cloud Extensions is now generally available",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/systems-manager-cloud-extensions-ga/",
+    "source": "AWS What's New",
+    "service": "AWS Systems Manager",
+    "category": "General Announcement",
+    "summary": "AWS Systems Manager Cloud Extensions is now generally available, a capability of AWS Systems Manager that runs AWS-authored logic directly in your compute environments. Cloud Extensions are lightweight components that run alongside your applications on AWS Lambda functions and any OCI-compliant container workload. Your application sends its calls for an AWS service to a local extension, which answers many of them from a local cache in microseconds instead of making a network round trip. The AWS service team that owns each AWS service builds and maintains its extension, applying best practices for caching, handling request limits, and maintaining static stability when the network is congested or unavailable. Use cases include local caching for AWS Parameter Store and fleet-wide secrets management with no downtime. You manage all extensions through one runtime: group extensions into profiles, approve capabilities, and choose whether extensions update automatically or stay pinned to a spe",
+    "published": "2026-11-29T08:00:00Z",
+    "hash": "e67c163d87280b17daac1058c256dfdeb6708e9bbefc8077077cbd503e69bcec"
+  },
+  {
+    "title": "AWS Backup now protects on-premises and self-managed workloads",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-backup-on-premises-self-managed-workloads/",
+    "source": "AWS What's New",
+    "service": "AWS Backup",
+    "category": "General Announcement",
+    "summary": "AWS Backup now extends centralized data protection to on-premises resources and self-managed workloads on AWS, using Cohesity data protection technology. You can unify protection of your AWS and on-premises workloads under one backup strategy, with the same backup policies, vaults, and security controls you already use in AWS. AWS Backup now protects physical servers, NAS file shares, and VMware virtual machines on premises, along with Oracle and Microsoft SQL Server databases running on premises or as self-managed workloads on AWS. A virtual backup appliance built with Cohesity runs in your on-premises location or in your Amazon VPC and performs local, deduplicated, and database-native backups for fast recovery. You can copy recovery points to an AWS Backup standard or logically air-gapped vault for isolated, immutable storage, extending the same ransomware resilience you rely on in the cloud to these workloads. Protection for these workloads is pay-as-you-go and supported by AWS, wit",
+    "published": "2026-11-29T08:00:00Z",
+    "hash": "416e904a26ed3a7ddc3f8dc5d439383185ae422400e4e1bfc104adc719f060da"
+  },
+  {
+    "title": "AWS announces the public preview of AWS IAM Credential Broker",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam-credential-broker-preview/",
+    "source": "AWS What's New",
+    "service": "AWS Identity and Access Management",
+    "category": "Release",
+    "summary": "Today, AWS announces the public preview of AWS IAM Credential Broker. Your applications and agents can now reach systems such as Snowflake, Databricks, Salesforce, and services in Azure and GCP without your teams rebuilding OAuth and credential handling in every app. Credential Broker gets credentials through the identity provider you already use, such as Okta, Microsoft Entra ID, or Auth0. It works alongside IAM, so your workloads use one identity to access resources both in AWS and in external systems. Credential Broker provides OAuth access tokens and API keys through one set of APIs and supports three OAuth flows: machine-to-machine access (client credentials), user-delegated access (authorization code), and on-behalf-of access (token exchange). You can start from provider templates that account for each vendor's OAuth requirements, or add any OAuth provider with a custom configuration. Credentials are securely stored in Credential Broker, and for OAuth your code receives only shor",
+    "published": "2026-11-29T08:00:00Z",
+    "hash": "214cb82b04a611b0f0c42b4a582c3c2d9cde6ae58016c630235dc8a2cf9a5f3a"
+  },
+  {
+    "title": "Announcing Amazon EC2 High Memory U8inh instances",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-high-memory-u8inh-instances/",
+    "source": "AWS What's New",
+    "service": "Amazon EC2",
+    "category": "Upgrade",
+    "summary": "​​Amazon EC2 High Memory U8inh instances are now available, delivering up to 2,064 vCPUs and 48TB of memory — the most memory of any Amazon EC2 instance. Built on the HPE Compute Scale-Up Server 3250 platform and powered by Intel Xeon 6 processors (Granite Rapids) with the 6th generation AWS Nitro System, these instances are purpose-built for running the largest SAP HANA in-memory databases.​ ​​​​Compared to U7inh-32TB instances, U8inh instances deliver 50% more networking and EBS bandwidth and 43% more EBS IOPS, and they offer 20% higher aSAPS (advanced SAP Application Performance Standard, a critical metric for SAP HANA workloads) than U7inh instances. The instances are SAP-certified for Business Suite on HANA, S/4HANA, Data Mart Solutions on HANA, Business Warehouse on HANA, and BW/4HANA, and are available under the RISE with SAP program. Organizations can consolidate multi-node deployments into a single instance, migrate on-premises workloads to AWS, and reduce operational complexi",
+    "published": "2026-11-29T08:00:00Z",
+    "hash": "1570fe8af456406e321984771a5cc358d038b9e19484aa6939dfe8d28d3fc19d"
+  },
+  {
+    "title": "Amazon SageMaker AI now supports automatic cataloging of AI assets in AWS Glue Data Catalog",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-ai-asset-cataloging/",
+    "source": "AWS What's New",
+    "service": "Amazon SageMaker AI",
+    "category": "Upgrade",
+    "summary": "You can now discover, reuse, and trace your Amazon SageMaker AI models, feature groups, evaluators, and datasets alongside your data assets in AWS Glue Data Catalog. SageMaker AI automatically catalogs AI assets with lineage from source data through model training and deployment, so you and your AI agents can trace any model to its source data in minutes. You have full visibility into how every model is built, accelerating model customization and deployment workloads for machine learning (ML) and generative AI tasks. Administrators turn on cataloging once in the AWS Glue console, and SageMaker AI automatically registers existing and new models, feature groups, evaluators, and datasets with their metadata. AWS Glue Data Catalog builds end-to-end lineage by combining OpenLineage events from SageMaker AI training, fine-tuning, and model deployment with lineage from AWS Glue and Amazon EMR down to the column level. The catalog experience is available directly in Amazon SageMaker AI Studio,",
+    "published": "2026-11-29T08:00:00Z",
+    "hash": "1b1353809f80365f4f3a0248eb4b22b7f823ecd3ccf050cf2e58d68a6bdfd2f4"
+  },
+  {
+    "title": "Amazon CloudWatch now supports profiles (preview)",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-profiles-preview/",
+    "source": "AWS What's New",
+    "service": "Amazon CloudWatch",
+    "category": "Upgrade",
+    "summary": "Today, AWS announces the public preview of profiles in Amazon CloudWatch, OpenTelemetry-native profiling that shows which functions consume the most processor time and memory. Identifying performance bottlenecks and troubleshooting slowdowns in a running application is challenging. Developers and AI agents can now use CloudWatch profiles to find the root cause of an issue down to a specific function and to proactively optimize code before it ships. With CloudWatch profiles, you can quickly detect your most expensive functions, visualize them in a flame graph, filter by OpenTelemetry attributes, and compare two time ranges to see if any code changes in a deployment caused a regression. In Amazon CloudWatch Omni, you don't need to read a flame graph: ask a question in natural language and the agent interprets the profile and answers. Point a coding agent at your profiles and performance engineering becomes part of writing code: the agent sees which functions consume the most CPU and memo",
+    "published": "2026-11-29T08:00:00Z",
+    "hash": "e807a726bcab83739f612ab47a461a551e6925f5d1b1124d96f6ea0a37fa0789"
+  },
+  {
     "title": "Amazon Timestream for InfluxDB 3 now supports heterogeneous clusters",
     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/influxdb-heterogeneous-cluster/",
     "source": "AWS What's New",
