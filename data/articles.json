@@ -1,5 +1,225 @@
 [
   {
+    "title": "Announcing database branching for Amazon Aurora PostgreSQL (Preview)",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
+    "source": "AWS What's New",
+    "service": "Amazon Aurora PostgreSQL",
+    "category": "Release",
+    "summary": "Today, AWS announces the preview of database branching for Amazon Aurora PostgreSQL, letting developers and AI coding agents safely test database changes against production data before shipping them. With branching, every developer, agent, and pull request can get its own isolated branch of the production database to run and validate migrations in parallel, without coordinating access to a shared staging environment or queuing behind one another. As AI agents increase the pace of application and database schema changes, branching helps you keep database testing moving at the pace of application development. Each branch runs on its own serverless compute that scales to zero and uses copy-on-write storage, so changes made during testing do not affect production data. There is no additional charge for branching, and you pay only for the serverless compute your branches consume and the data changed within the branch, billed at existing Aurora serverless rates. Aurora manages each branch's ",
+    "published": "2026-12-02T16:00:00Z",
+    "hash": "4406df56588d93126e2acc9ffee23f88f3c5eeaea1ed6890c668bfc7166d407b"
+  },
+  {
+    "title": "AWS Ops Agent integrates with Well-Architected optimization",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/well-architected-optimization/",
+    "source": "AWS What's New",
+    "service": "AWS Well-Architected Tool",
+    "category": "Bug Fix",
+    "summary": "AWS Ops Agent (formerly DevOps Agent) integrates with Well-Architected optimization, a service provided by AWS Support, to provide recommendations across cost, security, resilience, and performance. It prioritizes recommendations based on your business goals, impact, and effort, and provides ready-to-use AWS Systems Manager (SSM) runbooks to automate supported fixes. You can also upload AWS CloudFormation, Terraform, or AWS Cloud Development Kit (AWS CDK) files to get specific infrastructure as code recommendations. A guided setup simplifies onboarding across your AWS Organization, and you can refresh assessments on demand or on a schedule. Share Well-Architected optimization profiles with the teams who act on findings and provide additional context about your applications and workload priorities to get recommendations tailored to how your applications work and what they need most. Export reports to track the impact of your recommendations and share results with leadership. For the lis",
+    "published": "2026-12-02T08:00:00Z",
+    "hash": "d343a2546700f3b22d1b5f586ba62ccefe2d872f8ea94a8b6bd42146fc72889e"
+  },
+  {
+    "title": "Aurora PostgreSQL now supports integration with Amazon S3 Tables (Preview)",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-s3-tables-preview/",
+    "source": "AWS What's New",
+    "service": "Amazon Aurora PostgreSQL",
+    "category": "Upgrade",
+    "summary": "Amazon Aurora PostgreSQL integration with Amazon S3 Tables is now available in preview. The integration is fully managed and continuously replicates operational data from Aurora PostgreSQL into S3 Tables as Apache Iceberg tables within minutes. You simply select an Aurora PostgreSQL cluster, a target S3 Tables bucket, and the tables to replicate, and Aurora handles the rest, with no pipelines to build or maintain. With this integration, you and your AI agents can analyze operational data within minutes of a change, alongside the rest of the data in your data lake. For example, you can run dashboards and reports on data that is minutes old. You define the replication scope at the database, schema, or table level, and apply column-level filters at the source to exclude sensitive data such as personally identifiable information (PII). After the initial sync, Aurora automatically replicates inserts, updates, deletes, and schema changes from your source tables to Amazon S3 Tables. You can t",
+    "published": "2026-12-02T08:00:00Z",
+    "hash": "9e9d94507ac9f79e1e0fbdfb980134247f19bcf21a454eb55a221dcfa548582a"
+  },
+  {
+    "title": "Announcing database cluster groups for Amazon Aurora MySQL (Preview)",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview/",
+    "source": "AWS What's New",
+    "service": "Amazon Aurora MySQL",
+    "category": "Release",
+    "summary": "Today, AWS announces the preview of database cluster groups for Amazon Aurora MySQL, a new capability to manage multiple database clusters as a group, simplifying operations and scaling while preserving the flexibility and control of independent database clusters. With database cluster group, you can coordinate operations across related database clusters, including rolling minor version upgrades, maintenance, monitoring, and backups that restore them to a consistent point in time, making it easier to keep your database clusters up to date. As demand changes, you can add database clusters to increase capacity or consolidate database clusters to reduce costs. For applications that partition data across database clusters, database cluster groups provide a serverless routing layer with a single routing endpoint that directs each query to the database holding the data, reducing custom routing logic. The routing layer supports schema-based, hash, modulo, prefix and column function-based rout",
+    "published": "2026-12-02T08:00:00Z",
+    "hash": "40001f83fa4ab58e029dbedc1357c5ed775fac32f0d8c6c08a926bf67e352b2f"
+  },
+  {
+    "title": "Announcing data groups to simplify multi-tenancy in Amazon Aurora (Preview)",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-data-groups/",
+    "source": "AWS What's New",
+    "service": "Amazon Aurora",
+    "category": "Release",
+    "summary": "Today, AWS announces the preview of data groups for Amazon Aurora PostgreSQL, giving multi-tenant application developers control over individual tenants' data within a shared Aurora cluster. Data groups make multi-tenant architectures easier to manage and more cost-efficient to run on shared clusters. Each tenant, represented as a data group, can now be encrypted with its own AWS KMS key, restored from a backup independently, and moved between clusters within seconds, with no application changes. Traditionally, developers building multi-tenant applications had to choose between a dedicated database cluster per tenant for individual control, which raises cost and operational burden, or a shared cluster that lowers cost but gives up per-tenant flexibility. With data groups, you no longer have to choose up front. Each tenant is managed independently within a shared cluster, so you keep per-tenant control while sharing infrastructure. As needs evolve, you can move a tenant to a different c",
+    "published": "2026-12-02T08:00:00Z",
+    "hash": "8b034219310275213aa0d33510d5a67340396d537a539b71cdcf8035010fcd09"
+  },
+  {
+    "title": "Amazon Bedrock AgentCore harness now supports Amazon Ergo",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo/",
+    "source": "AWS What's New",
+    "service": "Amazon Bedrock AgentCore",
+    "category": "Upgrade",
+    "summary": "Today, the managed agent harness in AgentCore supports Ergo from Amazon, on Bedrock. Ergo is a fast, cost effective open weight reasoning model built for software engineering and agentic work. Developers can set amazon.ergo-1.0 as a harness default or switch to it for a single invocation, even mid-session, and the conversation keeps its context with no change to agent logic. The harness calls Ergo through the Amazon Bedrock Converse API, using a cross-Region inference profile. Set the model ID to the profile ID, us.amazon.ergo-1.0 for US Geo or global.amazon.ergo-1.0 for Global, in the Bedrock model configuration with the CreateHarness or InvokeHarness APIs, or with the AgentCore CLI or Console. With US Geo, run your harness in US East (N. Virginia) (us-east-1), US East (Ohio) (us-east-2) or US West (Oregon) (us-west-2). With Global, run your harness in any AWS Region that supports the global profile. To learn more, see Models and instructions and Supported AWS Regions in the Amazon Be",
+    "published": "2026-12-01T17:00:00Z",
+    "hash": "cb397b0ff568b29a0d34783e648ef682f7ca4f4bf90b6623bb44cdc77e608ed6"
+  },
+  {
+    "title": "Amazon Bedrock AgentCore runtime now supports Strands Box",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/",
+    "source": "AWS What's New",
+    "service": "Amazon Bedrock AgentCore",
+    "category": "Upgrade",
+    "summary": "Today, Amazon Bedrock AgentCore runtime announces support for Strands Box, the open source sandbox that confines AI agents and governs their actions with policies written in Dogwood, an open source policy language for agents. Until now, running Strands Box in the cloud meant packaging it yourself and setting up the AWS resources by hand. With the AgentCore CLI, you can create an agent project that runs in a Box from the start, test it locally under the same policy it will use in production, and deploy it to AgentCore runtime in a few commands. Agents get layered isolation. Each session runs in its own microVM, and inside it Strands Box checks every file path, command, HTTP request and MCP tool call against your policy, taking into account what the agent has already done. Allowed requests leave through AgentCore gateway, which adds tool credentials from AgentCore identity, so the agent never holds them. For production agents, you can also place the runtime in a VPC with no internet rout",
+    "published": "2026-12-01T16:00:00Z",
+    "hash": "9fd4534e229da14215cb3b85a405ff882ad26fb90b091dfafd5f90868b417a83"
+  },
+  {
+    "title": "Amazon Bedrock AgentCore now brings third-party guardrails to AgentCore policy",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-policy-3-p-guardrails/",
+    "source": "AWS What's New",
+    "service": "Amazon Bedrock AgentCore",
+    "category": "Release",
+    "summary": "Today, AWS announces third-party guardrails for Amazon Bedrock AgentCore, a new capability in AgentCore policy, in general availability. It lets organizations building AI agents apply security checks from providers they already use. AgentCore then makes consistent allow or deny decisions before selected agent actions proceed. Customers can use guardrails from Check Point Lakera Guard, Netskope AI Guardrails, Rubrik Agent Cloud, SentinelOne Prompt Security, and Zscaler AI Guard, with CrowdStrike coming soon. Security and application teams can protect prompts, model responses, and tool interactions without building a separate enforcement integration into every agent. Customers bring their existing provider license and credentials, add the provider in AgentCore, and choose individual detectors or an existing provider profile. The provider returns a detection result, and AgentCore policy applies the customer's policy to make the final decision. Enforcement happens outside the agent's code,",
+    "published": "2026-12-01T16:00:00Z",
+    "hash": "4aad17436f1315030af2c9c4854f1507d884e71c8119ebd6d4b5f303c2e397b6"
+  },
+  {
+    "title": "Amazon Bedrock AgentCore adds cost visibility for every agent and fleet, plus lower-cost evaluations",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/",
+    "source": "AWS What's New",
+    "service": "Amazon Bedrock AgentCore",
+    "category": "Release",
+    "summary": "Today at AWS re:Invent, AWS announced new cost visibility capabilities for Amazon Bedrock AgentCore, helping organizations monitor, allocate, and optimize AI agent spending at scale. Unlike traditional applications, AI agents dynamically select models, invoke tools, and execute multi-step workflows, making costs difficult to predict. AgentCore now provides near-real-time cost estimates across agents, sessions, and AWS accounts, helping teams manage spending as they scale from pilot to production. AWS Agent Registry gives teams a single view of agent cost and usage across AWS accounts, available in preview for agents on AgentCore Runtime. AgentCore Observability cost visibility (also in preview) shows estimated costs by session, trace, and span, with a breakdown by model inference, compute, memory, gateway, and tools. Builders can also set Amazon CloudWatch alarms for cost thresholds and proactive monitoring. Cost visibility in AgentCore Observability is available in US West (Oregon), U",
+    "published": "2026-12-01T16:00:00Z",
+    "hash": "be5af620589a7f909b0fdad5a3a68e25b9c8811da7d73022dddecc6d1149c032"
+  },
+  {
+    "title": "Amazon Athena powered by DuckDB, now available in preview",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb",
+    "source": "AWS What's New",
+    "service": "Amazon Athena",
+    "category": "Upgrade",
+    "summary": "Amazon Athena powered by DuckDB, now in preview, brings the speed and simplicity of DuckDB, the open-source analytical database, to Athena’s serverless, fully managed query service. Queries now run up to 2x faster and cost up to 50% less on large datasets compared to Athena version 3. Athena can spread a single query across many nodes, returning results in seconds on tens of terabytes of data. AI agents often run many exploratory queries before they answer a single question. With Athena powered by DuckDB, those queries run faster and cost less, so agents reach answers sooner. Agents and applications can now work with Athena over Apache Arrow, using the new streaming API and Arrow Database Connectivity (ADBC) driver, so results stream directly into data science tools as they arrive, with no extra conversion step. Also new is the DuckDB extension for Athena, an open-source extension that lets users build SQL in DuckDB on their laptop, then run those queries on Athena when they need to sc",
+    "published": "2026-12-01T14:59:00Z",
+    "hash": "48e7f7420ca899ed3c5c5014f981629ac6be97fd21609e6e495ff4334454b527"
+  },
+  {
+    "title": "Amazon Redshift Serverless now lets you run SQL within seconds with no setup",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-serverless-express-configuration/",
+    "source": "AWS What's New",
+    "service": "Amazon Redshift",
+    "category": "General Announcement",
+    "summary": "Amazon Redshift now offers a new Amazon Redshift Serverless express configuration experience that lets you start running SQL on your data in about 2 seconds, with no compute or networking setup required. Through a service-managed regional endpoint, you can query data registered in the AWS Glue Data Catalog , including Redshift Managed Storage registered through Amazon Redshift federated permissions , Amazon S3 Tables , and Amazon S3 data in open formats such as Apache Iceberg , Parquet, CSV, and JSON. You pay only while your queries run and nothing while the endpoint is idle. With this new experience, AI agents and applications can run SQL through the Amazon Redshift Data API , and business analysts and data scientists can run queries from Amazon Redshift Query Editor v2 , Amazon SageMaker Unified Studio , AWS Quick , and the JDBC , ODBC , and Python connectors. Because it uses the same query engine and SQL dialect as Amazon Redshift Serverless, your teams can go from question to answe",
+    "published": "2026-12-01T14:00:00Z",
+    "hash": "68ee7601da546bf8e336a26b8e209a7bc9815d21265c721340dff95ef43793ec"
+  },
+  {
+    "title": "Amazon Redshift extension for DuckDB brings warehouse scale to local SQL",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-redshift-duckdb-extension/",
+    "source": "AWS What's New",
+    "service": "Amazon Redshift",
+    "category": "General Announcement",
+    "summary": "Amazon Redshift now offers the Redshift extension for DuckDB , an open source extension that lets you run Amazon Redshift SQL from a local DuckDB session. Query results come back as DuckDB relations, so you can join them with local Parquet and CSV files in the same statement. The extension works with Amazon Redshift provisioned clusters and Amazon Redshift Serverless. AI agents, applications, and analysts that use DuckDB can now run a query on Amazon Redshift when it outgrows a single machine, without moving data or leaving the DuckDB session. Amazon Redshift queries data where it already lives, including Redshift Managed Storage, Amazon S3 Tables , and Amazon S3 data in open formats such as Apache Iceberg . If you export data from Amazon Redshift to Amazon S3 today to read it in DuckDB, you can now query those tables directly and work with the latest data. In addition, Redshift Serverless now offers a new experience with express configuration that lets you run SQL within seconds with ",
+    "published": "2026-12-01T13:00:00Z",
+    "hash": "eb333d6c7b50ce7ac57f7085984faa56be90b5a1a4071ab80fc9b679ed9eb3b4"
+  },
+  {
+    "title": "Introducing High-Frequency Graviton5-based Amazon EC2 X9gdz instances",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/high-frequency-graviton5-ec2-x9gdz/",
+    "source": "AWS What's New",
+    "service": "Amazon EC2",
+    "category": "Release",
+    "summary": "AWS is announcing the preview of Amazon EC2 X9gdz instances, the fastest instances in AWS for electronic design automation (EDA) workloads and the highest-frequency Graviton-based instances available. X9gdz instances are powered by a high-frequency variant of AWS Graviton5 processors and are purpose-built for workloads that demand high per-core performance, including EDA, relational databases, real-time analytics, and simulation modeling. X9gdz instances offer a 1:16 vCPU to memory ratio with up to 96 vCPUs, 1.5TiB of memory, and 11.4TB of local NVMe SSD storage. This lets customers keep large datasets in memory for faster query response and higher transaction throughput and benefits workloads requiring low-latency storage access. For EDA workloads such as RTL simulation, formal verification, place and route (P&R), and static timing sign-off, X9gdz instances deliver the highest performance of any instance in AWS. They accelerate sequential EDA jobs by up to 32% compared to comparable i",
+    "published": "2026-12-01T08:08:00Z",
+    "hash": "3c39729fb9fa32b2ed60654e7731590327efc620af9ec1e48b8495c8b0975a39"
+  },
+  {
+    "title": "​​​​Amazon EC2 M6 and Amazon EC2 M5 Pro Mac instances now in preview​​​",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-m6-m5-pro-mac-preview/",
+    "source": "AWS What's New",
+    "service": "Amazon EC2",
+    "category": "Release",
+    "summary": "​​​​​​​Amazon EC2 M6 and Amazon EC2 M5 Pro Mac instances are now available in preview for iOS and macOS developers. These instances, built on Apple M6 and M5 Pro chips, deliver performance improvements for application builds, testing, CI/CD pipelines, and AI coding agents.​​​​​​ ​​​​​​​​​​Amazon EC2 M6 Mac instances are powered by the Apple M6 chip with a 12-core CPU, 12-core GPU, and 32GB of unified memory, offering up to 34% better application build performance compared to Amazon EC2 M4 Mac instances. Amazon EC2 M5 Pro Mac instances are powered by the Apple M5 Pro chip with an 18-core CPU, 20-core GPU, and 64GB of unified memory, offering up to 22% better application build performance compared to Amazon EC2 M4 Pro Mac instances.​​​​​​​​​ ​​The preview is available in US East (Ohio). To learn more and sign up for the preview, visit the Amazon EC2 Mac page .​",
+    "published": "2026-12-01T08:00:00Z",
+    "hash": "e767631c8c1fd00c47d944871a528ce2064cbb6ae2bd0c1ec426d60446e7fb2f"
+  },
+  {
+    "title": "Introducing storage-optimized Amazon EC2 I9g and I9ge instances",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-i9g-and-i9ge-instances/",
+    "source": "AWS What's New",
+    "service": "Amazon EC2",
+    "category": "Release",
+    "summary": "Announcing the general availability of Amazon EC2 I9g and I9ge, the next generation of storage optimized instances powered by AWS Graviton5 processors and 3rd generation AWS Nitro SSDs. Both I9g and I9ge instances offer up to 25% better compute performance over prior generation storage optimized instances. I9g instances deliver up to 45TB of NVMe storage, the highest compute and storage performance per TB among storage optimized instances (up to 100% higher real-time storage performance over prior generation), and the best real-time storage price-performance among major cloud providers. They are purpose-built for workloads where every microsecond of I/O latency matters such as transactional databases, high-speed caches, and real-time analytics. I9ge instances deliver up to 120TB of NVMe storage (up to 20% higher real-time storage performance over prior generation) with the largest capacity, and highest network bandwidth among storage optimized instances. They are designed for throughpu",
+    "published": "2026-12-01T08:00:00Z",
+    "hash": "78e0dcde9cd2a1b0bace71f1fab01cd8f192f2c34b575210f0611a677e81f69c"
+  },
+  {
+    "title": "Introducing memory-optimized Amazon EC2 X9g and X9gd instances",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/memory-optimized-ec2-x9g-x9gd-instances/",
+    "source": "AWS What's New",
+    "service": "Amazon EC2",
+    "category": "Release",
+    "summary": "AWS is announcing the general availability of new memory-optimized Amazon EC2 X9g and X9gd instances. X9g and X9gd instances are powered by AWS Graviton5 processors that deliver up to 25% better compute performance than prior generation Graviton4-based X8g instances. They are ideal for memory-intensive workloads including real-time data analytics, in-memory databases, vector databases, high-performance relational databases, and electronic design automation (EDA) workloads. X9g and X9gd instances offer a 1:16 vCPU to memory ratio with up to 3TiB of memory, a 5x larger L3 cache, and DDR5 8800 MT/s memory, the fastest memory available in the cloud, compared to prior generation X8g instances. X9gd instances include local NVMe SSD storage with up to 11.4TB of capacity for workloads requiring low-latency storage access. Both instance types deliver up to 2x more network and up to 1.8x more Amazon EBS bandwidth over X8g. These instances are built on the sixth-generation AWS Nitro System and fe",
+    "published": "2026-12-01T08:00:00Z",
+    "hash": "63776b51ec0b6589c947d3d7ede99b3131a2a65d59569c48d7458f6f7e80c751"
+  },
+  {
+    "title": "AWS Identity and Access Management (IAM) announces support for agent and workload identity (preview)",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/",
+    "source": "AWS What's New",
+    "service": "AWS Identity and Access Management",
+    "category": "Release",
+    "summary": "Today, AWS Identity and Access Management (IAM) announces support for verifiable AI agent and workload identities, now in preview. Each agent or workload (a non-human caller, such as an application, service, or automated workflow) gets its own identity that builds on your existing IAM roles. The role defines what it can do. The identity shows exactly which agent made each request. You can reference the identity in IAM policies and audit it in AWS CloudTrail. With this, you can define identities in the context of your own business, using names you choose. Identities are Secure Production Identity Framework for Everyone (SPIFFE) compliant. AWS issues each identity only after the service running the workload proves what it is. Short-lived credentials, including JSON Web Tokens and X.509 certificates, renew automatically and work with AWS, your APIs, and third-party services. Set up once per account or organization and scale to millions of agents and workloads. IAM for agents is a set of c",
+    "published": "2026-12-01T08:00:00Z",
+    "hash": "e1ec2e71ec609a182c86018a7bca200dcb699038529f43569ca91e706706cb68"
+  },
+  {
+    "title": "Amazon EKS announces support for agent and workload identity (Preview)",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/eks-supports-iam-for-agents-preview/",
+    "source": "AWS What's New",
+    "service": "Amazon EKS",
+    "category": "Release",
+    "summary": "Today, Amazon Elastic Kubernetes Service (Amazon EKS) announces support for agent and workload identity from AWS Identity and Access Management (IAM) , in preview. An IAM role controls what a pod can access in AWS. Now Amazon EKS Pod Identity also gives each agent or workload its own verifiable identity. That identity stays with the workload regardless of which role it uses. So you can grant access to a specific workload and audit its activity against a single identity, both inside and outside AWS. With agent and workload identity, you define identities in the context of your own business, using names you choose. Identities are compliant with the Secure Production Identity Framework for Everyone (SPIFFE) standard. AWS issues each identity only after Amazon EKS verifies the pod that requests it. Workloads receive short-lived credentials, including JSON Web Tokens (JWTs) and X.509 certificates, that renew automatically. Workloads use them for identity-based access control in AWS, mutual ",
+    "published": "2026-12-01T08:00:00Z",
+    "hash": "5174ef0d540ef0d4fda264e2e0ff99a34c95788df004449ce367afde31490cc0"
+  },
+  {
+    "title": "Amazon EC2 P7-VeraRubin UltraServers and P7-Rubin instances are now generally available",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/",
+    "source": "AWS What's New",
+    "service": "Amazon EC2",
+    "category": "Release",
+    "summary": "Today, AWS announces the general availability of Amazon Elastic Compute Cloud (Amazon EC2) P7-VeraRubin UltraServers, accelerated by NVIDIA Vera Rubin NVL72, and Amazon EC2 P7-Rubin instances, accelerated by NVIDIA Rubin GPUs. Together, they offer the highest GPU performance in Amazon EC2 for AI training and inference. Each P7-VeraRubin UltraServer connects 72 NVIDIA Rubin GPUs in a single NVLink domain, delivering 2.3x the GPU compute and 2.4x the GPU memory bandwidth of P6e-GB300 UltraServers. When deployed as standalone UltraServers, they are ideal for serving multi-trillion-parameter Mixture-of-Experts (MoE) and long-context reasoning models, as well as for fine-tuning large models. When deployed in Amazon EC2 UltraClusters with up to 115.2 Tbps of the latest AWS Elastic Fabric Adapter (EFAv5) scale-out networking bandwidth per UltraServer, they are well-suited for pretraining and serving the largest frontier models across multiple UltraServers. Each P7-Rubin instance features 8 NV",
+    "published": "2026-12-01T08:00:00Z",
+    "hash": "9919ed9337e4feb3738714dfa96199319c935f1e4333ba3862a8126e31bf8dc5"
+  },
+  {
+    "title": "Amazon EC2 C9gn instances powered by AWS Graviton5 now in preview",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c9gn-instances-preview/",
+    "source": "AWS What's New",
+    "service": "Amazon EC2",
+    "category": "Release",
+    "summary": "​​Starting today, new network-optimized Amazon Elastic Compute Cloud (Amazon EC2) C9gn instances, powered by AWS Graviton5 processors, are available in preview. AWS Graviton5 processors are custom designed by AWS to provide the best price performance for workloads in Amazon EC2. C9gn instances are the first EC2 compute instances to feature AWS Nitro v7 Cards, the next generation of AWS networking technology. They offer up to 600 Gbps of network bandwidth, the highest among network-optimized EC2 instances, along with up to 50% higher packet performance, and up to 25% better compute performance than AWS Graviton4-based C8gn instances.​ ​​​C9gn instances are built on the AWS Nitro System, a collection of hardware and software innovations designed by AWS. The AWS Nitro System enables the delivery of efficient, flexible, and secure cloud services with strong isolation, private networking, and fast local storage. C9gn instances are ideal for network-intensive workloads such as network virtua",
+    "published": "2026-12-01T08:00:00Z",
+    "hash": "38c4ae377ab79e33f3c1422e37abed47ae880e082fbe9ffec74c4511a98ebfdf"
+  },
+  {
+    "title": "Amazon CloudWatch Omni now includes agent experiments, agent cost, and SLOs",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-omni-agent-observability-v2/",
+    "source": "AWS What's New",
+    "service": "Amazon CloudWatch Omni",
+    "category": "Release",
+    "summary": "Amazon CloudWatch Omni now includes agent experiments, agent cost visibility (in preview), Service Level Objectives (SLOs). With these features, teams can catch agent quality regressions before release, understand agent costs, measure their applications' reliability goals over time, and auto-trigger investigations. With agent experiments, you test a new agent version against your datasets, score each test case with your evaluators, and get a pass or fail verdict before release. A rule can also fail the run when a case that passed on the last passing run now fails. Add one command to your CI pipeline to gate agents on Amazon Bedrock AgentCore Runtime or any HTTPS endpoint. Agent cost (in preview) estimates what your agents' model calls and evaluations by agent, model, session, or an attribute you record on each model call, such as a release version. It covers Amazon Bedrock models wherever your agent runs, and can alert you when an agent's estimated cost reaches a threshold. Service Lev",
+    "published": "2026-12-01T08:00:00Z",
+    "hash": "8ef33aacf09d06469e1cec3ac6505f9e782842c5bb35e4e78d34730e06cf6b4e"
+  },
+  {
+    "title": "Amazon Bedrock Gateway and smart routing are now available in gated preview",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/",
+    "source": "AWS What's New",
+    "service": "Amazon Bedrock",
+    "category": "Release",
+    "summary": "Amazon Bedrock Gateway is a fully managed capability that helps organizations control model access, enforce spending limits, and monitor inference across Amazon Bedrock and supported external model providers. Smart routing in Amazon Bedrock sends each request to the best-fit model, so you pay for the intelligence each task needs. With Amazon Bedrock Gateway, you connect your identity provider, such as Okta or Microsoft Entra ID, or use AWS Identity and Access Management (IAM), and point your applications and coding tools at a gateway. The gateway routes each request to Amazon Bedrock models or to supported external providers using your own credentials. It ties each request to the person or application that sent it, controls which models each user and group can access, and enforces daily, weekly, or monthly dollar limits. Administrators can also define fallback models for when a model is unavailable. Each request is recorded in your Amazon S3 bucket with the caller, model, and cost. You",
+    "published": "2026-12-01T08:00:00Z",
+    "hash": "d8d9162d7de7f782bbc8d4486b1d05717866ea5af874855c8b643bbebd109973"
+  },
+  {
     "title": "AWS Elastic Disaster Recovery now supports Amazon EBS multi-AZ volumes",
     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-drs-supports-ebs-multi-az/",
     "source": "AWS What's New",
