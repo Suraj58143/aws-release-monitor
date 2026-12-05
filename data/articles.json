@@ -20,6 +20,16 @@
     "hash": "d343a2546700f3b22d1b5f586ba62ccefe2d872f8ea94a8b6bd42146fc72889e"
   },
   {
+    "title": "AWS CodeDeploy agent now supports macOS",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-codedeploy-agent-now-supports-macos/",
+    "source": "AWS What's New",
+    "service": "AWS CodeDeploy",
+    "category": "Upgrade",
+    "summary": "AWS CodeDeploy now supports macOS in CodeDeploy agent version 2.1.2 and later, extending deployment capabilities beyond Linux and Windows. CodeDeploy is a fully managed deployment service that automates software deployments to a variety of compute services: Amazon EC2, on-premises servers, Amazon ECS, and AWS Lambda. Teams building for Apple platforms can now bring their Mac infrastructure into the same automated deployment workflows as the rest of their fleet. With macOS support, you can use CodeDeploy to automate application deployments to Mac-based build servers, development machines, and test environments. You can also build unified pipelines across Windows, Linux, and macOS through a single service, maintaining consistent deployment practices across all platforms. The 2.x agent also adds support for Windows Server 2025, RHEL 10, Oracle Linux 8–10, Rocky Linux 9–10, CentOS Stream 9–10, SLES 15, Debian 11–13, Ubuntu Server 24.04–26.04, and ARM (aarch64) architectures. These latest C",
+    "published": "2026-12-02T08:00:00Z",
+    "hash": "20716bb8226cd08950eed5989f75c541111a91eb06d53a812570bbacc38a55b8"
+  },
+  {
     "title": "Aurora PostgreSQL now supports integration with Amazon S3 Tables (Preview)",
     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-s3-tables-preview/",
     "source": "AWS What's New",
