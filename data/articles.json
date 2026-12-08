@@ -1,5 +1,105 @@
 [
   {
+    "title": "Amazon MSK Express brokers now support Apache Kafka DeleteRecords API",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/msk-express-deleterecords-api/",
+    "source": "AWS What's New",
+    "service": "Amazon Managed Streaming for Apache Kafka",
+    "category": "Upgrade",
+    "summary": "Amazon Managed Streaming for Apache Kafka ( Amazon MSK ) now supports the DeleteRecords API on Express brokers. DeleteRecords API allows applications to delete records before a specified offset in a topic partition. This allows customers to reduce storage costs by removing data that has been consumed by downstream applications. MSK Express Brokers are designed to deliver up to 3x more throughput per broker, scale up to 20x faster, and reduce recovery time by 90% compared to Standard Brokers running Apache Kafka. With this launch, customers can now use Kafka Streams applications on Express to purge processed data from repartition topics. These applications can clean up that data as required, preventing unnecessary data accumulation and storage charges. DeleteRecords API support is available for new and existing clusters in all AWS Regions where Express brokers are available, at no additional cost. You can use the API through existing Kafka tools, including kafka-delete-records.sh. To le",
+    "published": "2026-12-07T22:21:00Z",
+    "hash": "8728f86de3f084bcf7df6085b0e3ff2cf96a82be30427c9e015362e4de9ffbd0"
+  },
+  {
+    "title": "AWS Direct Connect announces new location near Columbus, Ohio",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-edged-columbus/",
+    "source": "AWS What's New",
+    "service": "AWS Direct Connect",
+    "category": "General Announcement",
+    "summary": "Today, AWS announced a new AWS Direct Connect location at the Edged data center near Columbus, Ohio. This is the second Direct Connect location in Ohio. From this location, you can establish private, direct network access to all public AWS Regions (except those in China), AWS GovCloud (US) Regions, and AWS Local Zones. The site offers dedicated 10 Gbps and 100 Gbps connections, with MACsec encryption available. Direct Connect lets you establish a private, physical network connection between AWS and your data center, office, or colocation environment. These connections can provide a more consistent network experience than the public internet. For more information on the over 150 Direct Connect locations worldwide, visit the locations section of the Direct Connect product detail pages . Or, visit our getting started page to learn more about how to purchase and deploy Direct Connect.",
+    "published": "2026-12-07T20:00:00Z",
+    "hash": "58edc785f82da1f05618c5bb30f357b1757e1544b3333271f68f4274e398744e"
+  },
+  {
+    "title": "AWS HealthOmics introduces custom S3 prefixes for run outputs",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-custom-output-prefixes/",
+    "source": "AWS What's New",
+    "service": "Amazon Simple Storage Service",
+    "category": "General Announcement",
+    "summary": "Today, AWS HealthOmics adds custom output prefixes, giving you control over where run outputs land in Amazon S3. This simplifies integration of run outputs into downstream systems, eliminating the need to move files after a run completes. AWS HealthOmics is a HIPAA-eligible service that helps healthcare and life sciences customers accelerate scientific breakthroughs at scale with fully managed bioinformatics workflows. By default, HealthOmics organizes run outputs under additional prefixes, including a run identifier, within the Amazon S3 output URI you specify when you start a run. This prevents runs that share the same output URI from overwtiting one another.'s outputs. With custom output prefixes, you can choose to omit these default prefixes, so outputs land exactly where your pipelines and analysis tools expect them. Custom output prefixes is available across all three supported workflow languages: Nextflow, WDL, and CWL and in all AWS Regions where AWS HealthOmics is available: U",
+    "published": "2026-12-07T17:00:00Z",
+    "hash": "35ff12e4896c6a2e421a87cffd135f51bfe844964d5c410f8f680dc887690078"
+  },
+  {
+    "title": "Introducing the new Amazon Bedrock console",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime/",
+    "source": "AWS What's New",
+    "service": "Amazon Bedrock",
+    "category": "Release",
+    "summary": "Today, Amazon Bedrock introduces a new console that helps you build, govern, and scale generative AI applications across your organization. Redesigned for the bedrock-runtime endpoint, the new console brings model discovery, testing, API access, and monitoring into one streamlined workflow, so you can find the right model and move quickly from evaluation to production. Start in the model catalog to discover the latest frontier and open-weight models from leading providers, then compare them in Workbench before writing code. When you're ready to build, connect your application through the Anthropic- and OpenAI-compatible APIs you already use, or through Amazon Bedrock's Converse and InvokeModel APIs. As your applications grow, monitor usage across your account from the dashboard and turn on model invocation logging to record requests for more details. The new console is now available in all commercial AWS Regions. To get started, open the Amazon Bedrock console .",
+    "published": "2026-12-07T15:43:00Z",
+    "hash": "38072ee31732269c9d027dedb3d7067a2a87c173630a28cc906919ed979f5d68"
+  },
+  {
+    "title": "Durability for Amazon ElastiCache for Valkey is now available in the AWS European Sovereign Cloud",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/elasticache-durability-european-sovereign-cloud/",
+    "source": "AWS What's New",
+    "service": "Amazon ElastiCache",
+    "category": "Release",
+    "summary": "Durability for Amazon ElastiCache for Valkey is now available in the AWS European Sovereign Cloud (Germany) Region. With durability, you can use ElastiCache for workloads that need microsecond read latency and can't tolerate data loss, while meeting the data residency, operational autonomy, and resiliency needs of the AWS European Sovereign Cloud. ElastiCache durability stores your data in a Multi-AZ transactional log, which supports fast failover, recovery, and node restarts. You can choose from two write options. Synchronous writes persist data across at least two Availability Zones before responding to the client, providing zero data loss with single-digit millisecond write latency. Asynchronous writes persist data after responding to the client, keeping microsecond write latency at no additional cost. With asynchronous writes, up to 10 seconds of uncommitted data could be lost in a rare failure. Both options keep microsecond read latency. Customers can use durability for workloads ",
+    "published": "2026-12-07T14:35:00Z",
+    "hash": "dbb9e18c152875361e6eaae29bf3b2cd8c9fe252498fdd8f2b244ed18034af4c"
+  },
+  {
+    "title": "AWS IoT Core now supports custom domain names for the AWS IoT credential provider",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-custom-domain-credentials/",
+    "source": "AWS What's New",
+    "service": "AWS IoT",
+    "category": "Upgrade",
+    "summary": "AWS IoT Core now enables you to use configurable endpoints , including custom domain names, when your devices request temporary credentials from the AWS IoT credential provider to securely call other AWS services. Your devices can now use domains you own for both messaging and credentials, and hence AWS endpoint names need not be hard coded into device firmware. This makes it easier to manage, migrate, and scale your device fleet. The AWS IoT credential provider lets devices exchange their X.509 certificates for temporary credentials from AWS Security Token Service (AWS STS). Devices then use these credentials to call AWS services such as Amazon Kinesis Video Streams and Amazon Simple Storage Service . With the new launch, devices can use your own custom domain names to get credentials, the same way they already do for IoT messaging. This keeps your branding consistent and reduces the number of endpoints you configure on each device. Configurable endpoint support for AWS IoT credential",
+    "published": "2026-12-07T08:00:00Z",
+    "hash": "730c86e4764041cced55be488468321f11534c6ae138b843a6570f7e65f5026c"
+  },
+  {
+    "title": "AWS Free Tier adds new ways to earn credits with AWS Amplify and Amazon DynamoDB",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/free-tier-credits-amplify-dynamodb/",
+    "source": "AWS What's New",
+    "service": "Amazon DynamoDB",
+    "category": "Release",
+    "summary": "New AWS customers can now earn AWS Free Tier credits with two new activities: deploying a full-stack web app with AWS Amplify and creating a table with Amazon DynamoDB. Each activity guides you step by step from the AWS Console Home so you can get hands-on with AWS services. With seven activities available, choose any five and earn USD $20 for each, up to USD $100 in additional credits, on top of the USD $100 you receive when you sign up.. In the Amplify activity, you launch a React, Next.js, Astro, or Nuxt app with a managed database and user sign-in. You can deploy from Git, from a zip file, or with an AI agent, and Amplify builds and hosts the app with no servers to manage. In the DynamoDB activity, you create a table and learn the essential settings for a serverless, fully managed NoSQL database. The activities are available to new customers on the Free account plan and the Paid account plan. You can find them in the Explore AWS widget on the AWS Console Home dashboard. To learn mo",
+    "published": "2026-12-07T08:00:00Z",
+    "hash": "a778d5f6a9185b30224b0d90a89affb20bacddbf3f299f2b0e9dc7899afcf2bc"
+  },
+  {
+    "title": "Amazon EC2 High Memory U7i instances now available in AWS Asia Pacific (New Zealand) region",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-u7i-instances-new-zealand/",
+    "source": "AWS What's New",
+    "service": "Amazon EC2",
+    "category": "Release",
+    "summary": "Amazon EC2 High Memory U7in-16TB instances (u7in-16tb.224xlarge) are now available in the AWS Asia Pacific (New Zealand) region. U7i instances are part of the AWS 7th generation and are powered by custom fourth generation Intel Xeon Scalable processors (Sapphire Rapids). U7in-16TB instances offer 16 TiB of DDR5 memory, enabling customers to scale transaction processing throughput in a fast growing data environment. U7in-16TB instances provide 896 vCPUs, up to 100 Gbps of Amazon EBS bandwidth for faster data loading and backups, and 200 Gbps of network bandwidth with support for ENA Express. U7i instances are well suited for customers running mission critical in-memory databases such as SAP HANA, Oracle, and SQL Server. To learn more about U7i instances, visit the Amazon EC2 U7i instances page .",
+    "published": "2026-12-07T08:00:00Z",
+    "hash": "9a6a266b1b98e2814ea546df42e0ee850b6c3775b8372a5b88b8c54e2a48e02a"
+  },
+  {
+    "title": "Amazon Connect Customer provides real-time conversational analytics for end-customer self-service experiences",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-real-time-analytics-self-service/",
+    "source": "AWS What's New",
+    "service": "Amazon Connect",
+    "category": "Service Update",
+    "summary": "Amazon Connect Customer now provides real-time conversational analytics for end-customer self-service experiences. Analytics include customer sentiment throughout the call which helps identify opportunities to improve AI-driven experiences based on actual conversations. Additionally, when automated interactions require human assistance, agents first receive a summary of the AI interaction, helping them understand context immediately and quickly address customer needs. To learn more about conversational analytics, see the Connect Customer Administrator Guide . For a list of conversational analytics features by AWS Region, refer to Availability of Connect Customer features by Region . To learn more about Amazon Connect Customer, an agentic AI solution that helps enterprises deliver exceptional customer experiences, visit the Amazon Connect Customer website.",
+    "published": "2026-12-07T08:00:00Z",
+    "hash": "1e3feefd5935d976eec2e1f3b25b0db2ad1c11f607b66d8e3a8bff4772fd3ff5"
+  },
+  {
+    "title": "Amazon Connect Customer now supports multilingual conversational analytics",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-multilingual-analytics/",
+    "source": "AWS What's New",
+    "service": "Amazon Connect",
+    "category": "Upgrade",
+    "summary": "Amazon Connect Customer now supports analytics for conversations in up to five different languages. The spoken language is automatically detected for each conversation turn, creating transcripts that follow language switches. Language-specific analytics, such as sentiment analysis and redaction, are applied per language where available, and the summary is generated in the most spoken language. The set of languages is configured in a single flow block, eliminating the need for conditional logic or multiple flow blocks. For example, a flow can start by enabling conversational analytics, then provide customers with a greeting and a choice of language. Conversational analytics seamlessly transitions across the language choice and continues tracking language switches throughout the interaction. To learn more about conversational analytics, see the Connect Customer Administrator Guide . For a list of conversational analytics features by AWS Region, refer to Availability of Connect Customer f",
+    "published": "2026-12-07T08:00:00Z",
+    "hash": "9e5879876d0aaa607c0c5ddbe8ac2cb3e9f5f0412319ad3d285aa011e732bd66"
+  },
+  {
     "title": "Announcing database branching for Amazon Aurora PostgreSQL (Preview)",
     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
     "source": "AWS What's New",
