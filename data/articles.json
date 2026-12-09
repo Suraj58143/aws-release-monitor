@@ -1,5 +1,95 @@
 [
   {
+    "title": "Amazon S3 Tables now support up to 100,000 tables per table bucket",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-100k-per-bucket/",
+    "source": "AWS What's New",
+    "service": "Amazon S3 Tables",
+    "category": "Service Update",
+    "summary": "Amazon S3 Tables now support up to 100,000 tables per table bucket, an increase from 10,000. Combined with the quota of 100 table buckets per AWS Region, you can now create up to 10 million tables per Region in an AWS account. The higher quota applies by default to all accounts at no additional cost. The higher quota helps you scale data lakes that use many tables, such as platforms that create a table for each tenant, application, or data source, or workloads that create tables dynamically. You can keep related tables in a single table bucket and apply bucket-level settings, such as encryption, access policies, and replication, to all of them, without splitting them across buckets to stay under the quota. The higher table quota is available in all AWS Regions where S3 Tables is available. To learn more, visit the Amazon S3 Tables product page and S3 Tables AWS Regions, endpoints, and service quotas .",
+    "published": "2026-12-08T23:00:00Z",
+    "hash": "de6b3e42a4ebf5f5caa43148a0067e67ea8efb4669833c48e3de36444fa3a7b8"
+  },
+  {
+    "title": "Amazon Aurora DSQL previews always-online upgrade to MVR 2026.1",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-major-version-upgrades-preview/",
+    "source": "AWS What's New",
+    "service": "Amazon Aurora",
+    "category": "Upgrade",
+    "summary": "Amazon Aurora DSQL now offers a preview of Major Version Release 2026.1 (MVR.2026.1), a new Aurora DSQL major version that features PostgreSQL 18. This preview also introduces always-online major version upgrades, which move a cluster to a new major version release while it remains online and accessible. Aurora DSQL is a serverless, distributed SQL database with PostgreSQL compatibility and active-active multi-Region availability. During an upgrade, your cluster runs both versions over the same data, and reads and writes continue throughout. You connect to the new version by naming it in your connection, test your applications against it, and then make it the cluster's default. Until you decommission the previous version, you can switch back or cancel the upgrade. To try the preview, create an ephemeral cluster in the Aurora DSQL console and choose an early-access feature. Choose Major version upgrades to upgrade a cluster from MVR.2025.1, or Latest DSQL major version to start a new cl",
+    "published": "2026-12-08T22:43:00Z",
+    "hash": "4465d25ab4aa3553ea7ea38a39994cb26d79bf4c50782149152bd103cbb954ad"
+  },
+  {
+    "title": "CVE-2026-146623 - Unverified ownership of the CDK bootstrap asset S3 bucket in the Aspire.Hosting.AWS .NET package",
+    "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-210-aws/",
+    "source": "AWS Security Bulletins",
+    "service": "AWS Cloud Development Kit",
+    "category": "Security",
+    "summary": "Bulletin ID: 2026-210-AWS Publication Date: 12/08/2026 11:30 AM PST Description: We identified CVE-2026-146623, an issue in the AWS CDK stack provisioning of Aspire.Hosting.AWS. Unverified ownership of the AWS CDK bootstrap asset Amazon S3 bucket in the provisioning component in the AWS Aspire.Hosting.AWS .NET package from 13.3.0 before 13.7.4 might allow a remote unauthenticated actor to read CDK file assets, including AWS Lambda deployment packages and nested AWS CloudFormation templates, and to replace the Lambda code and nested templates that AWS CloudFormation deploys in the customer's account. Impacted versions: >= 13.3.0 AND < 13.7.4 Refer to the article for the most up-to-date and complete information.",
+    "published": "2026-12-08T20:27:26Z",
+    "hash": "6a9110bb32676f52f7256317a1cf5a8bed3afc18b16589ceefbb29328ff14f97"
+  },
+  {
+    "title": "Amazon Connect Customer supports information extraction for customer emails",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-email-extraction/",
+    "source": "AWS What's New",
+    "service": "Amazon Connect",
+    "category": "General Announcement",
+    "summary": "Amazon Connect Customer automatically extracts key details from customer emails and their attachments so you can prioritize urgent requests, route emails to the right team, and resolve customer issues faster. The new Information Extraction flow block identifies the customer's intent, sentiment, and language and captures values you specify, such as order IDs and application numbers. To get started, describe what to extract under the Information Extraction tab in the Rules section and use the Information Extraction block in your inbound flows to act on the extracted values. For example, when a customer emails about the status of their loan application, the flow routes it by intent to the loan servicing team. The specialist sees the loan application number, extracted from the attached loan documents, directly in the agent workspace without opening the attachment. Amazon Connect Customer email information extraction is available in the US East (N. Virginia), US West (Oregon), Asia Pacific ",
+    "published": "2026-12-08T20:15:00Z",
+    "hash": "b933420dfadc70d53d25efb3a2f1febdb096beb3b762a920f337124dc7e2911d"
+  },
+  {
+    "title": "AWS Direct Connect announces 100G expansion near Paris, France",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-digitalrealty-paris",
+    "source": "AWS What's New",
+    "service": "AWS Direct Connect",
+    "category": "General Announcement",
+    "summary": "Today, AWS announced the expansion of 10 Gbps and 100 Gbps dedicated connections with MACsec encryption capabilities at the existing AWS Direct Connect location in the Digital Realty PAR7 data center near Paris, France. You can now establish private, direct network access to all public AWS Regions (except those in China), AWS GovCloud Regions, and AWS Local Zones from this location. The Direct Connect service enables you to establish a private, physical network connection between AWS and your data center, office, or colocation environment. These private connections can provide a more consistent network experience than those made over the public internet. For more information on the over 150 Direct Connect locations worldwide, visit the locations section of the Direct Connect product detail pages . Or, visit our getting started page to learn more about how to purchase and deploy Direct Connect.",
+    "published": "2026-12-08T17:00:00Z",
+    "hash": "1f01bd24094d2456dcac30fad1050079dc5054a7ddbab6261c5276db8713638d"
+  },
+  {
+    "title": "Amazon RDS for MySQL announces Amazon RDS Extended Support minor versions 5.7.44-rds.20261202 and 8.0.46-rds.20261202",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mysql-extended-support-minor-5744-8046-rds/",
+    "source": "AWS What's New",
+    "service": "Amazon RDS for MySQL",
+    "category": "Security",
+    "summary": "Amazon Relational Database Service (RDS) for MySQL announces Amazon RDS Extended Support minor versions 5.7.44-rds.20261202 and 8.0.46-rds.20261202. For more details, refer to the Amazon RDS for MySQL release notes . Amazon RDS Extended Support provides up to three additional years of fixes for critical Common Vulnerabilities and Exposures (CVE) and bugs beyond a major version's end of standard support date, giving you more time to upgrade to a new major version. You can upgrade your database using Amazon RDS Blue/Green Deployments , in-place upgrade, or restore from a snapshot. Learn more about performing version upgrades in the Amazon RDS User Guide . This release is supported in all AWS Regions where Amazon RDS for MySQL is available. Learn more about pricing details at Amazon RDS for MySQL pricing . Amazon RDS for MySQL makes it simple to set up, operate, and scale MySQL deployments in the cloud. Create or update a fully managed Amazon RDS database in the Amazon RDS Management Cons",
+    "published": "2026-12-08T17:00:00Z",
+    "hash": "cd101716f635059d8b829998747b5925037857fbe93ad3dda46177a0df014911"
+  },
+  {
+    "title": "Amazon Aurora now supports PostgreSQL 19.0 in the Amazon RDS Database Preview Environment",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-19-rds-database-preview/",
+    "source": "AWS What's New",
+    "service": "Amazon Aurora",
+    "category": "Upgrade",
+    "summary": "Starting today, Amazon Aurora PostgreSQL-Compatible Edition 19.0 is available in the Amazon RDS Database Preview Environment , allowing you to evaluate PostgreSQL 19.0 on Amazon Aurora PostgreSQL-Compatible Edition. This preview supports the open-source pg_textsearch extension and data groups . The pg_textsearch extension brings BM25 full-text ranking to Aurora PostgreSQL, so you can combine BM25 keyword relevance with pgvector semantic similarity in SQL to build hybrid search for applications such as retrieval-augmented generation (RAG), where queries often contain exact terms like product codes or names. Data groups simplify multi-tenancy by letting you encrypt each tenant’s data with its own AWS KMS key, restore it independently, and move it to a different cluster in seconds without application changes. PostgreSQL 19.0 introduces the REPACK command, which unifies and replaces VACUUM FULL and CLUSTER, so you can rebuild a bloated table using REPACK (CONCURRENTLY) without blocking rea",
+    "published": "2026-12-08T17:00:00Z",
+    "hash": "b34686e757e4c3cc727b6c1bde5b5c772b928b1920128a0ba1f3e71ecde9ba7b"
+  },
+  {
+    "title": "AWS Organizations introduces one-time passcode verification for accepting account invitations",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-orgs-one-time-passcode-verification/",
+    "source": "AWS What's New",
+    "service": "AWS Organizations",
+    "category": "Upgrade",
+    "summary": "AWS Organizations now supports one-time passcode (OTP) verification for accepting account invitations. With OTP verification, an account joins an organization only after someone with access to the account's primary email address approves the invitation. This helps protect your accounts from unauthorized transfers between organizations. Previously, any IAM principal in an invited account with the organizations:AcceptHandshake permission could accept an invitation on its own. With this launch, when an invitation requires an OTP verification, AWS Organizations sends an OTP to the invited account's primary (root user) email address, and the invitee must enter it in the AWS Management Console or via the AcceptHandshake API to complete the transfer. When an OTP is required, an IAM permission alone is not sufficient to accept the invitation; the account owner's email acts as an out-of-band second factor. This is especially valuable for customers securely managing large, multi-account estates ",
+    "published": "2026-12-08T08:00:00Z",
+    "hash": "e103239c9413c3478b4109a2ee512718925ce5fe9a435c3419e28cda57100356"
+  },
+  {
+    "title": "Amazon S3 Tables now support CloudWatch metrics for table replication",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-cloudwatch-metrics/",
+    "source": "AWS What's New",
+    "service": "Amazon CloudWatch Metrics",
+    "category": "Service Update",
+    "summary": "Amazon S3 Tables now support Amazon CloudWatch metrics for table replication, so you can track how up to date each replica table is, with metrics updated every minute. With Amazon S3 Tables replication metrics, you can now track replication latency, table updates pending replication, and whether table updates replicated successfully. You can view replication metrics for a single table, or aggregated across a namespace or table bucket. You can also set CloudWatch alarms to notify you when a metric crosses a threshold you choose. Replication metrics are available in all AWS Regions where S3 Tables replication is available. You can turn them on for each replication destination using the Amazon S3 console, AWS SDKs, S3 Tables API, or AWS CLI, and standard CloudWatch charges apply. To learn more, see the S3 Tables product page , Replicating S3 Tables in the Amazon S3 User Guide, and Amazon CloudWatch pricing .",
+    "published": "2026-12-08T08:00:00Z",
+    "hash": "2813d4ea3d39fd38f871d69d3d3810c88da6674e6e51f88bc64846b642bc0f79"
+  },
+  {
     "title": "Amazon MSK Express brokers now support Apache Kafka DeleteRecords API",
     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/msk-express-deleterecords-api/",
     "source": "AWS What's New",
