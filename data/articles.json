@@ -1,5 +1,45 @@
 [
   {
+    "title": "Amazon Redshift simplifies federated permissions setup across multiple warehouses",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-federated-permissions-multi-warehouse",
+    "source": "AWS What's New",
+    "service": "Amazon Redshift",
+    "category": "General Announcement",
+    "summary": "Amazon Redshift now simplifies federated permissions setup and supports trusted identity propagation (TIP) across warehouses. With this simplified setup, you register a warehouse to use federated permissions and define data permissions once, and Amazon Redshift automatically enforces them for TIP identities across all warehouses in your account. Federated permissions also now support the new Amazon Redshift Serverless express configuration experience, which lets you start running SQL on your data within seconds. To get started, register your Amazon Redshift Serverless namespaces or provisioned clusters with Amazon Redshift multi-warehouse using the Amazon Redshift console or AWS CLI. You can then query all registered namespaces and clusters from any Amazon Redshift warehouse in your account using the Redshift query editor or any supported SQL client. Amazon Redshift federated permissions is available at no additional cost in supported AWS Regions . To learn more, visit the Amazon Redsh",
+    "published": "2026-12-09T18:06:00Z",
+    "hash": "4e88c7ada115b53baa724e5b8add3218420393a23b071251a50181d9b74bdb16"
+  },
+  {
+    "title": "AWS Workload Credentials Provider now supports Region failover for AWS Secrets Manager",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-workload-credentials-provider-failover/",
+    "source": "AWS What's New",
+    "service": "AWS Secrets Manager",
+    "category": "Upgrade",
+    "summary": "The AWS Workload Credentials Provider now supports Region failover, improving availability for applications that use AWS Secrets Manager during Regional disruptions or throttling. If your primary Region becomes unavailable, the provider automatically retrieves secrets from a failover Region that you configure, so your applications can continue to retrieve secrets during a Regional disruption. The provider always tries your primary Region first and fails over only when it encounters errors that might succeed in another Region, such as service errors, timeouts, or throttling. For role-based access, the provider also fails over AWS STS credential requests. To use this feature, configure a default failover Region or specify different failover Regions for individual secrets. Your secrets need to exist in both Regions with the same name and value. Secrets Manager multi-Region secrets handle this automatically. Region failover is available in all AWS Regions where AWS Secrets Manager is avail",
+    "published": "2026-12-09T08:00:00Z",
+    "hash": "661d2217ac0768eb631ea9a55ba6590adcd77ed2c14b40a8bab3da043ebcfc08"
+  },
+  {
+    "title": "AWS Direct Connect announces maintenance signaling BGP communities",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/direct-connect-maintenance-bgp/",
+    "source": "AWS What's New",
+    "service": "AWS Direct Connect",
+    "category": "Service Update",
+    "summary": "AWS Direct Connect now signals planned maintenance events using BGP communities, giving customers an explicit trigger to fail over traffic before routes are withdrawn. Previously, Direct Connect prepended the AS path before maintenance, but this wasn't always sufficient to shift traffic — particularly when customers use AS path prepending at varying lengths in their own networks. The existing prepend continues, and Direct Connect now also attaches two BGP communities to routes from endpoints under maintenance: 7224:2200 and the RFC 8326 GRACEFUL_SHUTDOWN well-known community (65535:0). Customers can configure their routers to match these communities and reroute traffic according to their own routing policy while routes are still being advertised on the maintenance path. For example, an import policy can lower local preference or prepend the customer's own ASN when 7224:2200 is present. Routers that implement RFC 8326 can also act on the GRACEFUL_SHUTDOWN community natively. Once config",
+    "published": "2026-12-09T08:00:00Z",
+    "hash": "b152c05de5441e9f8c7971a78df2a794a264a261055799740fb356a4af836d40"
+  },
+  {
+    "title": "Amazon EKS Cluster Insights now provides CA rotation worker node status",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/eks-cluster-insights-ca-rotation-status/",
+    "source": "AWS What's New",
+    "service": "Amazon EKS",
+    "category": "General Announcement",
+    "summary": "Amazon Elastic Kubernetes Service (Amazon EKS) now includes a cluster insight that shows whether your worker nodes are ready for a certificate authority (CA) rotation. Cluster Insights automatically scans your Amazon EKS clusters for issues that can affect operations and upgrades. The new insight helps platform teams keep worker nodes connected during a cluster CA rotation. Worker nodes that don't trust the successor CA lose connectivity to the cluster when it is activated. AWS automatically updates Amazon EKS Auto Mode and AWS Fargate worker nodes so they stay connected, while you update the nodes you manage, such as managed node groups. The insight appears automatically when a CA rotation on your cluster requires action, and it shows the readiness status of each worker node, along with the activation date and a recommended next step. The CA rotation worker node status insight is available in the Amazon EKS console and API at no additional cost, and there is nothing to enable. It is a",
+    "published": "2026-12-09T08:00:00Z",
+    "hash": "6edf71b84a2ad424de7409a80d591aa9a3cb3541af1afe8ef9145f1f15046d5b"
+  },
+  {
     "title": "Amazon S3 Tables now support up to 100,000 tables per table bucket",
     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-100k-per-bucket/",
     "source": "AWS What's New",
@@ -18,6 +58,16 @@
     "summary": "Amazon Aurora DSQL now offers a preview of Major Version Release 2026.1 (MVR.2026.1), a new Aurora DSQL major version that features PostgreSQL 18. This preview also introduces always-online major version upgrades, which move a cluster to a new major version release while it remains online and accessible. Aurora DSQL is a serverless, distributed SQL database with PostgreSQL compatibility and active-active multi-Region availability. During an upgrade, your cluster runs both versions over the same data, and reads and writes continue throughout. You connect to the new version by naming it in your connection, test your applications against it, and then make it the cluster's default. Until you decommission the previous version, you can switch back or cancel the upgrade. To try the preview, create an ephemeral cluster in the Aurora DSQL console and choose an early-access feature. Choose Major version upgrades to upgrade a cluster from MVR.2025.1, or Latest DSQL major version to start a new cl",
     "published": "2026-12-08T22:43:00Z",
     "hash": "4465d25ab4aa3553ea7ea38a39994cb26d79bf4c50782149152bd103cbb954ad"
+  },
+  {
+    "title": "Amazon ECS now provides Quick Search in the AWS Management Console",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ecs-console-quick-search/",
+    "source": "AWS What's New",
+    "service": "Amazon ECS",
+    "category": "Release",
+    "summary": "Amazon Elastic Container Service (Amazon ECS) now provides Quick Search in the AWS Management Console, a single entry point to find any Amazon ECS resource by its ID, ARN, or name. With this launch, customers can paste an identifier from an alarm, log line, or stack output and go directly to the resource's detail page without knowing which cluster it belongs to, reducing the time it takes to locate resources and troubleshoot issues. Quick Search introduces a search experience that you can open from any Amazon ECS page with Cmd+K (Ctrl+K on Windows and Linux). As you type, it shows matching services, clusters, task definitions, capacity providers, and container instances, each labeled by resource type. You can also paste an ARN, or a task ID from an alarm or a log line, to go straight to the resource. Recently visited resources appear as soon as you open Quick Search, and you can navigate results entirely from the keyboard, making it easier to move from an alert to the resource you need",
+    "published": "2026-12-08T21:40:00Z",
+    "hash": "da667817702c525c5e6a1a3b278bfaaa377cb7c09dbb7871559c1566ac1ec988"
   },
   {
     "title": "CVE-2026-146623 - Unverified ownership of the CDK bootstrap asset S3 bucket in the Aspire.Hosting.AWS .NET package",
