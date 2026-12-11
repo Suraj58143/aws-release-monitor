@@ -1,5 +1,75 @@
 [
   {
+    "title": "Amazon OpenSearch Service supports intelligent ingestion of structured data from Amazon S3",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3",
+    "source": "AWS What's New",
+    "service": "Amazon OpenSearch Service",
+    "category": "Upgrade",
+    "summary": "Amazon OpenSearch Service managed domains now support intelligent ingestion for structured data in Amazon S3. Intelligent ingestion is a native capability that makes data searchable in your domain without building or running an ingestion pipeline. In the AWS Management Console, choose your domain, point to your S3 bucket, and start ingestion in one click, or start it with a single API call. Intelligent ingestion reads records from JSON, NDJSON, and JSON array objects in S3, and applies the transformations you select and indexes the results into your domain. You can also generate sparse vector embeddings during ingestion through automatic semantic enrichment, so the same records support semantic search alongside keyword queries and aggregations. Use an ingestion job to migrate or backfill existing data, or an ingestion stream to keep an index in sync as new logs, events, and records arrive in S3. Source buckets can be in the same AWS account as the domain or in a different one. Because ",
+    "published": "2026-12-10T21:22:00Z",
+    "hash": "3aec8ec965596e8def8709a087716d873c58ea17a92b6283866395ee6d051e97"
+  },
+  {
+    "title": "Amazon Neptune announces NeptuneMemory, open source persistent memory for AI agents",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/neptunememory-amazon-neptune/",
+    "source": "AWS What's New",
+    "service": "Amazon Neptune",
+    "category": "Release",
+    "summary": "Today we are announcing the release of NeptuneMemory, an open source, graph-based memory system that gives AI agents long-term memory across sessions, teams, and projects. Most agents start every session from nothing. They repeat mistakes, lose the reasons behind decisions, and cannot share what they learned. NeptuneMemory keeps that knowledge in a shared context graph on Amazon Neptune Analytics, so every agent starts with what the team already knows, without managing memory files and copying them between projects and tools. NeptuneMemory is a Model Context Protocol (MCP) server that works with Kiro CLI, Claude Code, Codex, Cursor, and any other MCP-compatible harness, so memory is not tied to one tool. Several people and several agents can share the same memory, each picking up where another left off. Every turn is captured and the current project's rules are added to each prompt, so agents follow team conventions without being reminded. The graph keeps decisions with their reasoning",
+    "published": "2026-12-10T17:07:00Z",
+    "hash": "ca2db14dd90950b17049be203abd08196960a94dcca6dea5c14a1dd34d8c7c80"
+  },
+  {
+    "title": "Route 53 Resolver endpoints is now available on Second Generation Outpost",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/route-53-resolver-outpost-gen-2/",
+    "source": "AWS What's New",
+    "service": "Amazon Route 53",
+    "category": "Release",
+    "summary": "Amazon Route 53 Resolver endpoints are now available on multi-rack second-generation AWS Outposts racks. Enabling managed DNS resolution between your Outpost and your on-premises network, and it runs locally on the Outpost. You can create inbound and outbound IPv4 Resolver endpoints on multi-rack second-generation Outposts. Inbound endpoints let your on-premises systems resolve names hosted on your Outpost, and outbound endpoints let your Outpost resolve on-premises names. This capability was already available on first-generation Outposts racks. Because resolution runs on the rack, DNS keeps working even when the Outpost loses its connection to the parent Region. Route 53 Resolver on multi-rack second-generation Outposts is available in US East (N. Virginia), US East (Ohio), US West (N. California), US West (Oregon). Pricing is the same as on first-generation Outposts racks, $0.125 per ENI per hour. To get started, see the Route 53 Resolver on Outposts documentation . For pricing detai",
+    "published": "2026-12-10T08:00:00Z",
+    "hash": "8c137ebad1516d07daadee7231a241c6a3a4ccfc34bd1dea640c24a015251f22"
+  },
+  {
+    "title": "AWS Marketplace now supports Tax collection and self-service tax management for sellers in Colombia",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace-colombia-tax-collection/",
+    "source": "AWS What's New",
+    "service": "AWS Marketplace",
+    "category": "Upgrade",
+    "summary": "AWS Marketplace now collects Colombian value added tax (IVA) on professional services purchases between buyers and sellers in Colombia. When buyers and sellers transact through AWS Marketplace, applicable Colombia VAT is calculated at the time of purchase and included on the commercial invoice. To apply the correct tax treatment, buyers in Colombia upload their tax ID and Taxpayer Registry Certificate ( Registro Único Tributario or RUT ) document in Tax Settings i n the AWS Billing and Cost Management console . Buyers receive one commercial invoice per seller tax ID, which identifies the seller as the supplier. Colombian sellers remain responsible for issuing local electronic invoices under Colombian regulations. To support this, AWS shares the transaction details needed to issue local electronic invoices, along with the related commercial invoice. Also new, sellers can now manage tax settings, tax documents, and invoices in AWS Partner Central . These items have moved from the AWS Mar",
+    "published": "2026-12-10T08:00:00Z",
+    "hash": "55d7e5be078b6120380d403deabebd5691ed888b015b5892c6b0dd159f419db7"
+  },
+  {
+    "title": "Amazon SES introduces Autonomous Replies to enable AI-powered email conversations",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-autonomous-replies/",
+    "source": "AWS What's New",
+    "service": "Amazon SES",
+    "category": "General Announcement",
+    "summary": "Amazon Simple Email Service (Amazon SES) today announces Autonomous Replies, a new capability that enables businesses to transform email communications into intelligent, two-way conversations powered by their AI agents. Businesses can turn order confirmations, appointment reminders, newsletters, and other communications into interactive experiences where recipients can ask questions, make requests, and complete tasks without leaving their email inbox. Autonomous Replies also supports customer-initiated conversations through dedicated email addresses, such as support or booking addresses. With Autonomous Replies, customers can connect AI agents running on Amazon Bedrock AgentCore or integrate their own agents and business logic using AWS Lambda. Amazon SES manages email receiving, message threading, conversation history, and response delivery, enabling developers to focus on their agent's intelligence and business logic. Customers can configure, test, and monitor their conversational em",
+    "published": "2026-12-10T08:00:00Z",
+    "hash": "89ba4eaf4e062f0f4325291445b5bf6f84c28bdd506c8d0d6f9b52b6a601acb6"
+  },
+  {
+    "title": "Amazon Aurora DSQL now supports point-in-time recovery",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-point-in-time-recovery/",
+    "source": "AWS What's New",
+    "service": "Amazon Aurora",
+    "category": "Upgrade",
+    "summary": "Amazon Aurora DSQL is a serverless, distributed SQL database built for the highest levels of availability and virtually unlimited scale. With point-in-time recovery (PITR), you can now restore your Aurora DSQL cluster to any nanosecond within a configurable retention window of up to 35 days. PITR provides continuous backups with sub-second granularity. Previously, periodic snapshots meant data written between backups could not be recovered, leaving gaps in recovery coverage. Now, customers can recover from unwanted data changes caused by human or application errors by specifying a date and time, and Aurora DSQL creates a new cluster with the data as it existed at that exact moment. Customers configure a retention window of 1 to 35 days using the Aurora DSQL console, AWS CLI, or AWS SDKs. PITR is available in all AWS Regions where Aurora DSQL is available. PITR incurs charges for storage based on average cluster size plus journal writes retained within the configured retention window, a",
+    "published": "2026-12-10T08:00:00Z",
+    "hash": "203ff6912dd4558b39ded777696ee67c9b1e37b765cef47bf4f1bdbe1cb5eeb7"
+  },
+  {
+    "title": "Amazon CloudFront VPC origins now support NLBs with TLS listeners",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-cloudfront-vpc-origins-nlb-tls/",
+    "source": "AWS What's New",
+    "service": "Amazon CloudFront",
+    "category": "Upgrade",
+    "summary": "Amazon CloudFront now supports Network Load Balancers (NLBs) with TLS listeners as Amazon Virtual Private Cloud (Amazon VPC) origins. You can keep TLS-terminating NLBs in private subnets and connect them to CloudFront without exposing them to the internet. This extends VPC origins to applications that terminate TLS at Layer 4, so your NLB handles certificate management and decryption instead of your backend targets. Previously, VPC origins supported only NLBs with TCP listeners. To terminate TLS at your NLB, you had to place it in a public subnet and restrict access with security groups, access control lists, and other controls that you had to maintain over time. Now you can place NLBs with TLS listeners in private subnets and make CloudFront the only entry point to your application. This reduces your attack surface and simplifies security management. To get started, add your NLB with a TLS listener as a VPC origin, the same way you add any NLB as a VPC origin. NLBs with TLS listeners ",
+    "published": "2026-12-10T05:30:00Z",
+    "hash": "577c5405fc664ccc133ca62b440d7a4a0a2bb6379c35d9d671cf7e05462b74fa"
+  },
+  {
     "title": "Amazon Redshift simplifies federated permissions setup across multiple warehouses",
     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-federated-permissions-multi-warehouse",
     "source": "AWS What's New",
