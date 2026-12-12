@@ -1,5 +1,35 @@
 [
   {
+    "title": "Amazon Aurora DSQL now supports AWS CloudFormation for CDC streams",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/",
+    "source": "AWS What's New",
+    "service": "AWS CloudFormation",
+    "category": "Upgrade",
+    "summary": "Amazon Aurora DSQL now supports AWS CloudFormation for change data capture (CDC) streams. With the new AWS::DSQL::Stream resource, you can manage CDC streams as code, in the same stack as your cluster and its Kinesis target. A CDC stream delivers committed changes to a Kinesis data stream in your account, as one JSON record for each row with a net change. Using a CloudFormation template, you can pass the Aurora DSQL stream ARN and ID to other resources or stack outputs. You can update a stream's tags in place, and on a multi-Region cluster, a single stream in any one Region captures the changes committed in every Region of the cluster. The Aurora DSQL User Guide includes an example template that creates the Kinesis data stream, the IAM role, and the CDC stream for an existing cluster. CloudFormation support for CDC streams is available in all AWS Regions where Aurora DSQL is available. Standard Aurora DSQL and Amazon Kinesis Data Streams charges apply. To learn more, see Configuring Au",
+    "published": "2026-12-11T16:56:00Z",
+    "hash": "f9abadae72dec7916f4554895f5a6b5f7cf4c5791ada085ccfd21b8f9da7059e"
+  },
+  {
+    "title": "Amazon S3 Vectors now supports server access logging",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/",
+    "source": "AWS What's New",
+    "service": "Amazon S3 Vectors",
+    "category": "Upgrade",
+    "summary": "Amazon S3 Vectors now supports server access logging, providing you detailed records of the requests made to your vector buckets. You can track requests to your vector buckets and indexes, including vector writes and queries, to support security audits, access analysis, and cost attribution. Log delivery is available at no additional cost, and you pay only for the storage of the log files. When you enable server access logging on a vector bucket, S3 delivers logs for requests to all vector indexes in that bucket to a general purpose bucket in the same account and AWS Region. Each record captures the requester, operation, vector bucket, vector index, response status, and request timing, using the same space-delimited format as S3 server access logs for general purpose buckets. Records for query requests also show whether the request included a query vector, query text, a metadata filter, or a pagination token. This lets you reuse your existing log analysis workflows to query S3 Vectors ",
+    "published": "2026-12-11T14:00:00Z",
+    "hash": "81d53d88c83d47ad5b31ae02f46e8b03a987162d6c347508ad7bc36aa8becdbb"
+  },
+  {
+    "title": "AWS IAM extends the no-cost unused access analyzer to all accounts that disable role manager",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-extends-no-cost-analyzer/",
+    "source": "AWS What's New",
+    "service": "AWS Identity and Access Management",
+    "category": "Release",
+    "summary": "Starting today, AWS Identity and Access Management (IAM) provides every account that disables role manager with a no-cost unused access analyzer in IAM Access Analyzer for 120 days, once per account. Previously, the no-cost period was 90 days, and only accounts created using the new AWS experience, where role manager is enabled by default, received the no-cost analyzer. The analyzer reports unused permissions without changing any roles or permissions, so you can scope down your roles toward least privilege. If your account already has a no-cost analyzer, its no-cost period extends from 90 days to 120 days, counted from the date AWS created the analyzer. If your account disabled role manager before this launch and has not received a no-cost analyzer, AWS provides one the next time you disable role manager. After the no-cost period ends, AWS removes the no-cost analyzer and its findings. The removal does not change your roles, permissions, or charges. If your account has no other unused ",
+    "published": "2026-12-11T08:00:00Z",
+    "hash": "556ff4946a040adcb26613b325defa5eeaa005fce88a64d95a4b6d7c972f2078"
+  },
+  {
     "title": "Amazon OpenSearch Service supports intelligent ingestion of structured data from Amazon S3",
     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3",
     "source": "AWS What's New",
@@ -18,6 +48,16 @@
     "summary": "Today we are announcing the release of NeptuneMemory, an open source, graph-based memory system that gives AI agents long-term memory across sessions, teams, and projects. Most agents start every session from nothing. They repeat mistakes, lose the reasons behind decisions, and cannot share what they learned. NeptuneMemory keeps that knowledge in a shared context graph on Amazon Neptune Analytics, so every agent starts with what the team already knows, without managing memory files and copying them between projects and tools. NeptuneMemory is a Model Context Protocol (MCP) server that works with Kiro CLI, Claude Code, Codex, Cursor, and any other MCP-compatible harness, so memory is not tied to one tool. Several people and several agents can share the same memory, each picking up where another left off. Every turn is captured and the current project's rules are added to each prompt, so agents follow team conventions without being reminded. The graph keeps decisions with their reasoning",
     "published": "2026-12-10T17:07:00Z",
     "hash": "ca2db14dd90950b17049be203abd08196960a94dcca6dea5c14a1dd34d8c7c80"
+  },
+  {
+    "title": "Amazon Location Service increases default quotas for Routes, Places, and Maps APIs",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-location-service-api-default-quota-increase/",
+    "source": "AWS What's New",
+    "service": "Amazon Location Service",
+    "category": "Service Update",
+    "summary": "Amazon Location Service now has higher default service quotas for nine Routes, Places, and Maps APIs, with default request rates up to 20 times higher than before. These are the APIs for which customers most often request quota increases. Amazon Location Service is a fully managed service that lets developers add features such as maps, places, routes, geofences, and trackers to their applications. With today's increase, customers running high-throughput workloads such as fleet dispatch, route planning, address geocoding, and map display can scale without first requesting a quota increase, reducing friction when they are onboard new workloads or grow existing ones. The new default quotas are: Routes: The Enhanced CalculateRoutes and CalculateRouteMatrix APIs now default to 100 requests per second (previously 20 and 5). The previous version CalculateRoute and CalculateRouteMatrix APIs now default to 50 requests per second (previously 10 and 5). Places: The Enhanced Geocode and ReverseGeo",
+    "published": "2026-12-10T15:07:00Z",
+    "hash": "6419953cda9af8336bfbc52c0c927254c434c132eeb63a9caf49f5f114966609"
   },
   {
     "title": "Route 53 Resolver endpoints is now available on Second Generation Outpost",
@@ -68,6 +108,16 @@
     "summary": "Amazon CloudFront now supports Network Load Balancers (NLBs) with TLS listeners as Amazon Virtual Private Cloud (Amazon VPC) origins. You can keep TLS-terminating NLBs in private subnets and connect them to CloudFront without exposing them to the internet. This extends VPC origins to applications that terminate TLS at Layer 4, so your NLB handles certificate management and decryption instead of your backend targets. Previously, VPC origins supported only NLBs with TCP listeners. To terminate TLS at your NLB, you had to place it in a public subnet and restrict access with security groups, access control lists, and other controls that you had to maintain over time. Now you can place NLBs with TLS listeners in private subnets and make CloudFront the only entry point to your application. This reduces your attack surface and simplifies security management. To get started, add your NLB with a TLS listener as a VPC origin, the same way you add any NLB as a VPC origin. NLBs with TLS listeners ",
     "published": "2026-12-10T05:30:00Z",
     "hash": "577c5405fc664ccc133ca62b440d7a4a0a2bb6379c35d9d671cf7e05462b74fa"
+  },
+  {
+    "title": "AWS CloudFormation now supports organization-wide private type sharing",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-registry-org-sharing/",
+    "source": "AWS What's New",
+    "service": "AWS CloudFormation",
+    "category": "Upgrade",
+    "summary": "AWS CloudFormation now lets you register a private resource type once and share it with accounts across your organization in AWS Organizations, without registering it again in each account. CloudFormation is an infrastructure as code service that lets you model and provision AWS and third-party resources. Previously, using a private resource type in multiple accounts meant registering it separately in each one, which added operational overhead and led to version drift across teams. With organization sharing, platform teams can publish a single, approved version of a custom resource type and make it available to every account that needs it. For example, a central platform team that builds a resource type for internal or AWS services can share it from the management account so application teams in all member accounts deploy the same vetted version. This capability is available in all commercial AWS Regions and the AWS GovCloud (US) Regions. To learn more, see Sharing Private Resource Typ",
+    "published": "2026-12-09T19:53:00Z",
+    "hash": "cf6ea927a92ba7d8f5e28f3ef4ebc3b30d47859c9cf329d914f75a48e7ad1e00"
   },
   {
     "title": "Amazon Redshift simplifies federated permissions setup across multiple warehouses",

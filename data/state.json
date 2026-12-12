@@ -1,7 +1,7 @@
 {
-  "last_run": "2026-12-11T13:18:10Z",
-  "total_articles": 689,
-  "new_articles": 7,
+  "last_run": "2026-12-12T13:24:05Z",
+  "total_articles": 694,
+  "new_articles": 5,
   "sources": {
     "AWS What's New": {
       "url": "https://aws.amazon.com/new/",
@@ -22,9 +22,9 @@
     "AWS Security Bulletins": {
       "url": "https://aws.amazon.com/security/security-bulletins/",
       "status": "ok",
-      "fetched": 28,
-      "normalized": 6,
-      "filtered_out": 22,
+      "fetched": 30,
+      "normalized": 5,
+      "filtered_out": 25,
       "error": ""
     }
   }
