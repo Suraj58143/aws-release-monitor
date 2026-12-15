@@ -1,5 +1,145 @@
 [
   {
+    "title": "AWS Cost Categories now supports Amazon Bedrock product attributes",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cost-categories-amazon-bedrock/",
+    "source": "AWS What's New",
+    "service": "Amazon Bedrock",
+    "category": "Upgrade",
+    "summary": "AWS Cost Categories now supports Amazon Bedrock product attributes in cost category rules, so you can assign Bedrock costs by model, model provider, inference type, and feature. These are the same attributes available in AWS Cost Explorer, AWS Budgets, and AWS Cost Management Dashboards. Rules that use them map Bedrock spend to your business units, with results in Cost Explorer, Budgets, and the AWS Cost and Usage Report (CUR). With this launch, finance teams can allocate spend on each model or provider to the teams using it. The attributes include model (such as Claude Sonnet 5), model provider (such as Anthropic), inference type (such as input tokens), and feature (such as batch inference). Rules can combine them with accounts, cost allocation tags, and other dimensions, and support Is, Is not, Contains, Starts with, and Ends with, so Model Contains Claude covers all Claude models. Rules also add a Service dimension with the service names shown in Cost Explorer, and the existing dime",
+    "published": "2026-12-15T14:37:00Z",
+    "hash": "12ec17df9e9b1f18a23f9d6788e6828cb10369a52dc30fe1cdea52485ef047af"
+  },
+  {
+    "title": "Amazon Managed Service for Apache Flink reduces downtime during application updates, maintenance, and scaling by 70%",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/managed-flink-reduces-downtime/",
+    "source": "AWS What's New",
+    "service": "Amazon Managed Service for Apache Flink",
+    "category": "Upgrade",
+    "summary": "Applications running Apache Flink 2.2 and later on Amazon Managed Service for Apache Flink now have at least 70% less downtime during updates, maintenance, and scaling, compared with open-source Apache Flink. As a result, downstream systems see less processing lag. Each of these operations now runs as a blue/green deployment in Amazon Managed Service for Apache Flink. A new job is prepared on new infrastructure while your current job keeps processing data. Your current job then stops and hands its state to the new job, which picks up where the current job left off with the same processing semantics, including exactly-once. The reduced downtime applies automatically to applications running Flink version 2.2 and later on Amazon Managed Service for Apache Flink, and requires no changes to your application code or configuration. It is available in all AWS Regions where Amazon Managed Service for Apache Flink is available. To learn more, see the Amazon Managed Service for Apache Flink Devel",
+    "published": "2026-12-14T22:31:00Z",
+    "hash": "13db846b562b421a80bcade6c39a7062b70abf9a7ebc3561d1e9c84835940964"
+  },
+  {
+    "title": "Amazon Cognito launches version 10 of the Identity SDK for JavaScript",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-js-sdk-v10/",
+    "source": "AWS What's New",
+    "service": "Amazon Cognito",
+    "category": "Upgrade",
+    "summary": "Amazon Cognito now provides version 10 of the Amazon Cognito Identity SDK for JavaScript. With it, you can add sign-up, sign-in, and session management to browser, server, and edge applications with a single library. Amazon Cognito helps you implement secure sign-in and access control for users, AI agents, and microservices. Previously, you had to choose between an older version of the SDK, which doesn't support recent Amazon Cognito features, the AWS SDK, which requires you to call each API operation and manage tokens yourself, or AWS Amplify, which requires the Amplify framework. Version 10 supports passkeys, choice-based authentication, email one-time passwords, multi-factor authentication with authenticator apps, and failover between multi-Region replicas. It also runs on servers with app clients that use a client secret, so a server-rendered web app can sign users in and keep their sessions in secure cookies. When you upgrade from version 6, your users stay signed in because the n",
+    "published": "2026-12-14T19:00:00Z",
+    "hash": "e91b3dfa2d6f8d677dc435b59eeee896b3bd55970e80735491e795cb58b54a9f"
+  },
+  {
+    "title": "AWS announces general availability of Policy-Based Routing on AWS Transit Gateway",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-transit-gateway-policy-based-routing/",
+    "source": "AWS What's New",
+    "service": "AWS Transit Gateway",
+    "category": "Upgrade",
+    "summary": "AWS Transit Gateway now supports Policy-Based Routing (PBR), giving network administrators granular control over how traffic is forwarded across their AWS network. With PBR, forwarding decisions can be based on a combination of packet attributes including source and destination IP addresses, ports, and protocol rather than destination IP address alone. Previously, customers needing traffic steering or workload isolation had to build multi-VPC architectures with additional routing hops, adding complexity and operational overhead. PBR eliminates this by extending Transit Gateway's native routing capabilities, enabling security architects and enterprise network teams to classify and direct traffic inline without extra infrastructure. Customers associate a policy table with a Transit Gateway attachment and define an ordered set of rules. Each rule classifies traffic and directs matching packets to a specified route table using first-match-wins logic. This supports use cases such as steerin",
+    "published": "2026-12-14T18:23:00Z",
+    "hash": "66a00f85d0b2fa6c78ce68ad91aa235cd959a0b5e17964e727509623f0712641"
+  },
+  {
+    "title": "AWS Network Firewall now detects Agentic Offensive Frameworks",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-network-firewall-agentic-offensive-frameworks",
+    "source": "AWS What's New",
+    "service": "AWS Network Firewall",
+    "category": "Security",
+    "summary": "AWS Network Firewall active threat defense managed rule groups now include indicators of compromise (IoCs) for numerous Agentic Offensive Frameworks (AOFs), including ARTEX, Cairn, CyberStrike, CyberStrike AI, HexStrike, PentAGI, RedAmon, RedCell, ScopeWeaver, Strix, and Xalgorix. Active threat defense managed rule groups provides automated, intelligence-driven protection against dynamic, ongoing threat activities observed across AWS infrastructure. AWS adds these IoCs to the Active threat defense managed rule group for you, so you don't need to update any rules. Threat actors are using AOFs to automate reconnaissance, find vulnerabilities, and run attacks faster and at larger scale. If you already use active threat defense managed rule groups, your firewalls now block traffic to and from infrastructure tied to these frameworks, with no action needed. Your security team can respond to these agentic threats right away without researching, writing, or maintaining its own rules. Active th",
+    "published": "2026-12-14T18:00:00Z",
+    "hash": "83cfa4c3a456a785fd9e70ee1214199bc6168ae28b826395aa756d751ac63000"
+  },
+  {
+    "title": "CVE-2026-150272 - Missing authentication for the Chef local mode server in the AWS-ApplyChefRecipes document in AWS Systems Manager",
+    "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-215-aws/",
+    "source": "AWS Security Bulletins",
+    "service": "AWS Systems Manager",
+    "category": "Security",
+    "summary": "Bulletin ID: 2026-215-AWS Publication Date: 12/14/2026 09:30 AM PST Description: We are aware of CVE-2026-150272, an issue in the AWS-ApplyChefRecipes document in AWS Systems Manager when it runs with Chef Client 11 or 12. During an active document run, Chef local mode starts a local server without authentication, which might allow a local user on the managed instance to run code as root. Linux and Windows instances are affected. Impacted versions: Chef Client 12 prior to 2026-11-03; Chef Client 11 (all versions) Refer to the article for the most up-to-date and complete information.",
+    "published": "2026-12-14T17:54:16Z",
+    "hash": "6c206c4409826016b12ade0b217720115da450bfb387654beaccb7666fffb54c"
+  },
+  {
+    "title": "Amazon DynamoDB global tables with multi-Region strong consistency now support converting single-Region tables with data",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-mrsc-convert-tables-data/",
+    "source": "AWS What's New",
+    "service": "Amazon DynamoDB",
+    "category": "Upgrade",
+    "summary": "Amazon DynamoDB now supports converting an existing single-Region table that contains data into a global table with multi-Region strong consistency (MRSC). DynamoDB copies the existing data to the new replicas while the original table continues serving reads and writes, so you can adopt MRSC for an existing application without creating a replacement table, building a data migration pipeline, or moving application traffic. After the conversion completes, MRSC provides strongly consistent reads across Regions and a recovery point objective (RPO) of zero for acknowledged writes. This supports applications such as user profile management, inventory tracking, and order state management that require strong consistency and high availability across Regions. When a conversion begins, the table starts operating with the higher write and strongly consistent read latency of an MRSC global table, so you can validate your application against the MRSC latency profile before conversion completes. This",
+    "published": "2026-12-14T17:00:00Z",
+    "hash": "6fac07b966e8acc9c974653654299b41e4f20cccba2b1ca61f04aae4c9b155e9"
+  },
+  {
+    "title": "AWS Ops Agent for FinOps (preview): Analyze costs across your organization in AWS Organizations and ask cost questions from AWS Ops Agent",
+    "url": "https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/",
+    "source": "AWS News Blog",
+    "service": "AWS Organizations",
+    "category": "Release",
+    "summary": "Analyze costs across AWS Organizations, ask natural language questions about resource-level cost data in Billing and Cost Management Data Hub, and let engineers check costs from AWS Ops Agent.",
+    "published": "2026-12-14T16:30:02Z",
+    "hash": "94df45c4f7dae9f5c298d7d6515ca289973602f18a7aa7a9dd3d7fa85d831066"
+  },
+  {
+    "title": "AWS CodeBuild now supports Lambda MicroVM compute",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/codebuild-lambda-microvm-support/",
+    "source": "AWS What's New",
+    "service": "AWS CodeBuild",
+    "category": "Upgrade",
+    "summary": "AWS CodeBuild is a fully managed continuous integration service that compiles source code, runs tests, and produces software packages that are ready to deploy. AWS CodeBuild customers can now use Lambda MicroVMs to build and test their software packages. Builds on Lambda MicroVM offer customers fast startup times, Docker support, and build timeouts of up to 8 hours. Each build gets its own MicroVM, providing high isolation. CodeBuild on Lambda MicroVM compute configurations provide up to 32 GB memory, 16 vCPUs, and 128 GB of disk space. With the MicroVM pricing model, you pay per second for the base resources, and additionally only for the extra resources allocated on top. To learn more, see the AWS CodeBuild pricing page . This new compute option is ideal for teams building containerized applications, using self-hosted runners, or executing frequent build jobs that benefit from rapid initialization. Existing buildspec files work unchanged. CodeBuild on Lambda MicroVM compute is now av",
+    "published": "2026-12-14T16:10:00Z",
+    "hash": "eb575af92745e86ee5be343ef172d5a54878aef5c5b0644ed48e2bb290af51cc"
+  },
+  {
+    "title": "Amazon MSK Express brokers, including data delivery to streaming tables for Apache Iceberg, are now available in the AWS European Sovereign Cloud (Germany) region",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-msk-express-streaming-tables-for-apache-iceberg-additional-regions",
+    "source": "AWS What's New",
+    "service": "Amazon Managed Streaming for Apache Kafka",
+    "category": "Release",
+    "summary": "You can now create provisioned Amazon Managed Streaming for Apache Kafka (Amazon MSK) clusters with Express brokers in the AWS European Sovereign Cloud (Germany) region, on both M7g and AWS Graviton4-based M8g instances. You can also use Express brokers to deliver data to streaming tables for Apache Iceberg on Amazon S3 Tables. Express brokers are a broker type for Amazon MSK Provisioned designed to deliver up to 3x more throughput per broker, scale up to 20x faster, and reduce recovery time by 90% compared to Standard brokers running Apache Kafka. Express brokers come pre-configured with Kafka best practices by default, support all Kafka APIs, and provide the same low-latency performance that Amazon MSK customers expect, so you can continue using existing client applications without any changes. Express brokers on AWS Graviton4-based M8g deliver 15% lower compute costs, up to 45% lower P99 produce latency, and 2x faster catch-up for consumers that fall behind, compared to Express brok",
+    "published": "2026-12-14T16:00:00Z",
+    "hash": "4c316e35ab7ebcdc1be246a594351c749f20b915ceddd8da11054cf9687eb89f"
+  },
+  {
+    "title": "The AWS assistant now provides general guidance to AWS Management Console users without IAM permissions",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assistant-without-iam-permissions/",
+    "source": "AWS What's New",
+    "service": "AWS Identity and Access Management",
+    "category": "General Announcement",
+    "summary": "Starting today, the AWS assistant provides guidance based on public AWS knowledge to all AWS Management Console users, without requiring them to set up AWS Identity and Access Management (IAM) permissions. There's no additional cost, and administrators don't need to take any action. Users who already have full assistant permissions see no change. For users without IAM permissions, the assistant doesn't access account resources or store conversation history on the server. For example, a user can ask \"How do I enable versioning on an Amazon S3 bucket?\" and get an answer with links to the relevant documentation and console page. However, if a user asks about their own resources, such as \"List my S3 buckets\", the assistant explains that it can't access account resources and gives steps so the user can find the answer themselves. To get full functionality, users can follow the \"Add permission\" link in the AWS assistant settings to set up permissions, or choose \"Copy request to admin\" to sen",
+    "published": "2026-12-14T08:00:00Z",
+    "hash": "3b75aa1a80c882e36b16f2a582914eb7a766360369be72fcfe9d7f3264de882f"
+  },
+  {
+    "title": "AWS Network Firewall adds logical operators for container attribute filters",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/network-firewall-logical-operators/",
+    "source": "AWS What's New",
+    "service": "AWS Network Firewall",
+    "category": "Upgrade",
+    "summary": "AWS Network Firewall now supports logical operators (OR and NOT) in container attribute-based inspection filters for Amazon Elastic Kubernetes Service (Amazon EKS) and Amazon Elastic Container Service (Amazon ECS). Until now, filters treated every condition as a strict AND, so you needed a separate container association for each label combination. With OR and NOT, you can put several conditions in one container association. Logical operators let you write rules the way you think about your workloads. For example, `app=payments OR app=checkout` applies one policy to two related applications, and `!sys:cluster` excludes system workloads from a rule. This means you need far fewer container associations, firewall policies are simpler to manage, and coverage stays consistent as your container environments grow. You can also use logical operators with wildcard patterns, such as `app=payments-*`, to cover even more workloads with a single filter. Logical operators for container attribute filt",
+    "published": "2026-12-14T08:00:00Z",
+    "hash": "f2532438c73a4471e40c46fe7a177c8824c945b75c21112720d2043ba45e23f0"
+  },
+  {
+    "title": "Amazon S3 Express One Zone is now available in 6 additional AWS Regions",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-express-one-zone-6-additional-regions/",
+    "source": "AWS What's New",
+    "service": "Amazon S3 Express One Zone",
+    "category": "Release",
+    "summary": "The Amazon S3 Express One Zone storage class is now available in 6 additional AWS Regions: Asia Pacific (Osaka), Europe (Milan), Israel (Tel Aviv), Asia Pacific (Hyderabad), Asia Pacific (Melbourne), and Asia Pacific (Thailand). Amazon S3 Express One Zone is a high-performance, single-Availability Zone storage class purpose-built to deliver consistent single-digit millisecond data access for your most frequently accessed data and latency-sensitive applications. S3 Express One Zone delivers data access speed up to 10x faster and request costs up to 80% lower than S3 Standard. It enables workloads such as machine learning training, interactive analytics, and key-value caching in AI search engines to achieve fast data access with high durability and availability. With this expansion, S3 Express One Zone is now available in 25 AWS Regions . For pricing details, visit the S3 pricing page . To learn more, visit the product page and documentation .",
+    "published": "2026-12-14T08:00:00Z",
+    "hash": "9af7ed7a6bca4866b08cb89d8f7a528938dda1fd2ace0f6d346d019f7968ee3e"
+  },
+  {
+    "title": "Amazon Aurora DSQL now supports multi-Region clusters in three additional regions",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-expands-to-three-regions/",
+    "source": "AWS What's New",
+    "service": "Amazon Aurora",
+    "category": "Upgrade",
+    "summary": "Amazon Aurora DSQL now supports Multi-Region peering between Melbourne and Sydney. Aurora DSQL is a serverless, distributed relational database optimized for transactional workloads with an active-active, highly available architecture. Customers building distributed applications can now choose these two Asia Pacific Regions as peer or witness Regions when creating multi-Region clusters. Multi-Region peered clusters in Aurora DSQL provide active Regional endpoints that present a single logical database for concurrent read and write operations with strong data consistency. Customers can now create multi-Region clusters using any two of the available regions for peer clusters and select any other region from the list as the witness region.. These new regions are now available for multi-Region clusters. For more information, see the Aurora DSQL User Guide .",
+    "published": "2026-12-14T08:00:00Z",
+    "hash": "7ab8d83a276cd49e16177af75505fb1b988192e89404a502ff7939453352c66a"
+  },
+  {
     "title": "Amazon Aurora DSQL now supports AWS CloudFormation for CDC streams",
     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/",
     "source": "AWS What's New",
