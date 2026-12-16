@@ -1,5 +1,65 @@
 [
   {
+    "title": "AWS HealthOmics private workflows now support Requester Pays for Amazon S3 buckets",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/",
+    "source": "AWS What's New",
+    "service": "Amazon Simple Storage Service",
+    "category": "Upgrade",
+    "summary": "AWS HealthOmics now supports reading run inputs from Amazon S3 buckets that use a Requester Pays configuration, removing the need to copy shared genomics datasets into your own S3 buckets prior to your runs. AWS HealthOmics is a HIPAA-eligible service that helps healthcare and life sciences customers accelerate scientific breakthroughs with fully managed bioinformatics workflows. Data providers, research consortia, and sequencing partners often share large datasets in Requester Pays buckets, where the account that reads the data pays the request and data transfer charges. With this launch, HealthOmics now reads inputs directly from Requester Pays buckets, and you can now optionally enable Requester Pays when you start a run. Requester Pays is turned off by default and is set for each run, so you decide which runs can incur these charges. When data is read from a Requestor Pays bucket, standard S3 request and data transfer charges apply. There are no additional AWS HealthOmics charges t",
+    "published": "2026-12-15T22:56:00Z",
+    "hash": "449309e8569327d1e539942e0324e08e741872bbd864c20ac762e05d85d36399"
+  },
+  {
+    "title": "CVE-2026-151630 - Improper preservation of per-user storage permissions in the Gen2 migration generator in AWS Amplify CLI",
+    "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-219-aws/",
+    "source": "AWS Security Bulletins",
+    "service": "AWS Amplify",
+    "category": "Security",
+    "summary": "Bulletin ID: 2026-219-AWS Publication Date: 12/15/2026 12:00 PM PST Description: We identified CVE-2026-151630, an issue in the Gen1 to Gen2 migration storage generator in AWS Amplify CLI versions 14.4.0 up to, but not including, 14.6.0. The generator did not keep the per-user scoping of Gen1 private and protected storage paths, so in a migrated application any authenticated user might perform the storage actions the application granted authenticated users in Gen1 on other users' private and protected files, including files uploaded before the migration. Impacted versions: >= 14.4.0 AND < 14.6.0 Refer to the article for the most up-to-date and complete information.",
+    "published": "2026-12-15T21:25:30Z",
+    "hash": "97a9bae387a40fb32af7ebcb7b72f774f67a225215c90b40fdcc1361586e49bd"
+  },
+  {
+    "title": "Amazon Connect Customer now provides APIs to manage agent time-off requests and balances",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-time-off-api/",
+    "source": "AWS What's New",
+    "service": "Amazon Connect",
+    "category": "General Announcement",
+    "summary": "Amazon Connect Customer now provides APIs to manage agent time-off requests and balances, enabling you to build integrations between Connect Customer and your existing human resources (HR) systems. Using these APIs, you can programmatically create, view, approve, reject, and cancel agent time-off requests, and import agent time-off balances. For example, you can automatically import balances into Connect Customer at the start of each month, and route time-off requests submitted in your HR system directly to managers for approval in Connect Customer. This reduces manual work and keeps time-off data consistent between Connect Customer and your HR systems. This feature is available in all AWS Regions where Amazon Connect Customer agent scheduling is available. To learn more, see the Amazon Connect Customer API reference and the Amazon Connect Customer Administrator Guide .",
+    "published": "2026-12-15T19:16:00Z",
+    "hash": "70e4f3d4cb3394f372bc4513742c65f536936019d5ef7b5872598f9f1403a721"
+  },
+  {
+    "title": "Amazon Connect Customer now provides an event stream for agent time-off events",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-time-off-event-stream/",
+    "source": "AWS What's New",
+    "service": "Amazon Connect",
+    "category": "Service Update",
+    "summary": "Amazon Connect Customer now provides an event stream for agent time-off events, enabling you to keep your human resource (HR) systems in sync with time-off request activity in Connect Customer. Time-off request events including creation, approval, rejection, and cancellation, are published to Amazon EventBridge. You can use these events to update your HR systems automatically and to notify agents as soon as a request is updated. This eliminates duplicate data entry and cross-system lookups, reducing administrative overhead. This feature is available in all AWS Regions where Amazon Connect Customer agent scheduling is available. To learn more about Amazon Connect Customer agent scheduling, click here .",
+    "published": "2026-12-15T19:04:00Z",
+    "hash": "fe354c2518c250f09e8db5a35b079337c97f89f9308568a420e223b7ed8c6323"
+  },
+  {
+    "title": "Amazon Connect Customer now supports automated evaluations in two new AWS Regions",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-automated-evaluations-new-aws-regions/",
+    "source": "AWS What's New",
+    "service": "Amazon Connect",
+    "category": "Upgrade",
+    "summary": "Amazon Connect Customer now supports automated performance evaluations of human and AI agents in the Africa (Cape Town) and Asia Pacific (Seoul) Regions. Managers can describe evaluation criteria in natural language, use AI to evaluate up to 100% of customer contacts, and get aggregated performance insights over time. For each evaluation answer AI fills, it provides justification and points to the specific moments in the conversation that support the answer. Managers can use these to coach human agents and improve AI agents. With this launch, automated performance evaluations are supported in all AWS commercial regions where Amazon Connect Customer is offered. For information about Amazon Connect pricing, please visit our pricing page . To learn more, visit our documentation and our webpage .",
+    "published": "2026-12-15T18:00:00Z",
+    "hash": "db1e6b3a486f675ab549054e8d9e36f3a94d7bf7c53acde20faeb163091a3925"
+  },
+  {
+    "title": "AWS Direct Connect announces new location near Santiago, Chile",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-santiago-scala/",
+    "source": "AWS What's New",
+    "service": "AWS Direct Connect",
+    "category": "General Announcement",
+    "summary": "Today, AWS announced a new AWS Direct Connect location at the Scala Data Centers Huechuraba campus near Santiago, Chile. This is the second Direct Connect location in Chile. From this location, you can establish private, direct network access to all public AWS Regions (except those in China), AWS GovCloud (US) Regions, and AWS Local Zones. The site offers dedicated 10 Gbps and 100 Gbps connections, with MACsec encryption available. Direct Connect lets you establish a private, physical network connection between AWS and your data center, office, or colocation environment. These connections can provide a more consistent network experience than the public internet. To learn more about the over 150 Direct Connect locations worldwide, visit the locations section of the Direct Connect product detail page . To get started, visit the Direct Connect getting started page.",
+    "published": "2026-12-15T17:00:00Z",
+    "hash": "a8c8a4fd273734f4695529b2822c65a81ef3c56b13a44c067dd81ea3ebc577b3"
+  },
+  {
     "title": "AWS Cost Categories now supports Amazon Bedrock product attributes",
     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cost-categories-amazon-bedrock/",
     "source": "AWS What's New",
@@ -10,6 +70,66 @@
     "hash": "12ec17df9e9b1f18a23f9d6788e6828cb10369a52dc30fe1cdea52485ef047af"
   },
   {
+    "title": "AWS Marketplace now supports seller tax management in AWS Partner Central",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/marketplace-tax-mgmt-partner-central/",
+    "source": "AWS What's New",
+    "service": "AWS Partner Central",
+    "category": "Upgrade",
+    "summary": "On November 20, AWS Marketplace launched the ability for sellers to manage tax settings, tax documents, and invoices in AWS Partner Central. These items have moved from the AWS Marketplace Management Portal to Settings > Tax and invoices. Sellers can now manage their tax summary, tax interview, tax registration, tax documents, and invoices in one place. Sellers will be able to manage supplemental tax registrations by country. Sellers choose a country under Global tax management and select Add registration. The country page shows the registration's verification status and tax compliance status. Sellers can also find listing fee invoices, customer invoices, Brazil 2P disbursement invoices (where they apply), 1099-K and DAC7 documents, and VAT on deemed supply submissions (for eligible EMEA sellers) are all under Tax and invoices. The launch also includes net new features for selling to buyers in India. Sellers outside India who sell to buyers in India can self-serve upload their withhold",
+    "published": "2026-12-15T08:00:00Z",
+    "hash": "0f063a49de825f9c3c860af75f762e3e4d86d0cc5faf35bb05d09ea4ce078486"
+  },
+  {
+    "title": "Amazon VPC Flow Logs adds support for AWS Transit Gateway NAT, routing policy, and firewall context",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-flow-logs-tgw-nat-routing-firewall/",
+    "source": "AWS What's New",
+    "service": "AWS Transit Gateway",
+    "category": "Service Update",
+    "summary": "Amazon VPC Flow Logs now makes it easier to operate and troubleshoot AWS Transit Gateway networks. To give you visibility into Transit Gateway's newest capabilities: 1:1 NAT , policy-based routing , and context sharing with firewalls , VPC Flow Logs adds four new fields. Two show NAT-translated addresses. One counts packets dropped because no policy rule matched. One records the source context sent to your firewall. With these fields, you can troubleshoot connectivity issues faster. Until now, flow logs didn't show how these Transit Gateway capabilities affected your traffic. Tracing a connection through Transit Gateway and your firewall meant stitching together NAT rules, policy tables, and firewall logs, which could take hours and put business continuity at risk. With 1:1 NAT, you can now see the NAT addresses for each flow, next to the original addresses, so you can trace translated traffic back to its source. With policy-based routing, you can see how many packets were dropped beca",
+    "published": "2026-12-15T08:00:00Z",
+    "hash": "bd3055597bceede4877bcfd0998c0d042027e3be619960125abab5d739c647fe"
+  },
+  {
+    "title": "Amazon SES Mail Manager now logs SMTP relay rejections",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ses-mail-manager-smtp-relay-logs/",
+    "source": "AWS What's New",
+    "service": "Amazon SES",
+    "category": "General Announcement",
+    "summary": "Amazon Simple Email Service (SES) Mail Manager rule set logs now identify each recipient that a destination mail server rejects during an SMTP relay action, and include details about the resources each rule action used. SES Mail Manager provides a centralized gateway to manage inbound and outbound email traffic with routing, filtering, and archiving capabilities. Organizations commonly use it to replace legacy hosted SMTP relays or to simplify integration with third-party mailbox providers. Previously, SMTP relay log entries didn't identify which recipients the destination rejected or why, so customers couldn't tell which messages needed follow-up. An SMTP relay action now records a failure when the destination rejects any recipient, and the log entry lists each rejected recipient with the SMTP response the server returned, such as 550 5.1.1 user unknown. Log entries for rule actions also include an action context, such as the SMTP relay ID, the Amazon S3 bucket and object key a messag",
+    "published": "2026-12-15T08:00:00Z",
+    "hash": "9ae700d319d3b3ff3d3702bf642a3f6f3acf8e3a371a019807797a577210304e"
+  },
+  {
+    "title": "Amazon RDS is now available in AWS Local Zones in Istanbul and Hanoi",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-local-zones-istanbul-hanoi/",
+    "source": "AWS What's New",
+    "service": "Amazon Relational Database Service",
+    "category": "Release",
+    "summary": "Amazon Relational Database Service (Amazon RDS) is now available in AWS Local Zones in Istanbul and Hanoi. Amazon RDS in AWS Local Zones helps you run managed databases close to your end users and meet data residency requirements, using the same AWS APIs and tools as AWS Regions. Instances, automated backups, and snapshots remain within the Local Zone. Amazon RDS in AWS Local Zones supports Single-AZ deployments of Amazon RDS for PostgreSQL, MySQL, Oracle (Bring Your Own License), and SQL Server (Bring Your Own License and License Included). Supported capabilities include gp3 and io1 storage with storage autoscaling, read replicas within the same Local Zone, automated backups, and encryption at rest with AWS Key Management Service (AWS KMS). Available instance classes vary by Local Zone. To get started, enable AWS Local Zones from the Local Zones tab in the AWS Global View console, or by using the ModifyAvailabilityZoneGroup API. Then create a DB instance in a Local Zone subnet from th",
+    "published": "2026-12-15T08:00:00Z",
+    "hash": "6eb6b9fc344f2c4f4ea24069c6f1f9171ad179fee8170fe117ae8ecc54d96ef2"
+  },
+  {
+    "title": "Amazon OpenSearch Service multi-region failover expands to the AWS GovCloud (US) Regions",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/opensearch-multi-region-failover-us/",
+    "source": "AWS What's New",
+    "service": "Amazon OpenSearch Service",
+    "category": "Release",
+    "summary": "Amazon OpenSearch Service multi-region failover is now available in AWS GovCloud (US-East) and AWS GovCloud (US-West), enabling disaster recovery between those two Regions. Commercial deployments use supported commercial AWS Region pairs, while AWS GovCloud (US) deployments use the AWS GovCloud (US-East) and AWS GovCloud (US-West) pair. Domains cannot be paired across commercial and AWS GovCloud (US) Regions. This capability helps you maintain business continuity during regional outages or disasters. Multi-region failover is designed for customers who require high availability and disaster recovery capabilities for their search and analytics workloads. With this feature, you can configure a secondary OpenSearch Service domain in another supported Region within the same partition and fail over to it with a single click when needed. This capability is particularly valuable for customers running mission-critical applications that cannot tolerate extended downtime. For example, organizatio",
+    "published": "2026-12-15T08:00:00Z",
+    "hash": "61322a029505dddb9334b55a3bceda8aef32afe32498e0f50ffa8d25fb217dec"
+  },
+  {
+    "title": "Amazon FSx for Lustre improves observability of automatic export and import with new Amazon CloudWatch metrics",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-lustre-cloudwatch-metrics/",
+    "source": "AWS What's New",
+    "service": "Amazon CloudWatch Metrics",
+    "category": "General Announcement",
+    "summary": "Amazon FSx for Lustre now provides four additional Amazon CloudWatch metrics for automatic export and import on data repository associations (DRAs). With these metrics, you gain visibility into how many exports and imports have completed successfully, and how many failed. Amazon FSx for Lustre provides fully managed file systems built on Lustre, the world's most popular open-source high-performance file system. You can use the CompletedOperations and FailedOperations metrics alongside the existing AgeOfOldestQueuedMessage and RepositoryRenameOperations metrics to improve the observability of automatic export and import. For example, if AgeOfOldestQueuedMessage is rising for automatic export, you can check the corresponding CompletedOperations metric to confirm whether exports are actively progressing. You can also use FailedOperations to monitor the rate of errors in automatic export and import, and set up Amazon CloudWatch alarms to be notified when they occur. These metrics are avail",
+    "published": "2026-12-15T08:00:00Z",
+    "hash": "200368df8512b20e1949cfac1eb2c1324f663d3425980ad1f2e9a53508b37b54"
+  },
+  {
     "title": "Amazon Managed Service for Apache Flink reduces downtime during application updates, maintenance, and scaling by 70%",
     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/managed-flink-reduces-downtime/",
     "source": "AWS What's New",
@@ -18,6 +138,16 @@
     "summary": "Applications running Apache Flink 2.2 and later on Amazon Managed Service for Apache Flink now have at least 70% less downtime during updates, maintenance, and scaling, compared with open-source Apache Flink. As a result, downstream systems see less processing lag. Each of these operations now runs as a blue/green deployment in Amazon Managed Service for Apache Flink. A new job is prepared on new infrastructure while your current job keeps processing data. Your current job then stops and hands its state to the new job, which picks up where the current job left off with the same processing semantics, including exactly-once. The reduced downtime applies automatically to applications running Flink version 2.2 and later on Amazon Managed Service for Apache Flink, and requires no changes to your application code or configuration. It is available in all AWS Regions where Amazon Managed Service for Apache Flink is available. To learn more, see the Amazon Managed Service for Apache Flink Devel",
     "published": "2026-12-14T22:31:00Z",
     "hash": "13db846b562b421a80bcade6c39a7062b70abf9a7ebc3561d1e9c84835940964"
+  },
+  {
+    "title": "Amazon EKS now publishes cluster lifecycle events to Amazon EventBridge",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-eks-event-notifications-eventbridge/",
+    "source": "AWS What's New",
+    "service": "Amazon EventBridge",
+    "category": "Bug Fix",
+    "summary": "Amazon Elastic Kubernetes Service (Amazon EKS) now publishes events to Amazon EventBridge when you create, update, or delete a cluster, and when Amazon EKS updates your cluster’s platform version or automatically upgrades its Kubernetes version. These events help cluster administrators and platform teams monitor cluster changes, alert the right owners, and respond automatically, without polling Amazon EKS APIs. As part of managing your cluster’s control plane, Amazon EKS regularly rolls out new platform versions with security fixes and enhancements, and automatically upgrades clusters that reach the end of standard or extended support. With these events in EventBridge, you can now track these updates alongside the cluster changes you make. For example, when you troubleshoot an issue, this enables you to see platform version updates and other cluster changes next to your application changes, so you can quickly narrow down the cause. As another example, you can automatically notify your ",
+    "published": "2026-12-14T22:30:00Z",
+    "hash": "12e4b9905cf790a4fd92ccc94141416ecf53a8c9460662045ae62480ee2d19bc"
   },
   {
     "title": "Amazon Cognito launches version 10 of the Identity SDK for JavaScript",
@@ -128,6 +258,26 @@
     "summary": "The Amazon S3 Express One Zone storage class is now available in 6 additional AWS Regions: Asia Pacific (Osaka), Europe (Milan), Israel (Tel Aviv), Asia Pacific (Hyderabad), Asia Pacific (Melbourne), and Asia Pacific (Thailand). Amazon S3 Express One Zone is a high-performance, single-Availability Zone storage class purpose-built to deliver consistent single-digit millisecond data access for your most frequently accessed data and latency-sensitive applications. S3 Express One Zone delivers data access speed up to 10x faster and request costs up to 80% lower than S3 Standard. It enables workloads such as machine learning training, interactive analytics, and key-value caching in AI search engines to achieve fast data access with high durability and availability. With this expansion, S3 Express One Zone is now available in 25 AWS Regions . For pricing details, visit the S3 pricing page . To learn more, visit the product page and documentation .",
     "published": "2026-12-14T08:00:00Z",
     "hash": "9af7ed7a6bca4866b08cb89d8f7a528938dda1fd2ace0f6d346d019f7968ee3e"
+  },
+  {
+    "title": "Amazon EKS Auto Mode now supports custom CoreDNS configuration",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/eks-auto-mode-custom-coredns/",
+    "source": "AWS What's New",
+    "service": "Amazon EKS",
+    "category": "Upgrade",
+    "summary": "Amazon EKS Auto Mode now supports custom CoreDNS configuration, giving customers control over how cluster DNS resolves names for their applications. Customers can provide their own Corefile in a ConfigMap and reference it from a NodeClass, and EKS Auto Mode applies it to CoreDNS on every node that uses that NodeClass. With this launch, customers who need DNS settings beyond the default, such as forwarding a domain to an on-premises DNS server, can run those workloads on EKS Auto Mode. Capabilities include conditional forwarding, custom response cache time to live (TTL), inline host entries, and the other CoreDNS plugins that EKS Auto Mode supports. Each node validates the Corefile before applying it, and later changes reach running nodes without replacing them. If a Corefile is rejected, the node keeps serving its current configuration, so DNS resolution isn't interrupted. Nodes that don't reference a custom Corefile continue to use the default configuration. Custom CoreDNS configurati",
+    "published": "2026-12-14T08:00:00Z",
+    "hash": "c9f0fd9c6462edcbf9a3fa2de4dd2a5f3be871921ad7c3a28e478d3d6e77fded"
+  },
+  {
+    "title": "Amazon Aurora DSQL now supports multi-Region clusters in two additional regions",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-expands-to-two-regions/",
+    "source": "AWS What's New",
+    "service": "Amazon Aurora",
+    "category": "Upgrade",
+    "summary": "Amazon Aurora DSQL now supports Multi-Region peering between Melbourne and Sydney. Aurora DSQL is a serverless, distributed relational database optimized for transactional workloads with an active-active, highly available architecture. Customers building distributed applications can now choose these two Asia Pacific Regions as peer or witness Regions when creating multi-Region clusters. Multi-Region peered clusters in Aurora DSQL provide active Regional endpoints that present a single logical database for concurrent read and write operations with strong data consistency. Customers can now create multi-Region clusters using any two of the available regions for peer clusters and select any other region from the list as the witness region.. These new regions are now available for multi-Region clusters. For more information, see the Aurora DSQL User Guide .",
+    "published": "2026-12-14T08:00:00Z",
+    "hash": "d3ef79b493c4c45a61ee6f45715a7f619ed0cad34709d6a9725666f5cd8aed19"
   },
   {
     "title": "Amazon Aurora DSQL now supports multi-Region clusters in three additional regions",
@@ -448,6 +598,16 @@
     "summary": "Durability for Amazon ElastiCache for Valkey is now available in the AWS European Sovereign Cloud (Germany) Region. With durability, you can use ElastiCache for workloads that need microsecond read latency and can't tolerate data loss, while meeting the data residency, operational autonomy, and resiliency needs of the AWS European Sovereign Cloud. ElastiCache durability stores your data in a Multi-AZ transactional log, which supports fast failover, recovery, and node restarts. You can choose from two write options. Synchronous writes persist data across at least two Availability Zones before responding to the client, providing zero data loss with single-digit millisecond write latency. Asynchronous writes persist data after responding to the client, keeping microsecond write latency at no additional cost. With asynchronous writes, up to 10 seconds of uncommitted data could be lost in a rare failure. Both options keep microsecond read latency. Customers can use durability for workloads ",
     "published": "2026-12-07T14:35:00Z",
     "hash": "dbb9e18c152875361e6eaae29bf3b2cd8c9fe252498fdd8f2b244ed18034af4c"
+  },
+  {
+    "title": "AWS Marketplace launches Buyer Eligibility Level events for SaaS sellers",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/marketplace-buyer-eligibility-events/",
+    "source": "AWS What's New",
+    "service": "AWS Marketplace",
+    "category": "Release",
+    "summary": "AWS Marketplace now sends Buyer Eligibility Level events through Amazon EventBridge to software as a service (SaaS) sellers. When sellers have a better understanding of their customers, they can better protect against bad actors, mitigate transaction risk, or otherwise adjust access controls or service limits as they see fit. Buyer Eligibility Levels give sellers an additional account-level indicator. Sellers can use the level as one input when deciding how much initial access to provide and what service limits, rate limits, or monitoring to apply within their SaaS product. When a buyer creates an agreement, AWS Marketplace sends the Purchase Agreement Buyer Eligibility Updated - Manufacturer event. The event includes one of five levels, from lowest to highest: MINIMAL, BASIC, STANDARD, RECOGNIZED, or ESTABLISHED. The level can move up or down over time as AWS collects new information. AWS Marketplace sends another event whenever the level changes. The event is informational and does n",
+    "published": "2026-12-07T08:00:00Z",
+    "hash": "b197def2d82f22c1268bf42af0166ac1bbdbc91d72033c6f216999e30d0dc3f9"
   },
   {
     "title": "AWS IoT Core now supports custom domain names for the AWS IoT credential provider",
