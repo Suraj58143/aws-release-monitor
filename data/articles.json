@@ -1,5 +1,155 @@
 [
   {
+    "title": "CVE-2026-151802 - Field-Level Security Bypass via terms_lookup Document-Level Security in OpenSearch Security Plugin",
+    "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-222-aws/",
+    "source": "AWS Security Bulletins",
+    "service": "Amazon OpenSearch Service",
+    "category": "Security",
+    "summary": "Bulletin ID: 2026-222-AWS Publication Date: 12/16/2026 11:30 AM PST Description: AWS is aware of CVE-2026-151802, an issue in the Field-Level Security enforcement logic in the OpenSearch Security plugin. An authenticated user with read access to multiple indices might be able to bypass Field-Level Security restrictions and read protected fields of an index, when another index in the same search request has a Document-Level Security rule with a terms_lookup that references the protected index. Refer to the article for the most up-to-date and complete information.",
+    "published": "2026-12-16T23:36:10Z",
+    "hash": "abcc734af7aab1a175c58314a45dfd6c647cf6f820311e6ea03b5c763474b7c7"
+  },
+  {
+    "title": "AWS Identity and Access Management launches Cross Organization Delegation and Access",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/",
+    "source": "AWS What's New",
+    "service": "AWS Identity and Access Management",
+    "category": "Release",
+    "summary": "AWS Partners, Managed Service Providers (MSPs), and central IT teams can now use Cross Organization Delegation and Access (CODA), a new feature of AWS Identity and Access Management, to securely manage multiple customer AWS accounts at scale. Previously, providers had to manually set up IAM roles in each account. With CODA, they request access once, and customers approve what they share and for how long. CODA enables the day-to-day work after setup, like monitoring, security, patching and incident response, across every account a provider manages. A service provider requests access to an account, an organizational unit, or a whole organization, and the customer reviews every permission and the end date on one page. CODA then deploys the IAM roles. Each engineer and agent receives short-lived credentials tied to its own identity, through the CODA console or API. The service provider and the customer can each see who accessed what and when, and the customer's AWS CloudTrail records the p",
+    "published": "2026-12-16T23:00:00Z",
+    "hash": "baf58b39f8600e67d2a7ef2c005ae2193e9a7f8e7a42c9cf1f58382c15260846"
+  },
+  {
+    "title": "Amazon Aurora DSQL now supports savepoints",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-savepoints/",
+    "source": "AWS What's New",
+    "service": "Amazon Aurora",
+    "category": "Upgrade",
+    "summary": "Amazon Aurora DSQL now supports savepoints with the PostgreSQL SAVEPOINT, RELEASE SAVEPOINT, and ROLLBACK TO SAVEPOINT commands. You can undo part of a transaction, or recover from an error, without restarting the whole transaction. A savepoint marks a point inside a transaction. If a later statement fails, for example with a unique key violation, ROLLBACK TO SAVEPOINT undoes the statements that ran after the savepoint, and the transaction continues from there. You can define multiple savepoints in one transaction, release a savepoint to keep its changes, and roll back to the same savepoint more than once. Savepoints are available in all AWS Regions where Aurora DSQL is available, at no additional cost. To learn more, see SAVEPOINT , RELEASE SAVEPOINT , and ROLLBACK TO SAVEPOINT in the Aurora DSQL User Guide.",
+    "published": "2026-12-16T21:55:00Z",
+    "hash": "93e120859a6e9195c625d2eacd33eb71ee88f4bea641bb2653ff908ad5c3bbd6"
+  },
+  {
+    "title": "Amazon FSx for OpenZFS now supports up to 16x more volumes per file system and up to 20x more user and group quotas per volume",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-openzfs-higher-volumes-and-user-group-quotas/",
+    "source": "AWS What's New",
+    "service": "Amazon FSx",
+    "category": "Upgrade",
+    "summary": "Amazon FSx for OpenZFS is increasing the maximum number of volumes per file system by up to 16x, and user and group quotas per volume by up to 20x, allowing you to run even more workloads on your file systems to simplify administration and optimize costs. Amazon FSx for OpenZFS provides fully managed, cost-effective, shared file storage powered by the popular OpenZFS file system. Volumes let you isolate data on a file system with their own storage quotas, compression, and NFS export settings. User and group quotas limit how much storage each user or group can consume on a volume. Previously, each file system supported up to 100 volumes and each volume supported up to 100 user and group quotas. Starting today, you can create up to 1,600 volumes per file system, depending on its throughput capacity, and you can create up to 2,000 user and group quotas in a volume. The higher limits are available on new and existing FSx for OpenZFS file systems that use the SSD storage class, in all AWS R",
+    "published": "2026-12-16T19:58:00Z",
+    "hash": "c7ab7122c6ac625c6594828ef800baacb698fd624e974d27153272eb17965584"
+  },
+  {
+    "title": "Amazon WorkSpaces Applications introduces WorkSpaces network optimization",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-workspaces-applications-network-optimization/",
+    "source": "AWS What's New",
+    "service": "Amazon WorkSpaces Applications",
+    "category": "Service Update",
+    "summary": "Today, Amazon WorkSpaces Applications announced WorkSpaces network optimization, which will help in improving streaming responsiveness and stability for users who are far from the AWS Region where their fleets are hosted. When WorkSpaces network optimization is enabled, users' streaming traffic enters the AWS global network at a location close to them and travels across it to the fleet's Region, instead of crossing the public internet the whole way. This will help in reducing lag and stuttering for users connecting across long distances. Along the way, traffic may be routed through other AWS Regions closer to users, including commercial and opt-in Regions that the customer hasn't affirmatively selected. In those Regions, it is processed in memory and no session content is stored. The feature is off by default. Administrators can turn it on for each stack in the streaming experience settings. WorkSpaces network optimization is available in all commercial AWS Regions where WorkSpaces App",
+    "published": "2026-12-16T19:00:00Z",
+    "hash": "ec6dea53576205c4421daf83601a846e099a94cf17479cc9f843e0bbd80cdbc6"
+  },
+  {
+    "title": "Amazon EC2 M8a instances now available in the Europe (Stockholm) Region",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-stockholm/",
+    "source": "AWS What's New",
+    "service": "Amazon EC2",
+    "category": "Release",
+    "summary": "Starting today, general-purpose Amazon EC2 M8a instances are available in the AWS Europe (Stockholm) Region. M8a instances are powered by 5th Gen AMD EPYC processors (formerly code named Turin) with a maximum frequency of 4.5 GHz, deliver up to 30% higher performance, and up to 19% better price-performance compared to M7a instances. M8a instances deliver 45% more memory bandwidth compared to M7a instances, making these instances ideal for even latency sensitive workloads. M8a instances deliver even higher performance gains for specific workloads. M8a instances are up to 60% faster for GroovyJVM benchmark, and up to 39% faster for Cassandra benchmark compared to Amazon EC2 M7a instances. M8a instances are SAP-certified and offer 12 sizes including 2 bare metal sizes. This range of instance sizes allows customers to precisely match their workload requirements. M8a instances are built using the latest sixth generation AWS Nitro Cards and ideal for applications that benefit from high perfo",
+    "published": "2026-12-16T17:58:00Z",
+    "hash": "cdc6bdb3314dde70811b2729f9e32082e6d1f360b1555bb20f712c828940d9af"
+  },
+  {
+    "title": "Amazon Connect Customer makes it easier to authenticate data requests in agentic CX designer",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-agentic-cx-oauth/",
+    "source": "AWS What's New",
+    "service": "Amazon Connect",
+    "category": "Release",
+    "summary": "Amazon Connect Customer now makes it easier to use OAuth 2.0 with data requests in agentic CX designer, so you can securely connect your customer experiences to business systems. Data requests in agentic CX designer allow you to retrieve information such as order status, account details, or claim information from these systems. With this launch, you can associate an OAuth data request with an external or MCP data request, enabling Connect Customer to handle authentication and reuse cached tokens across data requests that use the same OAuth configuration. This feature is available in the following AWS Regions: US East (N. Virginia), US West (Oregon), Canada (Central), Asia Pacific (Tokyo), Asia Pacific (Seoul), Asia Pacific (Singapore), Asia Pacific (Sydney), Europe (Frankfurt), and Europe (London). To learn more, refer to Data requests and OAuth implementation in the Connect Customer documentation. To learn more about Amazon Connect Customer, an agentic AI solution that helps enterpris",
+    "published": "2026-12-16T17:13:00Z",
+    "hash": "2f2082731fc95b7bb55f8b64b438e01e0ae7e3996c6727376f7da0fa62892032"
+  },
+  {
+    "title": "Amazon RDS for MariaDB supports MariaDB minor version 10.11.20, 11.4.14, 11.8.10, and 12.3.4",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mariadb-community-versions/",
+    "source": "AWS What's New",
+    "service": "Amazon Relational Database Service",
+    "category": "Security",
+    "summary": "Starting today, Amazon Relational Database Service (Amazon RDS) for MariaDB supports MariaDB minor version 10.11.20, 11.4.14, 11.8.10, and 12.3.4, the latest minor released by community MariaDB. We recommend upgrading to the newer minor versions to accept fixes for Common Vulnerabilities and Exposures (CVEs) in prior versions of MariaDB and to benefit from bug fixes, and performance improvements added by the MariaDB community. Learn more about the enhancements in RDS for MariaDB 10.11.20, 11.4.14, 11.8.10, and 12.3.4 in the Amazon RDS user guide and MariaDB 10.11.20, 11.4.14, 11.8.10, and 12.3.4 release notes. You can upgrade your databases during scheduled maintenance windows using automatic minor version upgrades. To simplify operations at scale, enable automatic minor version upgrades and use the AWS Organizations Upgrade Rollout Policy to orchestrate upgrades across your instances in phases, validating on lower-priority environments before upgrading your most critical ones. You can",
+    "published": "2026-12-16T17:00:00Z",
+    "hash": "8465f927fe8240034264d9ff6068cb62088cb60b169924dc50555a33052dbdb2"
+  },
+  {
+    "title": "Amazon ElastiCache now supports Valkey 9.2",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-elasticache-valkey-9-2/",
+    "source": "AWS What's New",
+    "service": "Amazon ElastiCache",
+    "category": "Upgrade",
+    "summary": "Amazon ElastiCache now supports Valkey 9.2, bringing the latest community-driven innovations from the Valkey open source project. Customers use ElastiCache to cache in front of databases and AI applications, and to run latency-sensitive, read-heavy workloads like gaming leaderboards, ad-tech bidding, and real-time session stores. As these applications scale, teams often build logic around the cache to fill gaps in it, such as client code to match prefixes or merge search results, keyspace scans to track down an overloaded node, and scripts to keep simple updates safe. Valkey 9.2 moves more of that work into the engine, and does it with less memory. Valkey 9.2 introduces Path Hash, a new data type for exact path lookups, longest-prefix matching, and prefix traversal, with new Amazon CloudWatch metrics for its usage and latency. Server-side hot key detection with the HOTKEYS command finds the most accessed keys on each node without keyspace scans or an LFU eviction policy. Valkey Search ",
+    "published": "2026-12-16T17:00:00Z",
+    "hash": "7be1b2f4f1dc349cabcfff1c0f4a1dacb9776d4093ab808b4b8187e742cd26c8"
+  },
+  {
+    "title": "Amazon RDS simplifies encryption changes and cross-account snapshot restores",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-simplifies-encryption-changes-cross-account-snapshot-restores/",
+    "source": "AWS What's New",
+    "service": "Amazon Relational Database Service",
+    "category": "Upgrade",
+    "summary": "Amazon RDS now supports encrypting an unencrypted DB instance, or changing the AWS KMS key of an encrypted one, when you restore from a DB snapshot, restore to a point in time, or create a read replica. Separately, you can now restore a DB instance directly from an encrypted DB snapshot that another AWS account shared with you. Previously, you could turn on storage encryption only when you created a DB instance, so changing it meant taking a snapshot, copying the snapshot with a new key, and restoring the copy. Now you pass KmsKeyId to RestoreDBInstanceFromDBSnapshot, RestoreDBInstanceToPointInTime, or CreateDBInstanceReadReplica to encrypt an unencrypted source or move an encrypted instance to a different KMS key. For minimal downtime, set TargetKmsKeyId in a blue/green deployment to build the green environment with the new key, then switch over. For cross-account DB snapshot restores, you previously had to copy the shared encrypted snapshot into the target account and then restore th",
+    "published": "2026-12-16T16:30:00Z",
+    "hash": "4222cfe01731d27bc807a9e516dc58433ee4e85048bc1e8e992f815625f611d6"
+  },
+  {
+    "title": "Amazon ECS Managed Instances now supports configuring Amazon EBS volume type, IOPS, and throughput",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-managed-instance-ebs-configuration/",
+    "source": "AWS What's New",
+    "service": "Amazon ECS",
+    "category": "Upgrade",
+    "summary": "Amazon Elastic Container Service (Amazon ECS) Managed Instances now lets you configure the volume type, IOPS, and throughput of the Amazon Elastic Block Store (Amazon EBS) data volume attached to each instance. You can give I/O-intensive workloads, such as those that pull large container images or write heavily to bind mounts, the storage performance they need, and avoid paying for performance your workloads don't use. With configurable data volumes, you can tune storage for each capacity provider without changing the instance types you run. You choose an SSD volume type of gp2, gp3, io1, or io2. For gp3, io1, and io2, you can set provisioned IOPS, and for gp3, you can also set throughput. Amazon ECS then provisions every Managed Instance launched by that capacity provider with the data volume you defined. The data volume stores your container images, container writable layers, and bind mounts, and is separate from the root volume that Amazon ECS manages for platform components. Amazon",
+    "published": "2026-12-16T15:00:00Z",
+    "hash": "d3431fab247e51a977200350c6a0338df1911e2e7ea252bccdf9d6b56dc58f8b"
+  },
+  {
+    "title": "AWS Security Hub now includes core capabilities at no additional charge",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/security-hub-core-capabilities-no-cost/",
+    "source": "AWS What's New",
+    "service": "AWS Security Hub",
+    "category": "Security",
+    "summary": "AWS Security Hub now offers a core set of capabilities at no additional charge. You no longer need the Security Hub Essentials plan to use Security Hub. Enable Security Hub to view, triage and respond to findings from the AWS security services you use in one place. Add the Essentials plan when you need it. With the core capabilities, Security Hub collects findings from any enabled AWS Security Services such as Amazon GuardDuty, Amazon Inspector, AWS Security Hub CSPM and Amazon Macie in Open Cybersecurity Schema Framework (OCSF) format, and aggregates them across your accounts and Regions. You can track your security posture on the summary dashboard, update findings automatically with automation rules, and create tickets in Jira Cloud and ServiceNow. You can use these capabilities through the Security Hub console or APIs. You continue to pay for the AWS security services that generate the findings. The Essentials plan helps you prioritize and fix risk at scale. It correlates findings i",
+    "published": "2026-12-16T14:00:00Z",
+    "hash": "40d4e4ca3ea932edc9f9cc1ea1c4021ed7965c6f215474c637c227cc28f45dd2"
+  },
+  {
+    "title": "AWS IAM Identity Center now supports multiple external identity providers",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-center-multiple-idps/",
+    "source": "AWS What's New",
+    "service": "AWS Identity and Access Management",
+    "category": "Upgrade",
+    "summary": "AWS IAM Identity Center now lets you connect up to three external identity providers (IdPs) to a single IAM Identity Center instance. You can connect SAML 2.0 IdPs, such as Okta, Microsoft Entra ID, or Ping Identity, and each IdP provisions its own users and groups. Your users sign in with their existing credentials to access their assigned AWS accounts and applications. Previously, IAM Identity Center supported one external IdP per instance. Organizations with users in more than one IdP had to consolidate them into a single IdP, use a third-party IdP broker, or create a separate IAM Identity Center instance for each IdP. Each of these options added cost and management overhead. Now, you can connect the IdPs of your subsidiaries, business units, or acquired companies to one IAM Identity Center instance. You can manage access to AWS accounts and applications for users from all connected IdPs in one IAM Identity Center instance. You can also give external partners access to your AWS acco",
+    "published": "2026-12-16T08:00:00Z",
+    "hash": "42438eb6466bf48aa5b07ce06edb797b7057f052dfd6e733e66254d2bd210dbf"
+  },
+  {
+    "title": "Amazon CloudWatch Logs subscription filters now support OpenTelemetry Protocol delivery",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-logs-otlp-delivery/",
+    "source": "AWS What's New",
+    "service": "Amazon CloudWatch Logs",
+    "category": "General Announcement",
+    "summary": "Amazon CloudWatch Logs subscription filters can now deliver logs and traces directly to OpenTelemetry Protocol (OTLP) endpoints over HTTP. Subscription filters give you near real-time delivery of log and trace events from CloudWatch to destinations such as Amazon Kinesis Data Streams, Amazon Data Firehose, and AWS Lambda. Teams that standardize on OpenTelemetry send telemetry to their chosen backend over OTLP. Getting CloudWatch data into these tools meant building and operating custom solutions, or converting streamed data to OTLP using an OpenTelemetry Collector. Now you can point a subscription filter at an OTLP endpoint, and CloudWatch delivers logs and traces in native OTLP format within seconds. Logs that are not ingested in OpenTelemetry format are converted to OTLP log records and enriched with their source log group and stream, so you can follow a trace to its associated logs in any tool that supports OTel. OTLP delivery for subscription filters is available in all AWS commerc",
+    "published": "2026-12-16T08:00:00Z",
+    "hash": "c1a59002dbe24163ab527a5135c1fe7f5e60650e187d055b14c8c87adae28d6a"
+  },
+  {
+    "title": "Amazon DynamoDB caching is now available in the AWS European Sovereign Cloud",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-caching-eusc/",
+    "source": "AWS What's New",
+    "service": "Amazon DynamoDB",
+    "category": "Release",
+    "summary": "DynamoDB caching with Amazon ElastiCache Serverless for Valkey is now available in the AWS European Sovereign Cloud (Germany) Region. DynamoDB caching is a serverless alternative to Amazon DynamoDB Accelerator (DAX) that delivers sub-millisecond read latency for frequently accessed DynamoDB data. Previously, if you needed faster reads than the single-digit millisecond latency of DynamoDB, you had to provision and scale DAX nodes or run your own cache and keep it in sync with DynamoDB. Now you can access DynamoDB table data from a write-through cache that updates as data changes and scales automatically to meet changing workload demands, with no clusters or nodes to manage. DynamoDB caching requires no application logic changes and minimal configuration. You choose which DynamoDB tables and APIs to cache and how long to retain cached data. Your application's IAM credentials are used to access DynamoDB, so existing access control policies are automatically applied. DynamoDB caching is of",
+    "published": "2026-12-16T05:01:00Z",
+    "hash": "92bd2f7bacd316cb51d1542bf879e9da7c8c28c4458fc10f8ded547730304691"
+  },
+  {
     "title": "AWS HealthOmics private workflows now support Requester Pays for Amazon S3 buckets",
     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/",
     "source": "AWS What's New",
@@ -38,6 +188,16 @@
     "summary": "Amazon Connect Customer now provides an event stream for agent time-off events, enabling you to keep your human resource (HR) systems in sync with time-off request activity in Connect Customer. Time-off request events including creation, approval, rejection, and cancellation, are published to Amazon EventBridge. You can use these events to update your HR systems automatically and to notify agents as soon as a request is updated. This eliminates duplicate data entry and cross-system lookups, reducing administrative overhead. This feature is available in all AWS Regions where Amazon Connect Customer agent scheduling is available. To learn more about Amazon Connect Customer agent scheduling, click here .",
     "published": "2026-12-15T19:04:00Z",
     "hash": "fe354c2518c250f09e8db5a35b079337c97f89f9308568a420e223b7ed8c6323"
+  },
+  {
+    "title": "AWS Quick extends trusted identity propagation to IAM-federated users",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-extends-trusted-identity-propagation-iam-federated-users/",
+    "source": "AWS What's New",
+    "service": "AWS Identity and Access Management",
+    "category": "Upgrade",
+    "summary": "AWS Quick now supports trusted identity propagation for IAM-federated users. When users query data through the Amazon Redshift and Amazon Athena connectors, or retrieve content from Amazon Bedrock managed knowledge bases, Quick passes each user's identity with the request, and AWS CloudTrail records which user made it. For data governed by AWS Lake Formation, permissions defined in Lake Formation, including table- and column-level access, are enforced for that user rather than relying only on a shared execution role. Customers can extend their existing data governance to analytics and AI experiences while retaining their IAM federation setup. This expands the existing support in Quick through IAM Identity Center to IAM-federated accounts. To get started, administrators configure trusted identity propagation on their IAM SAML provider, then turn it on in Quick for each data source or knowledge base that needs per-user access. For Athena and Redshift, administrators also grant Quick acce",
+    "published": "2026-12-15T18:52:00Z",
+    "hash": "0c996e9a96a871d6c53d464608e73b5fed52f3db6caf76defea8a3def3f1552d"
   },
   {
     "title": "Amazon Connect Customer now supports automated evaluations in two new AWS Regions",
