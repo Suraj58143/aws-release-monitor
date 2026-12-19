@@ -1,5 +1,155 @@
 [
   {
+    "title": "AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/",
+    "source": "AWS What's New",
+    "service": "AWS Control Tower",
+    "category": "Security",
+    "summary": "AWS Control Tower Account Factory for Terraform (AFT) is now available in the AWS European Sovereign Cloud. AFT is an AWS solution that automates account provisioning and customization in AWS Control Tower environments using Terraform. Version 1.25.0 adds two capabilities to the organizations vending method, where AFT creates accounts through AWS Organizations. First, AFT can create a VPC in each new account using the Regions, CIDR range, number of Availability Zones, and subnets you configure. New accounts come with networking already set up. Second, AFT can vend accounts into controls-only OUs, meaning OUs that have controls enabled but no baseline. To improve supply-chain security, AFT adds two opt-in options that are off by default. AFT can verify the Terraform CLI against a SHA256 or SHA512 checksum, and it can enforce Terraform dependency lock files to keep provider versions consistent across AFT's account request and customization builds. AFT 1.25.0 is available in all AWS Regio",
+    "published": "2026-12-18T22:43:00Z",
+    "hash": "2e3aaccf75841b7e1113ad1493ec51dbcff2f6e4611941c20bff3b05b209e6ea"
+  },
+  {
+    "title": "CVE-2026-144287 - Use after free in the TCP listen handler in FreeRTOS-Plus-TCP",
+    "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-236-aws/",
+    "source": "AWS Security Bulletins",
+    "service": "AWS FreeRTOS",
+    "category": "Security",
+    "summary": "Bulletin ID: 2026-236-AWS Publication Date: 12/18/2026 12:30 PM PST Description: We are aware of CVE-2026-144287, an issue in the TCP listen handler in FreeRTOS-Plus-TCP. A remote unauthenticated actor who can exhaust the device's heap and then send a TCP connection request might crash the device or corrupt heap memory. Impacted versions: >= 4.2.0 AND <= 4.4.2 Refer to the article for the most up-to-date and complete information.",
+    "published": "2026-12-18T22:22:05Z",
+    "hash": "cb57ee4d517c6c1afb435c2e1dfd4d1811be25caa2902d5a6c9cdd57e5126ac2"
+  },
+  {
+    "title": "Issue with FreeRTOS-Plus-TCP - TCP, NetBIOS and DHCP packet handling issues (CVE-2026-154233, CVE-2026-154234, CVE-2026-154235)",
+    "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-235-aws/",
+    "source": "AWS Security Bulletins",
+    "service": "AWS FreeRTOS",
+    "category": "Security",
+    "summary": "Bulletin ID: 2026-235-AWS Publication Date: 12/18/2026 12:30 PM PST Description: We are aware of CVE-2026-154233, an issue in TCP reply option handling in FreeRTOS-Plus-TCP versions 4.0.0 through 4.4.2. On builds with IPv6 support enabled that use buffer allocation scheme 2 with a network driver that sizes receive buffers to the received frame, a remote unauthenticated actor might corrupt heap memory adjacent to a network buffer and stop the device's networking task by sending IPv6 TCP segments to a listening port or over an established connection. We are aware of CVE-2026-154234, an issue in NetBIOS name service handling in FreeRTOS-Plus-TCP versions 4.0.0 through 4.4.2 on 32-bit targets. On builds with NetBIOS name service and IPv6 support enabled, an adjacent network actor might stop the device's networking task by sending a NetBIOS name service query over IPv6. This issue is distinct from CVE-2025-11618 (GHSA-6fh9-mqxj-hmwj), which was addressed in version 4.3.4. This issue is trig",
+    "published": "2026-12-18T22:21:56Z",
+    "hash": "a6f708c7fc4a5e5de911d571c1fb57238d13ed06e7b54abde6e0a840911a184e"
+  },
+  {
+    "title": "Issue with AWS Lambda Deploy GitHub Action - Credential disclosure issues in deployment package creation (CVE-2026-155687, CVE-2026-155688)",
+    "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-234-aws/",
+    "source": "AWS Security Bulletins",
+    "service": "AWS Lambda",
+    "category": "Security",
+    "summary": "Bulletin ID: 2026-234-AWS Publication Date: 12/18/2026 12:00 PM PST Description: We are aware of CVE-2026-155687, an issue in the code artifact packaging in the AWS Lambda Deploy GitHub Action before 1.2.0. This issue might allow an actor who can add files to the artifact directory to obtain the deployment role's temporary AWS credentials via a symbolic link that points outside that directory. We are aware of CVE-2026-155688, an issue in the code artifact packaging in the AWS Lambda Deploy GitHub Action before 1.2.0. This issue might allow an authenticated remote user with read access to the Lambda function to obtain the GitHub token stored by the checkout step. This affects workflows whose artifact directory contains a Git checkout. Refer to the article for the most up-to-date and complete information.",
+    "published": "2026-12-18T22:21:48Z",
+    "hash": "2906bdf2c78ff8c76ac6b763858e1e30d0264f31b62ca85f2848954245f4bfe0"
+  },
+  {
+    "title": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering/",
+    "source": "AWS What's New",
+    "service": "Amazon Aurora",
+    "category": "Upgrade",
+    "summary": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering. Each of the three peered Regions has its own endpoint and a full copy of your data, and applications in all three Regions read and write to one strongly consistent database. Until now, a multi-Region cluster had two peer Regions and a witness Region, which stores encrypted transaction logs but has no endpoint and no data access. A three-active cluster provides three Regional endpoints, so every Region in the cluster serves reads and writes. You choose the topology when you create a multi-Region cluster. Three-active multi-Region clusters are available in all AWS Regions where Aurora DSQL supports multi-Region clusters. To learn more, see Multi-Region cluster topologies in the Aurora DSQL User Guide.",
+    "published": "2026-12-18T19:32:00Z",
+    "hash": "59dc6a70135a08fd10de0df37d80ca94766c58aa22950a939ab26549bdcf1298"
+  },
+  {
+    "title": "Amazon Aurora DSQL now supports PostgreSQL triggers",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-triggers/",
+    "source": "AWS What's New",
+    "service": "Amazon Aurora",
+    "category": "Upgrade",
+    "summary": "Amazon Aurora DSQL now supports PostgreSQL triggers. A trigger runs a function automatically when an INSERT, UPDATE, or DELETE changes a table or view. You can run a trigger before or after the operation, once for each modified row or once for each statement and use INSTEAD OF triggers on views. Triggers support WHEN conditions, UPDATE OF column lists, and transition tables, and constraint triggers can be deferred to the end of the transaction. You write trigger functions in PL/pgSQL, for example to record every status change on an orders table in an audit table. Triggers are available in all AWS Regions where Aurora DSQL is available, at no additional cost. To learn more, see Triggers in Aurora DSQL in the Aurora DSQL User Guide.",
+    "published": "2026-12-18T19:23:00Z",
+    "hash": "9ae7ff6aac97ccde47b17d159e3404ac486fd053dfd0b61173558d66f730e1ae"
+  },
+  {
+    "title": "Amazon EC2 G7 instances now available in AWS GovCloud (US-West) Region",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-govcloud-west/",
+    "source": "AWS What's New",
+    "service": "Amazon EC2",
+    "category": "Release",
+    "summary": "Amazon Elastic Compute Cloud (Amazon EC2) G7 instances powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs are now available in AWS GovCloud (US-West) Region. G7 instances deliver up to 4.6x AI inference performance and up to 2.1 graphics performance compared to G6 instances. G7 instances also deliver faster performance for GPU-accelerated data analytics workloads. Customers can use G7 instances for deploying AI models for language translation, video and image analysis, speech recognition and recommender systems. They also accelerate graphics workloads such as creating and rendering real-time, cinematic-quality graphics and game streaming. Additionally, G7 instances support video transcoding, spatial computing, and data analytics workloads. G7 instances feature up to 8 NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs with 32 GB of memory per GPU and custom Intel Xeon 6 processors. They support up to 192 virtual CPUs (vCPUs) and up to 700 Gbps of Elastic Fabric Adapter (EFA) n",
+    "published": "2026-12-18T18:00:00Z",
+    "hash": "22a59ce1b7fd606c0a3e285403ff0fd59835e593b5008ff5f3b4f9707ba13028"
+  },
+  {
+    "title": "Amazon EC2 G7 instances now available in additional Regions",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-additional-regions/",
+    "source": "AWS What's New",
+    "service": "Amazon EC2",
+    "category": "Release",
+    "summary": "Amazon Elastic Compute Cloud (Amazon EC2) G7 instances powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs are now available in AWS Israel (Tel Aviv), Asia Pacific (Seoul, Tokyo) and Canada (Central) Regions. G7 instances deliver up to 4.6x AI inference performance and up to 2.1 graphics performance compared to G6 instances. Customers can use G7 instances for deploying AI models for language translation, video and image analysis, speech recognition and recommender systems. They also accelerate graphics workloads such as creating and rendering real-time, cinematic-quality graphics and game streaming. Additionally, G7 instances support video transcoding, spatial computing, and data analytics workloads. G7 instances feature up to 8 NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs with 32 GB of memory per GPU and custom Intel Xeon 6 processors. They support up to 192 virtual CPUs (vCPUs) and up to 700 Gbps of Elastic Fabric Adapter (EFA) networking bandwidth. They also support up",
+    "published": "2026-12-18T18:00:00Z",
+    "hash": "b84c90cce43bf17477417bf2029ad8dfae4131c02de0ce04677f58dab166c9b2"
+  },
+  {
+    "title": "AWS Lambda durable functions now supports stopping executions in bulk",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/lambda-bulk-stop-executions/",
+    "source": "AWS What's New",
+    "service": "AWS Lambda",
+    "category": "Upgrade",
+    "summary": "AWS Lambda durable functions now supports stopping durable executions in bulk. When a bug or operational incident results in the need to stop multiple durable executions, you can now stop a set of executions with a single API request, simplifying operations when running at scale in production. With Lambda durable functions, you can build resilient multi-step applications and AI workflows that run for up to one year, with built-in checkpointing and automatic retries. With this launch, you can now stop executions in bulk by calling the new StopDurableExecutionsByFunction API. The new API starts a background job that stops all executions for a given function, or the set of executions that you specify. You can specify the function version, a started before time, and whether to stop running or paused executions. Before running the bulk stop operation, you can preview the job by running the API in dry run mode. You can track the job using the GetDurableExecutionJob and ListDurableExecutionJo",
+    "published": "2026-12-18T17:37:00Z",
+    "hash": "fa8a5fbba8157c6a864e5a0f8f71d1ca33bb2ff29ecc113f814127eaaf1fe4b9"
+  },
+  {
+    "title": "Amazon Connect Customer Global Resiliency now moves customer first callbacks to linked AWS Region during a region switch",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-global-resiliency-customer-first-callback",
+    "source": "AWS What's New",
+    "service": "Amazon Connect",
+    "category": "Service Update",
+    "summary": "Amazon Connect Customer Global Resiliency now moves queued customer first callbacks to your linked AWS Region during a region switch. End users who chose a callback instead of waiting on hold get their callback, regardless of which region serves your traffic. For example, an end user requests a callback in US East (N. Virginia). If you switch traffic to the linked US West (Oregon) Region before the callback is dialed, the callback moves to US West (Oregon), and is dialed from there. To adopt this capability, onboard to global routing. This feature is available in all AWS Regions where Amazon Connect Customer Global Resiliency is supported. To learn more, visit the Amazon Connect Customer Admin Guide .",
+    "published": "2026-12-18T16:00:00Z",
+    "hash": "10684da6dc4cfb28f217d508b40b7c443f9b0c118e3da23f9b2b6035999dc439"
+  },
+  {
+    "title": "Amazon RDS for Db2 now supports major version upgrades to Db2 12.1",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-major-version-upgrade",
+    "source": "AWS What's New",
+    "service": "Amazon Relational Database Service",
+    "category": "Upgrade",
+    "summary": "Amazon Relational Database Service (Amazon RDS) for Db2 now supports in-place major version upgrades from Db2 11.5 to Db2 12.1.5 and later.​ ​​​You can upgrade by modifying the DB instance using the AWS Management Console, the AWS Command Line Interface (AWS CLI), or the Amazon RDS API. A major version upgrade can change how your applications behave, so we recommend that you test the upgrade before you apply it to your production DB instances. ​ ​Major version upgrades to Db2 12.1 are supported in all AWS Regions where Amazon RDS for Db2 is offered. To learn more, see the Amazon RDS User Guide .",
+    "published": "2026-12-18T08:08:00Z",
+    "hash": "9c53e3fd836099229044e3fbc63f6372248c8deed361b248fb606f06a92b96c7"
+  },
+  {
+    "title": "SageMaker AI Inference Recommendations adds numeric performance targets",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/",
+    "source": "AWS What's New",
+    "service": "Amazon SageMaker AI",
+    "category": "Release",
+    "summary": "Amazon SageMaker AI Generative AI Inference Recommendations now lets customers set numeric performance targets. Customers enter targets such as p90 end-to-end latency of 8,500 milliseconds or less, at least 20 requests per second, or at most $1.00 per million output tokens. SageMaker AI shows which benchmarked configurations meet the target and their costs. Teams deploying models to production have performance requirements, such as 90% of responses within 8.5 seconds. Previously, jobs optimized for cost, latency, or throughput without specific targets, so customers checked results manually With this launch, customers add one of these target to a recommendation job: time to first token, end-to-end latency, requests per second, or cost per million output tokens. For latency targets, customers choose p50 (median response) or p90 (90% of responses). SageMaker AI benchmarks the model on up to three instance types, selecting the instance count that runs customer concurrency within GPU budget",
+    "published": "2026-12-18T08:00:00Z",
+    "hash": "8772b39c775384307bb52cd23554142e8dc859ae6bf1f87ddb6518b8918bf0af"
+  },
+  {
+    "title": "AWS WAF introduces granular IP category labels for anonymization sources",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/",
+    "source": "AWS What's New",
+    "service": "AWS WAF",
+    "category": "Service Update",
+    "summary": "AWS WAF now automatically labels requests from anonymizing sources with granular IP categories, such as residential proxies, open proxies, VPNs, and Tor network nodes. When the provider of the anonymizing source can be identified, AWS WAF also labels the request with the provider name. Compared with the Anonymous IP list managed rule group, IP category labels are more granular and cover a broader set of IP addresses. You don't need to use the managed rule group to get them. You can use these labels in custom rules to tailor protections to your application. For example, you can rate limit residential proxy traffic on sign-in or checkout paths, challenge VPN traffic, or block anonymization network traffic from sensitive endpoints. The labels are available independently of the Anonymous IP managed rule group, and they don't change how requests are handled. IP category labels are available in all AWS Regions where AWS WAF is available, except the Middle East (Bahrain) Region. There is no a",
+    "published": "2026-12-18T08:00:00Z",
+    "hash": "8aa0ef78d4f0dd40356d985dd42fd441273786b8ded953024583c72f3cdc18d4"
+  },
+  {
+    "title": "Amazon VPC IPAM policies now support Network Load Balancers",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-ipam-policies-support-nlb/",
+    "source": "AWS What's New",
+    "service": "Amazon VPC",
+    "category": "General Announcement",
+    "summary": "Amazon Virtual Private Cloud (VPC) IP Address Manager (IPAM) policies now let you control which public IPv4 addresses your internet-facing Network Load Balancers (NLBs) use. You can now centrally configure and enforce IP allocation strategies for NLBs across AWS accounts and AWS Regions, improving operational posture and simplifying network and security management. Using IPAM policies, network administrators can centrally define public IP allocation rules for AWS resources that use public IPv4 addresses, such as load balancers, databases, NAT gateways, and Elastic IP addresses. Before this feature, keeping internet-facing NLBs on approved addresses meant each application team had to allocate and map an Elastic IP address for every subnet. Now, you can add IP-based filters for NLB traffic in your networking and security constructs like access control lists, route tables, security groups, and firewalls, with confidence that NLB public IPv4 addresses come from specific IPAM pools, such as",
+    "published": "2026-12-18T08:00:00Z",
+    "hash": "b6ab87c930dc76d12a56a2fe08aeb1c24dbd7286733ecc9fdb7ff8c16c7e3576"
+  },
+  {
+    "title": "Amazon SES now supports automatic domain verification with Domain Connect",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/",
+    "source": "AWS What's New",
+    "service": "Amazon SES",
+    "category": "Upgrade",
+    "summary": "Amazon Simple Email Service (SES) now supports domain verification using Domain Connect, an open protocol being adopted by the top DNS providers that enables providers to apply DNS records on a customer’s behalf. Previously, verifying a sending domain required customers to manually create DKIM, custom MAIL FROM, DMARC, and other DNS records at their DNS provider and wait for them to propagate. With Domain Connect, you choose to verify your domain in the SES console, sign in to your DNS provider, and approve the records SES needs. The records are then added to your domain automatically. This can help reduce the manual steps and the chance of typos or misplaced records that may cause a domain verification to fail. To get started, open the Amazon SES console, create a new domain identity, and select the option to verify with your DNS provider. This capability is available in all AWS commercial and AWS GovCloud Regions where Amazon SES is available. To learn more, refer to the documentatio",
+    "published": "2026-12-18T08:00:00Z",
+    "hash": "79a9161c6edb1381c31c3b133ed0c179e488d3feba9c67b7fc4d3e27d9e1f21d"
+  },
+  {
     "title": "Issue with AWS CDK - OS command injection issues in Go and Python Lambda function bundling (CVE-2026-151627, CVE-2026-151628)",
     "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-226-aws/",
     "source": "AWS Security Bulletins",
