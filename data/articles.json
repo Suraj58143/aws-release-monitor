@@ -1,5 +1,65 @@
 [
   {
+    "title": "Amazon ECS Service Connect now supports FIPS mode for service-to-service communication",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/",
+    "source": "AWS What's New",
+    "service": "Amazon ECS",
+    "category": "Upgrade",
+    "summary": "Amazon Elastic Container Service (Amazon ECS) Service Connect now supports Federal Information Processing Standard (FIPS) mode on AWS Fargate, Amazon EC2, and Amazon ECS Managed Instances. If you have FIPS requirements, such as workloads subject to the Federal Risk and Authorization Management Program (FedRAMP), you can now use Service Connect to connect your services and encrypt the traffic between them using only FIPS-approved cipher suites. FIPS is a U.S. and Canadian government standard that specifies the security requirements for cryptographic modules that protect sensitive information. When your tasks use Service Connect TLS and run on FIPS-enabled compute, Amazon ECS automatically configures Service Connect to accept only FIPS-approved AES-GCM cipher suites. On Fargate, you turn on FIPS mode with the fargateFIPSMode account setting. On Managed Instances, you turn it on with the fipsEnabled setting when you create your capacity provider. On EC2, you turn on FIPS mode in the opera",
+    "published": "2026-12-23T22:23:00Z",
+    "hash": "db3bd13b864233418c48a1e8ddf223967b6b7c3af293aa6fdb30ed643f37ed6c"
+  },
+  {
+    "title": "Upgrade Bring Your Own License (BYOL) WorkSpaces in place",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/upgrade-windows-11-byol-workspaces/",
+    "source": "AWS What's New",
+    "service": "Amazon WorkSpaces",
+    "category": "Upgrade",
+    "summary": "AWS announces in-place upgrades for Windows 11 Bring Your Own License (BYOL) WorkSpaces, so customers can move to a newer Windows version in place. Users keep their apps and data during the upgrade. The benefit for customers is a direct path to a current Windows release on the WorkSpaces they already run. Upgrades happen in place as new Windows versions arrive, keeping pace with Microsoft's release cadence. Users keep their apps and data during the upgrade, and user profiles and D: drive data are preserved so the work users have done stays with them. The in-place upgrade capability is available in all regions where Amazon WorkSpaces is available. For Windows 11 24H2 and later, you can use standard Microsoft-supported upgrade methods, such as Windows Update, SCCM, or an ISO. The legacy in-place process is optional. Customers who prefer it can still use it, for example to choose whether user profiles are restored to drive C or drive D after the upgrade. For details, see Upgrade Windows B",
+    "published": "2026-12-23T20:37:00Z",
+    "hash": "8e72488515832726c700657e25264460d4dba93166464c31ab22e4dfde1fe801"
+  },
+  {
+    "title": "Amazon Aurora now supports PostgreSQL 18.7, 17.12, 16.16, 15.20, and 14.25",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-18-7-17-12-16-16-15-20-14-25/",
+    "source": "AWS What's New",
+    "service": "Amazon Aurora",
+    "category": "Security",
+    "summary": "Amazon Aurora PostgreSQL-Compatible Edition now supports PostgreSQL versions 18.7, 17.12, 16.16, 15.20, and 14.25, which include bug fixes from the PostgreSQL community and Aurora-specific enhancements. We recommend upgrading to the latest minor versions to benefit from these improvements and address Common Vulnerabilities and Exposures (CVEs), as detailed in the release notes . You can upgrade your databases during scheduled maintenance windows using automatic minor version upgrades. To simplify operations at scale, enable automatic minor version upgrades and use the AWS Organizations Upgrade Rollout Policy to orchestrate multiple upgrades in phases, validating on lower-priority environments before upgrading your most critical ones. For more information, see Upgrading Amazon Aurora PostgreSQL DB clusters . Amazon Aurora is designed for high performance and availability at global scale with full PostgreSQL compatibility. It provides scale-to-zero serverless compute, Aurora Global Datab",
+    "published": "2026-12-23T17:00:00Z",
+    "hash": "c387be05342ca68d5fde4936a966a42a5dff2193fe00d79a8e18a338828c95af"
+  },
+  {
+    "title": "Amazon EC2 M9g instances are now available in additional regions",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m9g-instances-additional-regions/",
+    "source": "AWS What's New",
+    "service": "Amazon EC2",
+    "category": "Release",
+    "summary": "Starting today, Amazon Elastic Compute Cloud (Amazon EC2) M9g, powered by AWS Graviton5 processors, are available in Europe (Stockholm. London, Paris). AWS Graviton5 processors are the fifth generation of custom-designed CPUs, delivering the best price performance for memory-intensive workloads running on Amazon EC2. M9g instances deliver up to 25% better performance compared to AWS Graviton4-based M8g instances. They are up to 30% faster for databases. These instances are built on the sixth-generation AWS Nitro System and are the first to feature the Nitro Isolation Engine , harnessing formal verification to provide mathematical assurance that customer workloads are isolated from each other and AWS operators, pioneering a new standard for mathematically proven cloud security. M9g instances are ideal for workloads such as open-source databases, in-memory caches, big data analytics, and memory-intensive applications. M9g instances are available for purchase in these four regions via Sav",
+    "published": "2026-12-23T16:36:00Z",
+    "hash": "3e0c514ee26de8f3f0c2a8844a42dc9035a074b69a4e55fc1a406aea42a74301"
+  },
+  {
+    "title": "Amazon EC2 C9g instances are now available in additional regions",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-c9g-instances-additional-regions/",
+    "source": "AWS What's New",
+    "service": "Amazon EC2",
+    "category": "Release",
+    "summary": "Starting today, Amazon Elastic Compute Cloud (Amazon EC2) C9g instances are available in the Europe (Stockholm. London), US West (N. California) regions. These instances are powered by AWS Graviton5 processors, the fifth generation of custom-designed CPUs, which deliver the best price performance for a broad range of workloads running on Amazon EC2. C9g instances deliver up to 25% better compute performance than AWS Graviton4-based C8g instances. They are up to 30% faster for databases, up to 35% faster for web applications, and up to 35% faster for machine learning. These instances are built on the sixth-generation AWS Nitro System and are the first to feature the Nitro Isolation Engine . The Isolation Engine uses formal verification to provide mathematical assurance that customer workloads are isolated from each other and from AWS operators, pioneering a new standard for mathematically proven cloud security. C9g instances are ideal for compute-intensive workloads such as high-perform",
+    "published": "2026-12-23T16:26:00Z",
+    "hash": "34fd8962de5896ac62221ddb49a2f1d5cde48f2c45e4ef4d1d7328475f0ebe21"
+  },
+  {
+    "title": "AWS Systems Manager Quick Setup is now available in 15 additional AWS Regions",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/systems-manager-quick-setup-15-regions/",
+    "source": "AWS What's New",
+    "service": "AWS Systems Manager",
+    "category": "Release",
+    "summary": "AWS Systems Manager Quick Setup is now available in 15 additional AWS Regions: Africa (Cape Town), Asia Pacific (Hong Kong), Asia Pacific (Taipei), Asia Pacific (Hyderabad), Asia Pacific (Jakarta), Asia Pacific (Melbourne), Asia Pacific (Malaysia), Asia Pacific (New Zealand), Asia Pacific (Thailand), Canada West (Calgary), Europe (Zurich), Europe (Milan), Europe (Spain), Israel (Tel Aviv), and Mexico (Central). AWS Systems Manager Quick Setup simplifies the configuration of AWS services and resources by providing pre-built automation templates that help you deploy best practices across your AWS environment in minutes. With this launch, organizations operating in these AWS Regions can now leverage AWS Systems Manager Quick Setup to configure AWS services such as AWS Systems Manager, AWS Config, and AWS Resource Explorer across multiple accounts and AWS Regions simultaneously. This is particularly beneficial for enterprises with global operations that need to maintain consistent security",
+    "published": "2026-12-23T08:00:06Z",
+    "hash": "38304192bdfdaf0e1e86e9fb7743b73158d036bbc671c0de6d1403cdd2692c00"
+  },
+  {
     "title": "Amazon S3 Tables now support writing rows directly into Apache Iceberg tables in 9 additional AWS Regions",
     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions/",
     "source": "AWS What's New",
@@ -40,6 +100,56 @@
     "hash": "9dc99292fea35de420570a50e12fb1970e2bbac3f24b5836c971246e754fd3ea"
   },
   {
+    "title": "Amazon EC2 C9gd instances are now available in Europe (Stockholm)",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/c9gd-instances-europe-stockholm/",
+    "source": "AWS What's New",
+    "service": "Amazon EC2",
+    "category": "Release",
+    "summary": "Amazon Elastic Compute Cloud (Amazon EC2) C9gd instances are now available in the Europe (Stockholm) region. These instances are powered by AWS Graviton5 processors, the fifth generation of custom-designed CPUs, which deliver the best price performance for a broad range of workloads running on Amazon EC2. C9gd instances deliver up to 25% better compute performance than AWS Graviton4-based C8gd instances. They are up to 30% faster for databases, up to 35% faster for web applications, and up to 35% faster for machine learning. These instances are built on the sixth-generation AWS Nitro System and are the first to feature the Nitro Isolation Engine . The Isolation Engine uses formal verification to provide mathematical assurance that customer workloads are isolated from each other and from AWS operators, pioneering a new standard for mathematically proven cloud security. C9gd instances are ideal for compute-intensive workloads such as high-performance computing (HPC), batch processing, ga",
+    "published": "2026-12-22T15:50:00Z",
+    "hash": "a440eb0343fad6ba2dc65715153f2cd18936c1fb2ebfa3584fcf7670ca48085c"
+  },
+  {
+    "title": "Amazon EC2 M8gd instances are now available in additional regions",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/m8gd-in-additional-regions/",
+    "source": "AWS What's New",
+    "service": "Amazon EC2",
+    "category": "Release",
+    "summary": "Amazon Elastic Compute Cloud (Amazon EC2) M8gd instances with up to 11.4 TB of local NVMe-based SSD block-level storage are now available in Asia Pacific (Osaka) and Israel (Tel Aviv) AWS Regions. These instances are powered by AWS Graviton4 processors, delivering up to 30% better performance over Graviton3-based instances. They have up to 40% higher performance for I/O intensive database workloads, and up to 20% faster query results for I/O intensive real-time data analytics than comparable AWS Graviton3-based instances. These instances are built on the AWS Nitro System and are a great fit for applications that need access to high-speed, low latency local storage. Each instance is available in 12 different sizes. They provide up to 50 Gbps of network bandwidth and up to 40 Gbps of bandwidth to the Amazon Elastic Block Store (Amazon EBS). Additionally, customers can now adjust the network and Amazon EBS bandwidth on these instances by 25% using EC2 instance bandwidth weighting configur",
+    "published": "2026-12-22T15:47:00Z",
+    "hash": "cc1cf9366e7c4a668b412591ac3a6a37dcd4616a387cab76afc39f9e15889f70"
+  },
+  {
+    "title": "Amazon EC2 M9gd instances are now available in Europe (Stockholm)",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-m9gd-instances-europe-stockholm/",
+    "source": "AWS What's New",
+    "service": "Amazon EC2",
+    "category": "Release",
+    "summary": "Amazon Elastic Compute Cloud (Amazon EC2) M9gd instances , powered by AWS Graviton5 processors, are now available in Europe (Stockholm) region. AWS Graviton5 processors are the fifth generation of custom-designed AWS processors, delivering the best price performance for general purpose workloads running on Amazon EC2 . M9gd instances offer local NVMe-based SSD block-level storage for customers that require high-speed, low-latency local storage, such as media processing, batch and log processing, and applications that need access to temporary storage including caches and scratch files. M9gd instances deliver up to 25% better compute performance compared to AWS Graviton4-based M8gd instances. They are up to 30% faster for databases, up to 35% faster for web applications, and up to 35% faster for machine learning. These instances are built on the sixth-generation AWS Nitro System and are the first to feature the Nitro Isolation Engine, harnessing formal verification to provide mathematica",
+    "published": "2026-12-22T15:40:00Z",
+    "hash": "70f7379fc1749cbfb4da840afcc530a6aabf05f1e3e1ed4ac6ad1b029f23bfa2"
+  },
+  {
+    "title": "Amazon EC2 C8id instances now available in Europe (Ireland) and Europe (London)",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c8id-instances-europe-regions/",
+    "source": "AWS What's New",
+    "service": "Amazon EC2",
+    "category": "Release",
+    "summary": "Amazon EC2 C8id instances with up to 22.8 TB of local NVMe-based SSD block-level storage are now available in Europe (Ireland) and Europe (London). C8id instances offer 3 times more vCPUs, memory, and local storage compared to previous sixth-generation instances. These instances deliver up to 43% higher compute performance compared to previous sixth-generation C6id instances. They also deliver up to 46% higher performance for I/O intensive database workloads, and up to 30% faster query results for I/O intensive real-time data analytics compared to previous sixth-generation instances. C8id instances are ideal for compute-intensive workloads, including those that need access to high-speed, low-latency local storage like video encoding, image manipulation, and other forms of media processing. These instances offer Elastic Fabric Adapter (EFA) networking on 24xlarge, 48xlarge, metal-24xl, and metal-48xl sizes. Purchase these instances via Savings Plans, On-Demand instances, and Spot instan",
+    "published": "2026-12-22T15:37:00Z",
+    "hash": "767dc62b68e1d8ad359c1633e205e97a86eb77d5f1c4895fff67245a9862d9e4"
+  },
+  {
+    "title": "Amazon EC2 C8gd instances now available in Europe (Paris) Region",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c8gd-instances-europe-paris/",
+    "source": "AWS What's New",
+    "service": "Amazon EC2",
+    "category": "Release",
+    "summary": "Amazon Elastic Compute Cloud (Amazon EC2) C8gd instances with up to 11.4 TB of local NVMe-based SSD block-level storage are now available in Europe (Paris) Region. These instances are powered by AWS Graviton4 processors, delivering up to 30% better performance over Graviton3-based instances. They have up to 40% higher performance for I/O intensive database workloads, and up to 20% faster query results for I/O intensive real-time data analytics than comparable AWS Graviton3-based instances. These instances are built on the AWS Nitro System and are a great fit for applications that need access to high-speed, low latency local storage. Each instance is available in 12 different sizes. They provide up to 50 Gbps of network bandwidth and up to 40 Gbps of bandwidth to the Amazon Elastic Block Store (Amazon EBS). Additionally, customers can now adjust the network and Amazon EBS bandwidth on these instances by 25% using EC2 instance bandwidth weighting configuration, providing greater flexibil",
+    "published": "2026-12-22T15:34:00Z",
+    "hash": "5a1415f0227f01e5932f24229aa8809475432b8bc17df211ad457353eba5dfa8"
+  },
+  {
     "title": "AWS Organizations now protects primary email with multi-party approval",
     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/multi-party-approval-primary-email/",
     "source": "AWS What's New",
@@ -48,6 +158,16 @@
     "summary": "AWS Organizations now supports Multi-party approval for changes to the primary email address of your organizations’s management account. Until now, only the root user could change this email address, so whoever held the root user credentials could change it alone. With this launch, customers can initiate the change of the primary email address from the root user or IAM role with the appropriate permissions, configure an approval team of AWS IAM Identity Center users, and require multiple approvals before the primary email address is updated. By enabling multi-party approval for primary email protection, the requester initiating the change will verify the email and the Multi-party approval will automatically start an approval session, notifying the approval team. If the approval team approves the request, the change takes effect automatically; if the team doesn't approve within 24 hours, the primary email address stays the same. This native AWS solution provides audit trails of all appr",
     "published": "2026-12-22T08:00:00Z",
     "hash": "5a685a40166f13ae2ec0cde4bb518d5360605d934e51a8e6836109771791a928"
+  },
+  {
+    "title": "Amazon SES now supports hybrid post-quantum TLS key exchange",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-post-quantum-tls/",
+    "source": "AWS What's New",
+    "service": "Amazon SES",
+    "category": "Upgrade",
+    "summary": "Amazon Simple Email Service (SES) now supports hybrid post-quantum key exchange using ML-KEM for TLS 1.3 connections to SES endpoints. This helps protect your email and API traffic against \"harvest now, decrypt later\" attacks, where encrypted traffic is recorded today and decrypted later, once sufficiently capable quantum computers become available. SES now negotiates hybrid post-quantum key exchange on its SES API endpoints, its SMTP interface for sending email, its email receiving endpoints, its feedback endpoints and Mail Manager ingress endpoints. Clients that support ML-KEM and have it enabled use it automatically, with no code or Amazon SES configuration changes required. Clients that don't offer ML-KEM keep connecting with classical key exchange. To use post-quantum key exchange, use an AWS SDK or SMTP client whose TLS library offers ML-KEM over TLS 1.3. Recent AWS SDKs and OpenSSL 3.5 and later do this by default. Post-quantum key exchange is available in all AWS commercial Reg",
+    "published": "2026-12-22T08:00:00Z",
+    "hash": "12f117d8bf6878a4a7c5984cd3af3c6a4765b91fda6132a9701c01d68bfd1755"
   },
   {
     "title": "Amazon VPC now supports custom rule limits for individual security groups",
@@ -658,6 +778,16 @@
     "summary": "Amazon EMR on EC2 is now available in the Middle East (Saudi Arabia) and South America (Chile) AWS Regions, enabling customers in these geographies to run big data processing workloads closer to their data sources and end users. Amazon EMR is a managed big data service that accelerates analytics workloads using performance-optimized runtimes for Apache Spark, Trino, Apache Flink, and Hive, helping organizations process petabyte-scale data with reduced costs and processing times. With this expansion, customers in Saudi Arabia and Chile can now leverage EMR's built-in auto-scaling, intelligent monitoring, and managed infrastructure capabilities while maintaining data residency in their local Regions. This is particularly beneficial for organizations that need to comply with data sovereignty requirements or minimize latency for real-time analytics applications. To learn more, visit the Amazon EMR product page .",
     "published": "2026-12-16T08:00:00Z",
     "hash": "d93254a15b3f1bc451060ec406e0cb8f3655ac8b27b76363e657398415cdb3df"
+  },
+  {
+    "title": "Amazon Connect Customer now supports voicemail for contact center agents",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-voicemail-ga/",
+    "source": "AWS What's New",
+    "service": "Amazon Connect",
+    "category": "Upgrade",
+    "summary": "Amazon Connect Customer now offers voicemail functionality, allowing callers to leave messages for agents when they are unavailable. This feature ensures customer inquiries are captured even when agents cannot immediately respond, improving service levels and reducing abandoned calls. Voicemails are delivered directly through the agent workspace as contacts, or via email or SMS notifications, allowing agents to review and respond using their preferred workflow. Organizations can route voicemails to specific agents or teams. For example, a customer calling after hours can leave a detailed message about a technical issue, which appears in the support team's workspace the next morning, enabling agents to prepare before returning the call. The voicemail feature is now generally available in Africa (Cape Town), Asia Pacific (Tokyo), Asia Pacific (Seoul), Asia Pacific (Singapore), Asia Pacific (Sydney), Canada (Central), Europe (Frankfurt), Europe (London), US East (N. Virginia), and US West",
+    "published": "2026-12-16T08:00:00Z",
+    "hash": "3bae10e9adb6bdd2f40724c77e36b83088abde62033ff241c6c9d4d33a1797cb"
   },
   {
     "title": "Amazon CloudWatch Logs subscription filters now support OpenTelemetry Protocol delivery",
