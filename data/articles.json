@@ -1,5 +1,35 @@
 [
   {
+    "title": "Amazon EC2 supports Organizations and OUs in Allowed AMIs",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org/",
+    "source": "AWS What's New",
+    "service": "AWS Organizations",
+    "category": "Service Update",
+    "summary": "Amazon EC2 now allows customers to stamp their organization path onto Amazon Machine Images (AMIs), and use that path in Allowed AMIs to allowlist AMIs from an organization or organizational units (OUs). This makes it easy to enforce AMI governance at scale through a single configuration instead of managing a list of individual account lists. Customers can turn on organization path stamping, and EC2 will add the owning account's organization path on every new AMI created in that Region. This path persists on the AMI whether it is shared privately, across an organization, or made public, making it easy for AMI consumers to identify the source organization and filter accordingly. Customers can also add organization and OUs in Allowed AMIs, enabling them to allow AMIs from their entire organization or OU. This feature is available in all AWS Regions at no additional cost. For more information, please visit the documentation .",
+    "published": "2026-12-29T19:50:00Z",
+    "hash": "eacc254c5d529cc03228a73555c164d70a85757f325f23553b1e5a179f30734b"
+  },
+  {
+    "title": "Amazon Connect Customer now lets you disable after contact work for individual agents",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-disable-acw/",
+    "source": "AWS What's New",
+    "service": "Amazon Connect",
+    "category": "General Announcement",
+    "summary": "Amazon Connect Customer now lets contact center administrators disable After Contact Work (ACW) for individual agents, so an agent moves straight to the next contact as soon as one ends and the contact center runs leaner operations. Previously, ACW applied to every contact, with no way to skip it or let agents enter it only when needed. Administrators can now also let agents manually request ACW with a configurable timeout when follow-up work is needed. For example, an agent handling routine, high-volume calls can move straight to the next contact, while an agent handling complex contacts can request ACW to finish their notes first. Administrators apply these settings per channel to tailor after contact work configuration based on agent's role. The ability to disable after contact work or let agents request it on demand is available in all AWS commercial and AWS GovCloud (US-West) regions where Amazon Connect Customer is offered. To learn more, see Configure agent settings in the Amazo",
+    "published": "2026-12-29T18:00:00Z",
+    "hash": "e18d96ca837877284667653cbf257396b218b84acbb8424360580112900d8f52"
+  },
+  {
+    "title": "Amazon RDS Blue/Green Deployments now support changing database encryption with minimal downtime",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-blue-green-encryption-changes/",
+    "source": "AWS What's New",
+    "service": "Amazon Relational Database Service",
+    "category": "General Announcement",
+    "summary": "Amazon Relational Database Service (Amazon RDS) Blue/Green Deployments now support encrypting the green environment with a different AWS Key Management Service (KMS) key than the blue environment. You can use this to encrypt an unencrypted database with an AWS managed key or a customer managed key, or to change an encrypted database from one KMS key to another. Previously, changing the encryption configuration of a production database meant taking a snapshot and restoring it with a different KMS key, which required extended downtime and manual coordination. Now you can create a Blue/Green deployment with your target KMS key, let the green environment stay in sync with the blue environment through replication, and switch over with minimal downtime. This feature is available for Amazon Aurora MySQL-Compatible Edition, Amazon Aurora PostgreSQL-Compatible Edition, Amazon RDS for MySQL, Amazon RDS for PostgreSQL, and Amazon RDS for MariaDB in all AWS Regions. To get started, use the AWS Man",
+    "published": "2026-12-29T17:00:13Z",
+    "hash": "979d52ee23ae717656b15d2a724a7b2954095dcdf131c433b42878e3576fe404"
+  },
+  {
     "title": "AWS IoT Core now supports P-384 server certificates for custom domains",
     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain/",
     "source": "AWS What's New",
