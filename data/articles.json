@@ -1,5 +1,35 @@
 [
   {
+    "title": "CVE-2026-156607 - Document-Level Security bypass via aggregations in the OpenSearch Security Plugin",
+    "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-241-aws/",
+    "source": "AWS Security Bulletins",
+    "service": "Amazon OpenSearch Service",
+    "category": "Security",
+    "summary": "Bulletin ID: 2026-241-AWS Publication Date: 12/30/2026 12:30 PM PST Description: The OpenSearch Security Plugin is the open-source plugin that provides fine-grained access control, including Document-Level Security (DLS), for OpenSearch and Amazon OpenSearch Service. We identified CVE-2026-156607, an issue in the DLS enforcement in the OpenSearch Security Plugin and Amazon OpenSearch Service. An authenticated remote user whose role is restricted by a DLS rule might be able to read field values and full document contents of restricted documents in the same index via crafted search aggregation requests. The issue affects read access only and does not allow the user to modify documents. Impacted versions: - OpenSearch Security Plugin: >= 1.0.0.0 AND < 2.19.8.0; >= 3.0.0.0 AND < 3.10.0.0 - Amazon OpenSearch Service: all supported engine versions before service software release R20260720-P1 Refer to the article for the most up-to-date and complete information.",
+    "published": "2026-12-30T20:57:17Z",
+    "hash": "cfd782fa3eac80b6acf1f1229bded492b94fd047096c05d03772dde8c3410a7f"
+  },
+  {
+    "title": "CVE-2026-156608 - Improper verification of a communication endpoint in web experience auto-discovery in the Amazon Q Business browser extension",
+    "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-240-aws/",
+    "source": "AWS Security Bulletins",
+    "service": "Amazon Q Business",
+    "category": "Security",
+    "summary": "Bulletin ID: 2026-240-AWS Publication Date: 12/30/2026 12:00 PM PST Description: The Amazon Q Business browser extension is a browser add-on for Chrome and Firefox that lets enterprise users interact with their organization's Amazon Q Business web experience from the browser sidebar. We identified CVE-2026-156608, an issue in the web experience auto-discovery feature of the Amazon Q Business browser extension for Chrome and Firefox. The extension did not verify that a discovered web experience belonged to an AWS domain, so a crafted web page could be presented to the user as a trusted Amazon Q Business web experience. If the user selected that page and signed in, an actor who controls the page might obtain the credentials issued for the user's Amazon Q Business session and access the data that user is entitled to. Impacted versions: < 1.0.2003.0 Refer to the article for the most up-to-date and complete information.",
+    "published": "2026-12-30T20:05:33Z",
+    "hash": "923cf22d11888efd17e0116dd173a512c2939309ba00b27caa2c0fd4c0a03a35"
+  },
+  {
+    "title": "CVE-2026-151871 - Missing authorization in the kernel-internal supervisor calls in the Arm Cortex-R82 MPU port in FreeRTOS-Kernel",
+    "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-239-aws/",
+    "source": "AWS Security Bulletins",
+    "service": "AWS FreeRTOS",
+    "category": "Security",
+    "summary": "Bulletin ID: 2026-239-AWS Publication Date: 12/30/2026 11:30 AM PST Description: FreeRTOS-Kernel is an open-source real-time operating system kernel for microcontrollers and small microprocessors. We are aware of CVE-2026-151871, an issue in the Arm Cortex-R82 MPU port in FreeRTOS-Kernel versions V11.3.0 through V11.3.3. The port did not check that the caller of a supervisor call reserved for kernel use was privileged. On MPU-enabled builds, an unprivileged task might use this supervisor call to overwrite privileged kernel memory outside its assigned regions. Impacted versions: FreeRTOS-Kernel >=V11.3.0, <=V11.3.3 (Arm Cortex-R82 port with MPU enabled) Refer to the article for the most up-to-date and complete information.",
+    "published": "2026-12-30T19:43:52Z",
+    "hash": "589c104d4e42cf23d068cf7ed0b8861b41538d3587233bdca7d950590da1a2cd"
+  },
+  {
     "title": "Amazon EC2 supports Organizations and OUs in Allowed AMIs",
     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org/",
     "source": "AWS What's New",
@@ -18,6 +48,16 @@
     "summary": "Amazon Connect Customer now lets contact center administrators disable After Contact Work (ACW) for individual agents, so an agent moves straight to the next contact as soon as one ends and the contact center runs leaner operations. Previously, ACW applied to every contact, with no way to skip it or let agents enter it only when needed. Administrators can now also let agents manually request ACW with a configurable timeout when follow-up work is needed. For example, an agent handling routine, high-volume calls can move straight to the next contact, while an agent handling complex contacts can request ACW to finish their notes first. Administrators apply these settings per channel to tailor after contact work configuration based on agent's role. The ability to disable after contact work or let agents request it on demand is available in all AWS commercial and AWS GovCloud (US-West) regions where Amazon Connect Customer is offered. To learn more, see Configure agent settings in the Amazo",
     "published": "2026-12-29T18:00:00Z",
     "hash": "e18d96ca837877284667653cbf257396b218b84acbb8424360580112900d8f52"
+  },
+  {
+    "title": "Amazon WorkSpaces now supports Identity and Access Management (IAM) roles for WorkSpaces Personal",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-iam-roles-personal/",
+    "source": "AWS What's New",
+    "service": "Amazon WorkSpaces",
+    "category": "Upgrade",
+    "summary": "Amazon WorkSpaces Personal now supports AWS Identity and Access Management (IAM) roles, so a WorkSpace, or every WorkSpace in a directory, can access AWS services without long-term access keys stored on the desktop. Previously, reaching services such as Amazon S3 or Amazon CloudWatch meant creating IAM users and distributing access keys to each desktop. With IAM roles, applications, scripts, and the AWS Command Line Interface (CLI) and software development kits (SDKs) use temporary credentials from the role automatically, with no profile or additional configuration. Roles can be set at the directory level, where every WorkSpace in the directory inherits the role by default, or on an individual WorkSpace, where the role overrides the directory role. Administrators can give a whole fleet the same permissions, or give specific desktops different ones. Roles can be created in the WorkSpaces console, where the trust policy is configured automatically, or an existing role can be attached. Cr",
+    "published": "2026-12-29T17:10:00Z",
+    "hash": "9c485d640e151d75e66b1ea037e49393202f04b5f365928127e69267922abed8"
   },
   {
     "title": "Amazon RDS Blue/Green Deployments now support changing database encryption with minimal downtime",
